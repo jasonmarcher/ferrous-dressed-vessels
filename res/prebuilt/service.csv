@@ -6192,7 +6192,9 @@
 "ams_aggressive_1953|lucid","ams_aggressive_1953","","USS","Lucid","Fitting","___","1953-11-14","1955-05-01",
 "ams_aggressive_1953|lucid","ams_aggressive_1953","","USS","Lucid","Fitting","Completed","1955-05-01","1955-05-01",
 "ams_aggressive_1953|lucid","ams_aggressive_1953","","USS","Lucid","Active","___","1955-05-01","1976-05-01",
-"ams_aggressive_1953|lucid","ams_aggressive_1953","","USS","Lucid","Active","Scrapped","1976-05-01","1976-05-01",
+"ams_aggressive_1953|lucid","ams_aggressive_1953","","USS","Lucid","Active","Sold","1976-05-01","1976-05-01",
+"ams_aggressive_1953|lucid","ams_aggressive_1953","","USS","Lucid","Civilian","Museum","2011-11-01","2011-11-01",
+"ams_aggressive_1953|lucid","ams_aggressive_1953","","USS","Lucid","Museum","___","2011-11-01","",
 "ams_aggressive_1953|nimble","ams_aggressive_1953","","USS","Nimble","Construction","Laid Down","1953-04-01","1953-04-01",
 "ams_aggressive_1953|nimble","ams_aggressive_1953","","USS","Nimble","Construction","___","1953-04-01","1954-08-06",
 "ams_aggressive_1953|nimble","ams_aggressive_1953","","USS","Nimble","Construction","Launched","1954-08-06","1954-08-06",
@@ -15726,8 +15728,8 @@
 "ams_mms1_1940|mms310","ams_mms1_1940","","HMS","MMS310","Fitting","___","1944-08-24","1945-08-01",
 "ams_mms1_1940|mms310","ams_mms1_1940","","HMS","MMS310","Fitting","Completed","1945-08-01","1945-08-01",
 "ams_mms1_1940|mms310","ams_mms1_1940","","HMS","MMS310","Active","___","1945-08-01","1946-07-01",
-"ams_mms1_1940|mms310","ams_tinos_1944","","","Andros","Active","Bought","1946-07-01","1946-07-01",
 "ams_mms1_1940|mms310","ams_mms1_1940","","HMS","MMS310","Active","Sold","1946-07-01","1946-07-01",
+"ams_mms1_1940|mms310","ams_tinos_1944","","","Andros","Active","Bought","1946-07-01","1946-07-01",
 "ams_mms1_1940|mms310","ams_tinos_1944","","","Andros","Active","___","1946-07-01","1951-01-01",
 "ams_mms1_1940|mms310","ams_tinos_1944","","","Andros","Active","Sold","1951-01-01","1951-01-01",
 "ams_mms1_1940|mms310","ams_mms1_1940","","HMS","MMS310","Active","___","1951-01-01","1955-10-01",
@@ -54216,11 +54218,11 @@
 "dd_gearing|uss_newman_k_perry","dd_gearing_fram_i","dd_gearing_fram_i","USS","Newman K. Perry","Refit","___","1964-01-01","1965-02-01",
 "dd_gearing|uss_newman_k_perry","dd_gearing_fram_i","dd_gearing_fram_i","USS","Newman K. Perry","Active","___","1965-02-01","1981-02-27",
 "dd_gearing|uss_newman_k_perry","dd_gearing_fram_i","dd_gearing_fram_i","USS","Newman K. Perry","Active","Sold","1981-02-27","1981-02-27",
-"dd_gearing|uss_newman_k_perry","dd_gangwon","dd_gangwon","ROKS","Gueonggi","Active","Bought","1981-02-27","1981-02-27",
-"dd_gearing|uss_newman_k_perry","dd_gangwon","dd_gangwon","ROKS","Gueonggi","Active","Refit","1981-02-27","1883-01-01",
-"dd_gearing|uss_newman_k_perry","dd_gangwon","dd_gangwon|1982","ROKS","Gueonggi","Active","___","1883-01-01","1997-01-01",
-"dd_gearing|uss_newman_k_perry","dd_gangwon","dd_gangwon|1982","ROKS","Gueonggi","Reserve","___","1997-01-01","1999-01-01",
-"dd_gearing|uss_newman_k_perry","dd_gangwon","dd_gangwon|1982","ROKS","Gueonggi","Reserve","Scrapped","1999-01-01","1999-01-01",
+"dd_gearing|uss_newman_k_perry","dd_gangwon","dd_gangwon","ROKS","Gyeonggi","Active","Bought","1981-02-27","1981-02-27",
+"dd_gearing|uss_newman_k_perry","dd_gangwon","dd_gangwon","ROKS","Gyeonggi","Active","Refit","1981-02-27","1883-01-01",
+"dd_gearing|uss_newman_k_perry","dd_gangwon","dd_gangwon|1982","ROKS","Gyeonggi","Active","___","1883-01-01","1997-01-01",
+"dd_gearing|uss_newman_k_perry","dd_gangwon","dd_gangwon|1982","ROKS","Gyeonggi","Reserve","___","1997-01-01","1999-01-01",
+"dd_gearing|uss_newman_k_perry","dd_gangwon","dd_gangwon|1982","ROKS","Gyeonggi","Reserve","Scrapped","1999-01-01","1999-01-01",
 "dd_gearing|uss_noa","dd_gearing","dd_gearing|1945_alt","USS","Noa","Construction","Laid Down","1945-03-26","1945-03-26","sy_bath_iron_works"
 "dd_gearing|uss_noa","dd_gearing","dd_gearing|1945_alt","USS","Noa","Construction","___","1945-03-26","1945-07-30","sy_bath_iron_works"
 "dd_gearing|uss_noa","dd_gearing","dd_gearing|1945_alt","USS","Noa","Construction","Launched","1945-07-30","1945-07-30","sy_bath_iron_works"
@@ -74132,709 +74134,966 @@
 "de_climene_1936|climene","de_climene_1936","","","Climene","Fitting","Completed","1936-04-01","1936-04-01",
 "de_climene_1936|climene","de_climene_1936","","","Climene","Active","___","1936-04-01","1943-04-28",
 "de_climene_1936|climene","de_climene_1936","","","Climene","Active","Sunk","1943-04-28","1943-04-28",
-"de_det|de109","de_det","","","DE109","Construction","Laid Down","1943-09-01","1943-09-01",
-"de_det|de109","de_det","","","DE109","Construction","___","1943-09-01","1944-01-01",
-"de_det|de109","de_det","","","DE109","Construction","Launched","1944-01-01","1944-01-01",
-"de_det|de109","de_det","","","DE109","Fitting","___","1944-01-01","1944-02-01",
-"de_det|de109","de_det","","","DE109","Fitting","Sold","1944-02-01","1944-02-01",
-"de_det|de110","de_det","","","DE110","Construction","Laid Down","1943-09-01","1943-09-01",
-"de_det|de110","de_det","","","DE110","Construction","___","1943-09-01","1944-01-22",
-"de_det|de110","de_det","","","DE110","Construction","Launched","1944-01-22","1944-01-22",
-"de_det|de110","de_det","","","DE110","Fitting","___","1944-01-22","1944-03-01",
-"de_det|de110","de_det","","","DE110","Fitting","Sold","1944-03-01","1944-03-01",
-"de_det|de111","de_det","","","DE111","Construction","Laid Down","1943-10-01","1943-10-01",
-"de_det|de111","de_det","","","DE111","Construction","___","1943-10-01","1944-02-12",
-"de_det|de111","de_det","","","DE111","Construction","Launched","1944-02-12","1944-02-12",
-"de_det|de111","de_det","","","DE111","Fitting","___","1944-02-12","1944-04-01",
-"de_det|de111","de_det","","","DE111","Fitting","Sold","1944-04-01","1944-04-01",
-"de_det|uss_acree","de_det","","USS","Acree","Construction","Laid Down","1942-11-01","1942-11-01",
-"de_det|uss_acree","de_det","","USS","Acree","Construction","___","1942-11-01","1943-05-09",
-"de_det|uss_acree","de_det","","USS","Acree","Construction","Launched","1943-05-09","1943-05-09",
-"de_det|uss_acree","de_det","","USS","Acree","Fitting","___","1943-05-09","1943-07-01",
-"de_det|uss_acree","de_det","","USS","Acree","Fitting","Completed","1943-07-01","1943-07-01",
-"de_det|uss_acree","de_det","","USS","Acree","Active","___","1943-07-01","1946-04-01",
-"de_det|uss_acree","de_det","","USS","Acree","Reserve","___","1946-04-01","1972-07-01",
-"de_det|uss_acree","de_det","","USS","Acree","Reserve","Scrapped","1972-07-01","1972-07-01",
-"de_det|uss_alger","de_det","","USS","Alger","Construction","Laid Down","1943-01-01","1943-01-01",
-"de_det|uss_alger","de_det","","USS","Alger","Construction","___","1943-01-01","1943-07-08",
-"de_det|uss_alger","de_det","","USS","Alger","Construction","Launched","1943-07-08","1943-07-08",
-"de_det|uss_alger","de_det","","USS","Alger","Fitting","___","1943-07-08","1943-11-01",
-"de_det|uss_alger","de_det","","USS","Alger","Fitting","Completed","1943-11-01","1943-11-01",
-"de_det|uss_alger","de_det","","USS","Alger","Active","___","1943-11-01","1945-03-10",
-"de_det|uss_alger","de_babitonga","","","Babitonga","Active","Bought","1945-03-01","1945-03-01",
-"de_det|uss_alger","de_babitonga","","","Babitonga","Active","___","1945-03-01","1964-01-01",
-"de_det|uss_alger","de_det","","USS","Alger","Active","Sold","1945-03-10","1945-03-10",
-"de_det|uss_alger","de_babitonga","","","Babitonga","Active","Scrapped","1964-01-01","1964-01-01",
-"de_det|uss_amick","de_det","","USS","Amick","Construction","Laid Down","1943-01-01","1943-01-01",
-"de_det|uss_amick","de_det","","USS","Amick","Construction","___","1943-01-01","1943-05-27",
-"de_det|uss_amick","de_det","","USS","Amick","Construction","Launched","1943-05-27","1943-05-27",
-"de_det|uss_amick","de_det","","USS","Amick","Fitting","___","1943-05-27","1943-07-01",
-"de_det|uss_amick","de_det","","USS","Amick","Fitting","Completed","1943-07-01","1943-07-01",
-"de_det|uss_amick","de_det","","USS","Amick","Active","___","1943-07-01","1947-05-16",
-"de_det|uss_amick","de_det","","USS","Amick","Reserve","___","1947-05-16","1955-06-14",
-"de_det|uss_amick","de_det","","USS","Amick","Reserve","Sold","1955-06-14","1955-06-14",
-"de_det|uss_amick","ff_asahi","","","Asahi","Reserve","Bought","1955-06-14","1955-06-14",
-"de_det|uss_amick","ff_asahi","","","Asahi","Active","___","1955-06-14","1975-06-01",
-"de_det|uss_amick","de_det","","USS","Amick","Active","___","1975-01-06","1975-06-15",
-"de_det|uss_amick","ff_asahi","","","Asahi","Active","Scrapped","1975-06-01","1975-06-01",
-"de_det|uss_amick","de_det","","USS","Amick","Active","Sold","1975-06-15","1975-06-15",
-"de_det|uss_atherton","de_det","","USS","Atherton","Construction","Laid Down","1943-01-01","1943-01-01",
-"de_det|uss_atherton","de_det","","USS","Atherton","Construction","___","1943-01-01","1943-05-27",
-"de_det|uss_atherton","de_det","","USS","Atherton","Construction","Launched","1943-05-27","1943-05-27",
-"de_det|uss_atherton","de_det","","USS","Atherton","Fitting","___","1943-05-27","1943-08-01",
-"de_det|uss_atherton","de_det","","USS","Atherton","Fitting","Completed","1943-08-01","1943-08-01",
-"de_det|uss_atherton","de_det","","USS","Atherton","Active","___","1943-08-01","1945-12-10",
-"de_det|uss_atherton","de_det","","USS","Atherton","Reserve","___","1945-12-10","1955-06-14",
-"de_det|uss_atherton","de_det","","USS","Atherton","Reserve","Sold","1955-06-14","1955-06-14",
-"de_det|uss_atherton","ff_asahi","","","Hatsuhi","Reserve","Bought","1955-06-14","1955-06-14",
-"de_det|uss_atherton","ff_asahi","","","Hatsuhi","Active","___","1955-06-14","1975-06-01",
-"de_det|uss_atherton","de_det","","USS","Atherton","Active","___","1975-01-06","1975-06-15",
-"de_det|uss_atherton","ff_asahi","","","Hatsuhi","Active","Scrapped","1975-06-01","1975-06-01",
-"de_det|uss_atherton","de_det","","USS","Atherton","Active","Sold","1975-06-15","1975-06-15",
-"de_det|uss_baker","de_det","","USS","Baker","Construction","Laid Down","1943-09-01","1943-09-01",
-"de_det|uss_baker","de_det","","USS","Baker","Construction","___","1943-09-01","1943-11-28",
-"de_det|uss_baker","de_det","","USS","Baker","Construction","Launched","1943-11-28","1943-11-28",
-"de_det|uss_baker","de_det","","USS","Baker","Fitting","___","1943-11-28","1943-12-01",
-"de_det|uss_baker","de_det","","USS","Baker","Fitting","Completed","1943-12-01","1943-12-01",
-"de_det|uss_baker","de_det","","USS","Baker","Active","___","1943-12-01","1946-03-04",
-"de_det|uss_baker","de_det","","USS","Baker","Reserve","___","1946-03-04","1952-03-29",
-"de_det|uss_baker","de_det","","USS","Baker","Reserve","Sold","1952-03-29","1952-03-29",
-"de_det|uss_bangust","de_det","","USS","Bangust","Construction","Laid Down","1943-02-01","1943-02-01",
-"de_det|uss_bangust","de_det","","USS","Bangust","Construction","___","1943-02-01","1943-06-06",
-"de_det|uss_bangust","de_det","","USS","Bangust","Construction","Launched","1943-06-06","1943-06-06",
-"de_det|uss_bangust","de_det","","USS","Bangust","Fitting","___","1943-06-06","1943-10-01",
-"de_det|uss_bangust","de_det","","USS","Bangust","Fitting","Completed","1943-10-01","1943-10-01",
-"de_det|uss_bangust","de_det","","USS","Bangust","Active","___","1943-10-01","1946-11-17",
-"de_det|uss_bangust","de_det","","USS","Bangust","Reserve","___","1946-11-17","1952-02-21",
-"de_det|uss_bangust","ff_aguirre","","","Castilla","Reserve","Bought","1951-10-26","1951-10-26",
-"de_det|uss_bangust","ff_aguirre","","","Castilla","Active","___","1951-10-26","1979-01-01",
-"de_det|uss_bangust","de_det","","USS","Bangust","Reserve","Sold","1952-02-21","1952-02-21",
-"de_det|uss_bangust","ff_aguirre","","","Castilla","Active","Scrapped","1979-01-01","1979-01-01",
-"de_det|uss_baron","de_det","","USS","Baron","Construction","Laid Down","1942-11-01","1942-11-01",
-"de_det|uss_baron","de_det","","USS","Baron","Construction","___","1942-11-01","1943-05-09",
-"de_det|uss_baron","de_det","","USS","Baron","Construction","Launched","1943-05-09","1943-05-09",
-"de_det|uss_baron","de_det","","USS","Baron","Fitting","___","1943-05-09","1943-07-01",
-"de_det|uss_baron","de_det","","USS","Baron","Fitting","Completed","1943-07-01","1943-07-01",
-"de_det|uss_baron","de_det","","USS","Baron","Active","___","1943-07-01","1946-04-26",
-"de_det|uss_baron","de_det","","USS","Baron","Reserve","___","1946-04-26","1952-05-14",
-"de_det|uss_baron","de_det","","USS","Baron","Reserve","Sold","1952-05-14","1952-05-14",
-"de_det|uss_booth","de_det","","USS","Booth","Construction","Laid Down","1943-01-01","1943-01-01",
-"de_det|uss_booth","de_det","","USS","Booth","Construction","___","1943-01-01","1943-06-21",
-"de_det|uss_booth","de_det","","USS","Booth","Construction","Launched","1943-06-21","1943-06-21",
-"de_det|uss_booth","de_det","","USS","Booth","Fitting","___","1943-06-21","1943-09-01",
-"de_det|uss_booth","de_det","","USS","Booth","Fitting","Completed","1943-09-01","1943-09-01",
-"de_det|uss_booth","de_det","","USS","Booth","Active","___","1943-09-01","1946-06-14",
-"de_det|uss_booth","de_det","","USS","Booth","Reserve","___","1946-06-14","1967-12-15",
-"de_det|uss_booth","de_det","","USS","Booth","Reserve","Sold","1967-12-15","1967-12-15",
-"de_det|uss_bostwick","de_det","","USS","Bostwick","Construction","Laid Down","1943-02-01","1943-02-01",
-"de_det|uss_bostwick","de_det","","USS","Bostwick","Construction","___","1943-02-01","1943-08-30",
-"de_det|uss_bostwick","de_det","","USS","Bostwick","Construction","Launched","1943-08-30","1943-08-30",
-"de_det|uss_bostwick","de_det","","USS","Bostwick","Fitting","___","1943-08-30","1943-12-01",
-"de_det|uss_bostwick","de_det","","USS","Bostwick","Fitting","Completed","1943-12-01","1943-12-01",
-"de_det|uss_bostwick","de_det","","USS","Bostwick","Active","___","1943-12-01","1946-04-30",
-"de_det|uss_bostwick","de_det","","USS","Bostwick","Reserve","___","1946-04-30","1949-02-10",
-"de_det|uss_bostwick","ff_tai_ho","","ROCS","Tai Tsang","Reserve","Bought","1949-02-01","1949-02-01",
-"de_det|uss_bostwick","ff_tai_ho","","ROCS","Tai Tsang","Active","___","1949-02-01","1973-01-01",
-"de_det|uss_bostwick","de_det","","USS","Bostwick","Reserve","Sold","1949-02-10","1949-02-10",
-"de_det|uss_bostwick","ff_tai_ho","","ROCS","Tai Tsang","Active","Scrapped","1973-01-01","1973-01-01",
-"de_det|uss_breeman","de_det","","USS","Breeman","Construction","Laid Down","1943-03-01","1943-03-01",
-"de_det|uss_breeman","de_det","","USS","Breeman","Construction","___","1943-03-01","1943-09-04",
-"de_det|uss_breeman","de_det","","USS","Breeman","Construction","Launched","1943-09-04","1943-09-04",
-"de_det|uss_breeman","de_det","","USS","Breeman","Fitting","___","1943-09-04","1943-12-01",
-"de_det|uss_breeman","de_det","","USS","Breeman","Fitting","Completed","1943-12-01","1943-12-01",
-"de_det|uss_breeman","de_det","","USS","Breeman","Active","___","1943-12-01","1946-04-26",
-"de_det|uss_breeman","de_det","","USS","Breeman","Reserve","___","1946-04-26","1948-12-22",
-"de_det|uss_breeman","de_det","","USS","Breeman","Reserve","Sold","1948-12-22","1948-12-22",
-"de_det|uss_breeman","ff_tai_ho","","ROCS","Tai Hu","Reserve","Bought","1949-02-01","1949-02-01",
-"de_det|uss_breeman","ff_tai_ho","","ROCS","Tai Hu","Active","___","1949-02-01","1975-01-01",
-"de_det|uss_breeman","ff_tai_ho","","ROCS","Tai Hu","Active","Scrapped","1975-01-01","1975-01-01",
-"de_det|uss_bright","de_det","","USS","Bright","Construction","Laid Down","1943-06-01","1943-06-01",
-"de_det|uss_bright","de_det","","USS","Bright","Construction","___","1943-06-01","1943-09-26",
-"de_det|uss_bright","de_det","","USS","Bright","Construction","Launched","1943-09-26","1943-09-26",
-"de_det|uss_bright","de_det","","USS","Bright","Fitting","___","1943-09-26","1944-06-01",
-"de_det|uss_bright","de_det","","USS","Bright","Fitting","Completed","1944-06-01","1944-06-01",
-"de_det|uss_bright","de_det","","USS","Bright","Active","___","1944-06-01","1946-04-19",
-"de_det|uss_bright","de_det","","USS","Bright","Reserve","___","1946-04-19","1950-11-11",
-"de_det|uss_bright","de_det","","USS","Bright","Reserve","Sold","1950-11-11","1950-11-11",
-"de_det|uss_bronstein","de_det","","USS","Bronstein","Construction","Laid Down","1943-08-01","1943-08-01",
-"de_det|uss_bronstein","de_det","","USS","Bronstein","Construction","___","1943-08-01","1943-11-14",
-"de_det|uss_bronstein","de_det","","USS","Bronstein","Construction","Launched","1943-11-14","1943-11-14",
-"de_det|uss_bronstein","de_det","","USS","Bronstein","Fitting","___","1943-11-14","1943-12-01",
-"de_det|uss_bronstein","de_det","","USS","Bronstein","Fitting","Completed","1943-12-01","1943-12-01",
-"de_det|uss_bronstein","de_det","","USS","Bronstein","Active","___","1943-12-01","1945-11-05",
-"de_det|uss_bronstein","de_det","","USS","Bronstein","Reserve","___","1945-11-05","1952-05-03",
-"de_det|uss_bronstein","de_det","","USS","Bronstein","Reserve","Sold","1952-05-03","1952-05-03",
-"de_det|uss_burrows","de_det","","USS","Burrows","Construction","Laid Down","1943-03-01","1943-03-01",
-"de_det|uss_burrows","de_det","","USS","Burrows","Construction","___","1943-03-01","1943-10-02",
-"de_det|uss_burrows","de_det","","USS","Burrows","Construction","Launched","1943-10-02","1943-10-02",
-"de_det|uss_burrows","de_det","","USS","Burrows","Fitting","___","1943-10-02","1943-12-01",
-"de_det|uss_burrows","de_det","","USS","Burrows","Fitting","Completed","1943-12-01","1943-12-01",
-"de_det|uss_burrows","de_det","","USS","Burrows","Active","___","1943-12-01","1946-06-14",
-"de_det|uss_burrows","de_det","","USS","Burrows","Reserve","___","1946-06-14","1950-09-23",
-"de_det|uss_burrows","ff_van_amstel","","HNLMS","Van Amstel","Reserve","Bought","1950-06-01","1950-06-01",
-"de_det|uss_burrows","ff_van_amstel","","HNLMS","Van Amstel","Active","___","1950-06-01","1967-12-01",
-"de_det|uss_burrows","de_det","","USS","Burrows","Reserve","Sold","1950-09-23","1950-09-23",
-"de_det|uss_burrows","ff_van_amstel","","HNLMS","Van Amstel","Active","Sold","1967-12-01","1967-12-01",
-"de_det|uss_cannon","de_det","","USS","Cannon","Construction","Laid Down","1942-11-01","1942-11-01",
-"de_det|uss_cannon","de_det","","USS","Cannon","Construction","___","1942-11-01","1943-05-25",
-"de_det|uss_cannon","de_det","","USS","Cannon","Construction","Launched","1943-05-25","1943-05-25",
-"de_det|uss_cannon","de_det","","USS","Cannon","Fitting","___","1943-05-25","1943-09-01",
-"de_det|uss_cannon","de_det","","USS","Cannon","Fitting","Completed","1943-09-01","1943-09-01",
-"de_det|uss_cannon","de_det","","USS","Cannon","Active","___","1943-09-01","1944-12-19",
-"de_det|uss_cannon","de_babitonga","","","Baependi","Active","Bought","1944-12-01","1944-12-01",
-"de_det|uss_cannon","de_babitonga","","","Baependi","Active","___","1944-12-01","1973-01-01",
-"de_det|uss_cannon","de_det","","USS","Cannon","Active","Sold","1944-12-19","1944-12-19",
-"de_det|uss_cannon","de_babitonga","","","Baependi","Active","Scrapped","1973-01-01","1973-01-01",
-"de_det|uss_carroll","de_det","","USS","Carroll","Construction","Laid Down","1943-01-01","1943-01-01",
-"de_det|uss_carroll","de_det","","USS","Carroll","Construction","___","1943-01-01","1943-06-21",
-"de_det|uss_carroll","de_det","","USS","Carroll","Construction","Launched","1943-06-21","1943-06-21",
-"de_det|uss_carroll","de_det","","USS","Carroll","Fitting","___","1943-06-21","1943-10-01",
-"de_det|uss_carroll","de_det","","USS","Carroll","Fitting","Completed","1943-10-01","1943-10-01",
-"de_det|uss_carroll","de_det","","USS","Carroll","Active","___","1943-10-01","1946-06-19",
-"de_det|uss_carroll","de_det","","USS","Carroll","Reserve","___","1946-06-19","1965-08-01",
-"de_det|uss_carroll","de_det","","USS","Carroll","Reserve","Scrapped","1965-08-01","1965-08-01",
-"de_det|uss_carter","de_det","","USS","Carter","Construction","Laid Down","1943-11-01","1943-11-01",
-"de_det|uss_carter","de_det","","USS","Carter","Construction","___","1943-11-01","1944-02-29",
-"de_det|uss_carter","de_det","","USS","Carter","Construction","Launched","1944-02-29","1944-02-29",
-"de_det|uss_carter","de_det","","USS","Carter","Fitting","___","1944-02-29","1944-05-01",
-"de_det|uss_carter","de_det","","USS","Carter","Fitting","Completed","1944-05-01","1944-05-01",
-"de_det|uss_carter","de_det","","USS","Carter","Active","___","1944-05-01","1946-04-10",
-"de_det|uss_carter","de_det","","USS","Carter","Reserve","___","1946-04-10","1949-02-10",
-"de_det|uss_carter","ff_tai_ho","","ROCS","Tai Chao","Reserve","Bought","1949-02-01","1949-02-01",
-"de_det|uss_carter","ff_tai_ho","","ROCS","Tai Chao","Active","___","1949-02-01","1973-01-01",
-"de_det|uss_carter","de_det","","USS","Carter","Reserve","Sold","1949-02-10","1949-02-10",
-"de_det|uss_carter","ff_tai_ho","","ROCS","Tai Chao","Active","Scrapped","1973-01-01","1973-01-01",
-"de_det|uss_cates","de_det","","USS","Cates","Construction","Laid Down","1943-03-01","1943-03-01",
-"de_det|uss_cates","de_det","","USS","Cates","Construction","___","1943-03-01","1943-10-10",
-"de_det|uss_cates","de_det","","USS","Cates","Construction","Launched","1943-10-10","1943-10-10",
-"de_det|uss_cates","de_det","","USS","Cates","Fitting","___","1943-10-10","1943-12-01",
-"de_det|uss_cates","de_det","","USS","Cates","Fitting","Completed","1943-12-01","1943-12-01",
-"de_det|uss_cates","de_det","","USS","Cates","Active","___","1943-12-01","1947-03-28",
-"de_det|uss_cates","de_det","","USS","Cates","Reserve","___","1947-03-28","1950-11-11",
-"de_det|uss_cates","de_det","","USS","Cates","Reserve","Sold","1950-11-11","1950-11-11",
-"de_det|uss_christopher","de_det","","USS","Christopher","Construction","Laid Down","1942-12-01","1942-12-01",
-"de_det|uss_christopher","de_det","","USS","Christopher","Construction","___","1942-12-01","1943-06-19",
-"de_det|uss_christopher","de_det","","USS","Christopher","Construction","Launched","1943-06-19","1943-06-19",
-"de_det|uss_christopher","de_det","","USS","Christopher","Fitting","___","1943-06-19","1943-10-01",
-"de_det|uss_christopher","de_det","","USS","Christopher","Fitting","Completed","1943-10-01","1943-10-01",
-"de_det|uss_christopher","de_det","","USS","Christopher","Active","___","1943-10-01","1944-12-19",
-"de_det|uss_christopher","de_babitonga","","","Benavente","Active","Bought","1944-12-01","1944-12-01",
-"de_det|uss_christopher","de_babitonga","","","Benavente","Active","___","1944-12-01","1964-01-01",
-"de_det|uss_christopher","de_det","","USS","Christopher","Active","Sold","1944-12-19","1944-12-19",
-"de_det|uss_christopher","de_babitonga","","","Benavente","Active","Scrapped","1964-01-01","1964-01-01",
-"de_det|uss_clarence_l_evans","de_det","","USS","Clarence L. Evans","Construction","Laid Down","1943-12-01","1943-12-01",
-"de_det|uss_clarence_l_evans","de_det","","USS","Clarence L. Evans","Construction","___","1943-12-01","1944-03-22",
-"de_det|uss_clarence_l_evans","de_det","","USS","Clarence L. Evans","Construction","Launched","1944-03-22","1944-03-22",
-"de_det|uss_clarence_l_evans","de_det","","USS","Clarence L. Evans","Fitting","___","1944-03-22","1944-06-01",
-"de_det|uss_clarence_l_evans","de_det","","USS","Clarence L. Evans","Fitting","Completed","1944-06-01","1944-06-01",
-"de_det|uss_clarence_l_evans","de_det","","USS","Clarence L. Evans","Active","___","1944-06-01","1947-05-29",
-"de_det|uss_clarence_l_evans","de_det","","USS","Clarence L. Evans","Reserve","___","1947-05-29","1952-04-18",
-"de_det|uss_clarence_l_evans","de_det","","USS","Clarence L. Evans","Reserve","Sold","1952-04-18","1952-04-18",
-"de_det|uss_coffman","de_det","","USS","Coffman","Construction","Laid Down","1943-09-01","1943-09-01",
-"de_det|uss_coffman","de_det","","USS","Coffman","Construction","___","1943-09-01","1943-11-28",
-"de_det|uss_coffman","de_det","","USS","Coffman","Construction","Launched","1943-11-28","1943-11-28",
-"de_det|uss_coffman","de_det","","USS","Coffman","Fitting","___","1943-11-28","1943-12-01",
-"de_det|uss_coffman","de_det","","USS","Coffman","Fitting","Completed","1943-12-01","1943-12-01",
-"de_det|uss_coffman","de_det","","USS","Coffman","Active","___","1943-12-01","1946-04-30",
-"de_det|uss_coffman","de_det","","USS","Coffman","Reserve","___","1946-04-30","1972-07-01",
-"de_det|uss_coffman","de_det","","USS","Coffman","Reserve","Scrapped","1972-07-01","1972-07-01",
-"de_det|uss_cooner","de_det","","USS","Cooner","Construction","Laid Down","1943-02-01","1943-02-01",
-"de_det|uss_cooner","de_det","","USS","Cooner","Construction","___","1943-02-01","1943-07-25",
-"de_det|uss_cooner","de_det","","USS","Cooner","Construction","Launched","1943-07-25","1943-07-25",
-"de_det|uss_cooner","de_det","","USS","Cooner","Fitting","___","1943-07-25","1943-08-01",
-"de_det|uss_cooner","de_det","","USS","Cooner","Fitting","Completed","1943-08-01","1943-08-01",
-"de_det|uss_cooner","de_det","","USS","Cooner","Active","___","1943-08-01","1946-06-25",
-"de_det|uss_cooner","de_det","","USS","Cooner","Reserve","___","1946-06-25","1972-07-01",
-"de_det|uss_cooner","de_det","","USS","Cooner","Reserve","Scrapped","1972-07-01","1972-07-01",
-"de_det|uss_corbesier","de_det","","USS","Corbesier","Construction","Laid Down","1943-04-01","1943-04-01",
-"de_det|uss_corbesier","de_det","","USS","Corbesier","Construction","___","1943-04-01","1943-11-11",
-"de_det|uss_corbesier","de_det","","USS","Corbesier","Construction","Launched","1943-11-11","1943-11-11",
-"de_det|uss_corbesier","de_det","","USS","Corbesier","Fitting","___","1943-11-11","1944-01-01",
-"de_det|uss_corbesier","de_det","","USS","Corbesier","Fitting","Sold","1944-01-01","1944-01-01",
-"de_det|uss_cronin","de_det","","USS","Cronin","Construction","Laid Down","1943-05-01","1943-05-01",
-"de_det|uss_cronin","de_det","","USS","Cronin","Construction","___","1943-05-01","1943-11-27",
-"de_det|uss_cronin","de_det","","USS","Cronin","Construction","Launched","1943-11-27","1943-11-27",
-"de_det|uss_cronin","de_det","","USS","Cronin","Fitting","___","1943-11-27","1944-01-01",
-"de_det|uss_cronin","de_det","","USS","Cronin","Fitting","Sold","1944-01-01","1944-01-01",
-"de_det|uss_crosley","de_det","","USS","Crosley","Construction","Laid Down","1943-06-01","1943-06-01",
-"de_det|uss_crosley","de_det","","USS","Crosley","Construction","___","1943-06-01","1943-12-17",
-"de_det|uss_crosley","de_det","","USS","Crosley","Construction","Launched","1943-12-17","1943-12-17",
-"de_det|uss_crosley","de_det","","USS","Crosley","Fitting","___","1943-12-17","1944-02-01",
-"de_det|uss_crosley","de_det","","USS","Crosley","Fitting","Sold","1944-02-01","1944-02-01",
-"de_det|uss_curtis_w_w_howard","de_det","","USS","Curtis W. W. Howard","Construction","Laid Down","1943-08-01","1943-08-01",
-"de_det|uss_curtis_w_w_howard","de_det","","USS","Curtis W. W. Howard","Construction","___","1943-08-01","1944-03-26",
-"de_det|uss_curtis_w_w_howard","de_det","","USS","Curtis W. W. Howard","Construction","Launched","1944-03-26","1944-03-26",
-"de_det|uss_curtis_w_w_howard","de_det","","USS","Curtis W. W. Howard","Fitting","___","1944-03-26","1944-09-01",
-"de_det|uss_curtis_w_w_howard","de_det","","USS","Curtis W. W. Howard","Fitting","Scrapped","1944-09-01","1944-09-01",
-"de_det|uss_curtis_w_w_howard","de_det","","USS","Curtis W. W. Howard","Fitting","Cancelled","1944-09-01","1944-09-01",
-"de_det|uss_earl_k_olsen","de_det","","USS","Earl K. Olsen","Construction","Laid Down","1943-03-01","1943-03-01",
-"de_det|uss_earl_k_olsen","de_det","","USS","Earl K. Olsen","Construction","___","1943-03-01","1944-02-13",
-"de_det|uss_earl_k_olsen","de_det","","USS","Earl K. Olsen","Construction","Launched","1944-02-13","1944-02-13",
-"de_det|uss_earl_k_olsen","de_det","","USS","Earl K. Olsen","Fitting","___","1944-02-13","1944-04-01",
-"de_det|uss_earl_k_olsen","de_det","","USS","Earl K. Olsen","Fitting","Completed","1944-04-01","1944-04-01",
-"de_det|uss_earl_k_olsen","de_det","","USS","Earl K. Olsen","Active","___","1944-04-01","1946-06-17",
-"de_det|uss_earl_k_olsen","de_det","","USS","Earl K. Olsen","Reserve","___","1946-06-17","1950-11-21",
-"de_det|uss_earl_k_olsen","de_det","","USS","Earl K. Olsen","Training","___","1950-11-21","1958-02-25",
-"de_det|uss_earl_k_olsen","de_det","","USS","Earl K. Olsen","Reserve","___","1958-02-25","1972-08-01",
-"de_det|uss_earl_k_olsen","de_det","","USS","Earl K. Olsen","Reserve","Scrapped","1972-08-01","1972-08-01",
-"de_det|uss_ebert","de_det","","USS","Ebert","Construction","Laid Down","1943-04-01","1943-04-01",
-"de_det|uss_ebert","de_det","","USS","Ebert","Construction","___","1943-04-01","1944-05-11",
-"de_det|uss_ebert","de_det","","USS","Ebert","Construction","Launched","1944-05-11","1944-05-11",
-"de_det|uss_ebert","de_det","","USS","Ebert","Fitting","___","1944-05-11","1944-06-01",
-"de_det|uss_ebert","de_det","","USS","Ebert","Fitting","Completed","1944-06-01","1944-06-01",
-"de_det|uss_ebert","de_det","","USS","Ebert","Active","___","1944-06-01","1946-06-14",
-"de_det|uss_ebert","de_det","","USS","Ebert","Reserve","___","1946-06-14","1951-03-01",
-"de_det|uss_ebert","de_det","","USS","Ebert","Reserve","Sold","1951-03-01","1951-03-01",
-"de_det|uss_ebert","ff_leon","","","Ierax","Reserve","Bought","1951-03-15","1951-03-15",
-"de_det|uss_ebert","ff_leon","","","Ierax","Active","___","1951-03-15","1991-08-01",
-"de_det|uss_ebert","ff_leon","","","Ierax","Active","Scrapped","1991-08-01","1991-08-01",
-"de_det|uss_eisner","de_det","","USS","Eisner","Construction","Laid Down","1943-09-01","1943-09-01",
-"de_det|uss_eisner","de_det","","USS","Eisner","Construction","___","1943-09-01","1943-12-12",
-"de_det|uss_eisner","de_det","","USS","Eisner","Construction","Launched","1943-12-12","1943-12-12",
-"de_det|uss_eisner","de_det","","USS","Eisner","Fitting","___","1943-12-12","1944-01-01",
-"de_det|uss_eisner","de_det","","USS","Eisner","Fitting","Completed","1944-01-01","1944-01-01",
-"de_det|uss_eisner","de_det","","USS","Eisner","Active","___","1944-01-01","1946-07-15",
-"de_det|uss_eisner","de_det","","USS","Eisner","Reserve","___","1946-07-15","1951-03-01",
-"de_det|uss_eisner","ff_van_ewijck","","HNLMS","De Zeeuw","Reserve","Bought","1951-03-01","1951-03-01",
-"de_det|uss_eisner","de_det","","USS","Eisner","Reserve","Sold","1951-03-01","1951-03-01",
-"de_det|uss_eisner","ff_van_ewijck","","HNLMS","De Zeeuw","Active","___","1951-03-01","1967-12-01",
-"de_det|uss_eisner","ff_van_ewijck","","HNLMS","De Zeeuw","Active","Sold","1967-12-01","1967-12-01",
-"de_det|uss_eldridge","de_det","","USS","Eldridge","Construction","Laid Down","1943-02-01","1943-02-01",
-"de_det|uss_eldridge","de_det","","USS","Eldridge","Construction","___","1943-02-01","1943-07-25",
-"de_det|uss_eldridge","de_det","","USS","Eldridge","Construction","Launched","1943-07-25","1943-07-25",
-"de_det|uss_eldridge","de_det","","USS","Eldridge","Fitting","___","1943-07-25","1943-08-01",
-"de_det|uss_eldridge","de_det","","USS","Eldridge","Fitting","Completed","1943-08-01","1943-08-01",
-"de_det|uss_eldridge","de_det","","USS","Eldridge","Active","___","1943-08-01","1946-06-17",
-"de_det|uss_eldridge","de_det","","USS","Eldridge","Reserve","___","1946-06-17","1951-03-26",
-"de_det|uss_eldridge","ff_leon","","","Leon","Reserve","Bought","1951-01-15","1951-01-15",
-"de_det|uss_eldridge","ff_leon","","","Leon","Active","___","1951-01-15","1992-11-01",
-"de_det|uss_eldridge","de_det","","USS","Eldridge","Reserve","Sold","1951-03-26","1951-03-26",
-"de_det|uss_eldridge","ff_leon","","","Leon","Active","Scrapped","1992-11-01","1992-11-01",
-"de_det|uss_gandy","de_det","","USS","Gandy","Construction","Laid Down","1943-03-01","1943-03-01",
-"de_det|uss_gandy","de_det","","USS","Gandy","Construction","___","1943-03-01","1943-12-12",
-"de_det|uss_gandy","de_det","","USS","Gandy","Construction","Launched","1943-12-12","1943-12-12",
-"de_det|uss_gandy","de_det","","USS","Gandy","Fitting","___","1943-12-12","1944-02-01",
-"de_det|uss_gandy","de_det","","USS","Gandy","Fitting","Completed","1944-02-01","1944-02-01",
-"de_det|uss_gandy","de_det","","USS","Gandy","Active","___","1944-02-01","1946-06-17",
-"de_det|uss_gandy","de_det","","USS","Gandy","Reserve","___","1946-06-17","1951-01-10",
-"de_det|uss_gandy","de_det","","USS","Gandy","Reserve","Sold","1951-01-10","1951-01-10",
-"de_det|uss_gandy","de_aldebaran_1951","","","Altair","Reserve","Bought","1951-01-10","1951-01-10",
-"de_det|uss_gandy","de_aldebaran_1951","","","Altair","Active","___","1951-01-10","1971-01-01",
-"de_det|uss_gandy","de_aldebaran_1951","","","Altair","Active","Scrapped","1971-01-01","1971-01-01",
-"de_det|uss_garfield_thomas","de_det","","USS","Garfield Thomas","Construction","Laid Down","1943-09-01","1943-09-01",
-"de_det|uss_garfield_thomas","de_det","","USS","Garfield Thomas","Construction","___","1943-09-01","1943-12-12",
-"de_det|uss_garfield_thomas","de_det","","USS","Garfield Thomas","Construction","Launched","1943-12-12","1943-12-12",
-"de_det|uss_garfield_thomas","de_det","","USS","Garfield Thomas","Fitting","___","1943-12-12","1944-01-01",
-"de_det|uss_garfield_thomas","de_det","","USS","Garfield Thomas","Fitting","Completed","1944-01-01","1944-01-01",
-"de_det|uss_garfield_thomas","de_det","","USS","Garfield Thomas","Active","___","1944-01-01","1947-03-27",
-"de_det|uss_garfield_thomas","de_det","","USS","Garfield Thomas","Reserve","___","1947-03-27","1951-01-15",
-"de_det|uss_garfield_thomas","de_det","","USS","Garfield Thomas","Reserve","Sold","1951-01-15","1951-01-15",
-"de_det|uss_garfield_thomas","ff_leon","","","Panthir","Reserve","Bought","1951-01-15","1951-01-15",
-"de_det|uss_garfield_thomas","ff_leon","","","Panthir","Active","___","1951-01-15","1992-01-01",
-"de_det|uss_garfield_thomas","ff_leon","","","Panthir","Active","Scrapped","1992-01-01","1992-01-01",
-"de_det|uss_gaynier","de_det","","USS","Gaynier","Construction","Laid Down","1943-08-01","1943-08-01",
-"de_det|uss_gaynier","de_det","","USS","Gaynier","Construction","___","1943-08-01","1944-01-30",
-"de_det|uss_gaynier","de_det","","USS","Gaynier","Construction","Launched","1944-01-30","1944-01-30",
-"de_det|uss_gaynier","de_det","","USS","Gaynier","Fitting","___","1944-01-30","1944-09-01",
-"de_det|uss_gaynier","de_det","","USS","Gaynier","Fitting","Scrapped","1944-09-01","1944-09-01",
-"de_det|uss_gaynier","de_det","","USS","Gaynier","Fitting","Cancelled","1944-09-01","1944-09-01",
-"de_det|uss_george_m_campbell","de_det","","USS","George M. Campbell","Construction","Laid Down","1943-10-01","1943-10-01",
-"de_det|uss_george_m_campbell","de_det","","USS","George M. Campbell","Construction","___","1943-10-01","1944-10-15",
-"de_det|uss_george_m_campbell","de_det","","USS","George M. Campbell","Construction","Launched","1944-10-15","1944-10-15",
-"de_det|uss_george_m_campbell","de_det","","USS","George M. Campbell","Fitting","___","1944-10-15","1944-11-01",
-"de_det|uss_george_m_campbell","de_det","","USS","George M. Campbell","Fitting","Cancelled","1944-11-01","1944-11-01",
-"de_det|uss_george_m_campbell","de_det","","USS","George M. Campbell","Fitting","Scrapped","1944-11-01","1944-11-01",
-"de_det|uss_gustafson","de_det","","USS","Gustafson","Construction","Laid Down","1943-07-01","1943-07-01",
-"de_det|uss_gustafson","de_det","","USS","Gustafson","Construction","___","1943-07-01","1943-10-03",
-"de_det|uss_gustafson","de_det","","USS","Gustafson","Construction","Launched","1943-10-03","1943-10-03",
-"de_det|uss_gustafson","de_det","","USS","Gustafson","Fitting","___","1943-10-03","1943-11-01",
-"de_det|uss_gustafson","de_det","","USS","Gustafson","Fitting","Completed","1943-11-01","1943-11-01",
-"de_det|uss_gustafson","de_det","","USS","Gustafson","Active","___","1943-11-01","1946-06-26",
-"de_det|uss_gustafson","de_det","","USS","Gustafson","Reserve","___","1946-06-26","1950-10-23",
-"de_det|uss_gustafson","ff_van_ewijck","","HNLMS","Van Ewijck","Reserve","Bought","1950-10-01","1950-10-01",
-"de_det|uss_gustafson","ff_van_ewijck","","HNLMS","Van Ewijck","Active","___","1950-10-01","1967-12-01",
-"de_det|uss_gustafson","de_det","","USS","Gustafson","Reserve","Sold","1950-10-23","1950-10-23",
-"de_det|uss_gustafson","ff_van_ewijck","","HNLMS","Van Ewijck","Active","Sold","1967-12-01","1967-12-01",
-"de_det|uss_hemminger","de_det","","USS","Hemminger","Construction","Laid Down","1943-05-01","1943-05-01",
-"de_det|uss_hemminger","de_det","","USS","Hemminger","Construction","___","1943-05-01","1943-09-12",
-"de_det|uss_hemminger","de_det","","USS","Hemminger","Construction","Launched","1943-09-12","1943-09-12",
-"de_det|uss_hemminger","de_det","","USS","Hemminger","Fitting","___","1943-09-12","1944-05-01",
-"de_det|uss_hemminger","de_det","","USS","Hemminger","Fitting","Completed","1944-05-01","1944-05-01",
-"de_det|uss_hemminger","de_det","","USS","Hemminger","Active","___","1944-05-01","1946-06-17",
-"de_det|uss_hemminger","de_det","","USS","Hemminger","Reserve","___","1946-06-17","1950-12-01",
-"de_det|uss_hemminger","de_det","","USS","Hemminger","Active","___","1950-12-01","1958-02-21",
-"de_det|uss_hemminger","de_det","","USS","Hemminger","Reserve","___","1958-02-21","1959-07-22",
-"de_det|uss_hemminger","de_det","","USS","Hemminger","Reserve","Sold","1959-07-22","1959-07-22",
-"de_det|uss_herzog","de_det","","USS","Herzog","Construction","Laid Down","1943-05-01","1943-05-01",
-"de_det|uss_herzog","de_det","","USS","Herzog","Construction","___","1943-05-01","1943-09-05",
-"de_det|uss_herzog","de_det","","USS","Herzog","Construction","Launched","1943-09-05","1943-09-05",
-"de_det|uss_herzog","de_det","","USS","Herzog","Fitting","___","1943-09-05","1943-10-01",
-"de_det|uss_herzog","de_det","","USS","Herzog","Fitting","Completed","1943-10-01","1943-10-01",
-"de_det|uss_herzog","de_det","","USS","Herzog","Active","___","1943-10-01","1944-08-01",
-"de_det|uss_herzog","de_det","","USS","Herzog","Active","Sold","1944-08-01","1944-08-01",
-"de_det|uss_herzog","de_babitonga","","","Beberibe","Active","Bought","1944-08-01","1944-08-01",
-"de_det|uss_herzog","de_babitonga","","","Beberibe","Active","___","1944-08-01","1968-01-01",
-"de_det|uss_herzog","de_babitonga","","","Beberibe","Active","Scrapped","1968-01-01","1968-01-01",
-"de_det|uss_hilbert","de_det","","USS","Hilbert","Construction","Laid Down","1943-03-01","1943-03-01",
-"de_det|uss_hilbert","de_det","","USS","Hilbert","Construction","___","1943-03-01","1943-07-18",
-"de_det|uss_hilbert","de_det","","USS","Hilbert","Construction","Launched","1943-07-18","1943-07-18",
-"de_det|uss_hilbert","de_det","","USS","Hilbert","Fitting","___","1943-07-18","1944-02-01",
-"de_det|uss_hilbert","de_det","","USS","Hilbert","Fitting","Completed","1944-02-01","1944-02-01",
-"de_det|uss_hilbert","de_det","","USS","Hilbert","Active","___","1944-02-01","1946-06-19",
-"de_det|uss_hilbert","de_det","","USS","Hilbert","Reserve","___","1946-06-19","1972-08-01",
-"de_det|uss_hilbert","de_det","","USS","Hilbert","Reserve","Scrapped","1972-08-01","1972-08-01",
-"de_det|uss_john_j_van_buren","de_det","","USS","John J. van Buren","Construction","Laid Down","1943-08-01","1943-08-01",
-"de_det|uss_john_j_van_buren","de_det","","USS","John J. van Buren","Construction","___","1943-08-01","1944-01-16",
-"de_det|uss_john_j_van_buren","de_det","","USS","John J. van Buren","Construction","Launched","1944-01-16","1944-01-16",
-"de_det|uss_john_j_van_buren","de_det","","USS","John J. van Buren","Fitting","___","1944-01-16","1944-09-01",
-"de_det|uss_john_j_van_buren","de_det","","USS","John J. van Buren","Fitting","Scrapped","1944-09-01","1944-09-01",
-"de_det|uss_john_j_van_buren","de_det","","USS","John J. van Buren","Fitting","Cancelled","1944-09-01","1944-09-01",
-"de_det|uss_kyne","de_det","","USS","Kyne","Construction","Laid Down","1943-04-01","1943-04-01",
-"de_det|uss_kyne","de_det","","USS","Kyne","Construction","___","1943-04-01","1943-08-15",
-"de_det|uss_kyne","de_det","","USS","Kyne","Construction","Launched","1943-08-15","1943-08-15",
-"de_det|uss_kyne","de_det","","USS","Kyne","Fitting","___","1943-08-15","1944-04-01",
-"de_det|uss_kyne","de_det","","USS","Kyne","Fitting","Completed","1944-04-01","1944-04-01",
-"de_det|uss_kyne","de_det","","USS","Kyne","Active","___","1944-04-01","1946-06-14",
-"de_det|uss_kyne","de_det","","USS","Kyne","Reserve","___","1946-06-14","1950-11-21",
-"de_det|uss_kyne","de_det","","USS","Kyne","Active","___","1950-11-21","1960-06-17",
-"de_det|uss_kyne","de_det","","USS","Kyne","Reserve","___","1960-06-17","1972-08-01",
-"de_det|uss_kyne","de_det","","USS","Kyne","Reserve","Scrapped","1972-08-01","1972-08-01",
-"de_det|uss_lamons","de_det","","USS","Lamons","Construction","Laid Down","1943-04-01","1943-04-01",
-"de_det|uss_lamons","de_det","","USS","Lamons","Construction","___","1943-04-01","1943-08-01",
-"de_det|uss_lamons","de_det","","USS","Lamons","Construction","Launched","1943-08-01","1943-08-01",
-"de_det|uss_lamons","de_det","","USS","Lamons","Fitting","___","1943-08-01","1944-02-01",
-"de_det|uss_lamons","de_det","","USS","Lamons","Fitting","Completed","1944-02-01","1944-02-01",
-"de_det|uss_lamons","de_det","","USS","Lamons","Active","___","1944-02-01","1946-06-14",
-"de_det|uss_lamons","de_det","","USS","Lamons","Reserve","___","1946-06-14","1972-08-01",
-"de_det|uss_lamons","de_det","","USS","Lamons","Reserve","Scrapped","1972-08-01","1972-08-01",
-"de_det|uss_levy","de_det","","USS","Levy","Construction","Laid Down","1942-10-01","1942-10-01",
-"de_det|uss_levy","de_det","","USS","Levy","Construction","___","1942-10-01","1943-03-28",
-"de_det|uss_levy","de_det","","USS","Levy","Construction","Launched","1943-03-28","1943-03-28",
-"de_det|uss_levy","de_det","","USS","Levy","Fitting","___","1943-03-28","1943-05-01",
-"de_det|uss_levy","de_det","","USS","Levy","Fitting","Completed","1943-05-01","1943-05-01",
-"de_det|uss_levy","de_det","","USS","Levy","Active","___","1943-05-01","1947-04-04",
-"de_det|uss_levy","de_det","","USS","Levy","Reserve","___","1947-04-04","1973-08-02",
-"de_det|uss_levy","de_det","","USS","Levy","Reserve","Scrapped","1973-08-02","1973-08-02",
-"de_det|uss_marts","de_det","","USS","Marts","Construction","Laid Down","1943-04-01","1943-04-01",
-"de_det|uss_marts","de_det","","USS","Marts","Construction","___","1943-04-01","1943-08-08",
-"de_det|uss_marts","de_det","","USS","Marts","Construction","Launched","1943-08-08","1943-08-08",
-"de_det|uss_marts","de_det","","USS","Marts","Fitting","___","1943-08-08","1943-09-01",
-"de_det|uss_marts","de_det","","USS","Marts","Fitting","Completed","1943-09-01","1943-09-01",
-"de_det|uss_marts","de_det","","USS","Marts","Active","___","1943-09-01","1945-03-20",
-"de_det|uss_marts","de_babitonga","","","Bocaina","Active","Bought","1945-03-01","1945-03-01",
-"de_det|uss_marts","de_babitonga","","","Bocaina","Active","___","1945-03-01","1975-01-01",
-"de_det|uss_marts","de_det","","USS","Marts","Active","Sold","1945-03-20","1945-03-20",
-"de_det|uss_marts","de_babitonga","","","Bocaina","Active","Scrapped","1975-01-01","1975-01-01",
-"de_det|uss_mcann","de_det","","USS","McAnn","Construction","Laid Down","1943-05-01","1943-05-01",
-"de_det|uss_mcann","de_det","","USS","McAnn","Construction","___","1943-05-01","1943-09-05",
-"de_det|uss_mcann","de_det","","USS","McAnn","Construction","Launched","1943-09-05","1943-09-05",
-"de_det|uss_mcann","de_det","","USS","McAnn","Fitting","___","1943-09-05","1943-10-01",
-"de_det|uss_mcann","de_det","","USS","McAnn","Fitting","Completed","1943-10-01","1943-10-01",
-"de_det|uss_mcann","de_det","","USS","McAnn","Active","___","1943-10-01","1944-08-15",
-"de_det|uss_mcann","de_babitonga","","","Bauru","Active","Bought","1944-08-01","1944-08-01",
-"de_det|uss_mcann","de_babitonga","","","Bauru","Active","___","1944-08-01","1981-09-01",
-"de_det|uss_mcann","de_det","","USS","McAnn","Active","Sold","1944-08-15","1944-08-15",
-"de_det|uss_mcann","de_babitonga","","","Bauru","Active","Scrapped","1981-09-01","1981-09-01",
-"de_det|uss_mcclelland","de_det","","USS","McClelland","Construction","Laid Down","1943-07-01","1943-07-01",
-"de_det|uss_mcclelland","de_det","","USS","McClelland","Construction","___","1943-07-01","1943-11-28",
-"de_det|uss_mcclelland","de_det","","USS","McClelland","Construction","Launched","1943-11-28","1943-11-28",
-"de_det|uss_mcclelland","de_det","","USS","McClelland","Fitting","___","1943-11-28","1944-09-01",
-"de_det|uss_mcclelland","de_det","","USS","McClelland","Fitting","Completed","1944-09-01","1944-09-01",
-"de_det|uss_mcclelland","de_det","","USS","McClelland","Active","___","1944-09-01","1946-05-15",
-"de_det|uss_mcclelland","de_det","","USS","McClelland","Reserve","___","1946-05-15","1950-07-14",
-"de_det|uss_mcclelland","de_det","","USS","McClelland","Active","___","1950-07-14","1960-09-12",
-"de_det|uss_mcclelland","de_det","","USS","McClelland","Reserve","___","1960-09-12","1972-08-01",
-"de_det|uss_mcclelland","de_det","","USS","McClelland","Reserve","Scrapped","1972-08-01","1972-08-01",
-"de_det|uss_mcconnell","de_det","","USS","McConnell","Construction","Laid Down","1942-10-01","1942-10-01",
-"de_det|uss_mcconnell","de_det","","USS","McConnell","Construction","___","1942-10-01","1943-03-28",
-"de_det|uss_mcconnell","de_det","","USS","McConnell","Construction","Launched","1943-03-28","1943-03-28",
-"de_det|uss_mcconnell","de_det","","USS","McConnell","Fitting","___","1943-03-28","1943-05-01",
-"de_det|uss_mcconnell","de_det","","USS","McConnell","Fitting","Completed","1943-05-01","1943-05-01",
-"de_det|uss_mcconnell","de_det","","USS","McConnell","Active","___","1943-05-01","1946-06-29",
-"de_det|uss_mcconnell","de_det","","USS","McConnell","Reserve","___","1946-06-29","1972-10-01",
-"de_det|uss_mcconnell","de_det","","USS","McConnell","Reserve","Scrapped","1972-10-01","1972-10-01",
-"de_det|uss_micka","de_det","","USS","Micka","Construction","Laid Down","1943-05-01","1943-05-01",
-"de_det|uss_micka","de_det","","USS","Micka","Construction","___","1943-05-01","1943-08-22",
-"de_det|uss_micka","de_det","","USS","Micka","Construction","Launched","1943-08-22","1943-08-22",
-"de_det|uss_micka","de_det","","USS","Micka","Fitting","___","1943-08-22","1943-09-01",
-"de_det|uss_micka","de_det","","USS","Micka","Fitting","Completed","1943-09-01","1943-09-01",
-"de_det|uss_micka","de_det","","USS","Micka","Active","___","1943-09-01","1946-06-14",
-"de_det|uss_micka","de_det","","USS","Micka","Reserve","___","1946-06-14","1965-08-01",
-"de_det|uss_micka","de_det","","USS","Micka","Reserve","Scrapped","1965-08-01","1965-08-01",
-"de_det|uss_milton_lewis","de_det","","USS","Milton Lewis","Construction","Laid Down","1943-08-01","1943-08-01",
-"de_det|uss_milton_lewis","de_det","","USS","Milton Lewis","Construction","___","1943-08-01","1944-08-06",
-"de_det|uss_milton_lewis","de_det","","USS","Milton Lewis","Construction","Launched","1944-08-06","1944-08-06",
-"de_det|uss_milton_lewis","de_det","","USS","Milton Lewis","Fitting","___","1944-08-06","1944-09-01",
-"de_det|uss_milton_lewis","de_det","","USS","Milton Lewis","Fitting","Cancelled","1944-09-01","1944-09-01",
-"de_det|uss_milton_lewis","de_det","","USS","Milton Lewis","Fitting","Scrapped","1944-09-01","1944-09-01",
-"de_det|uss_muir","de_det","","USS","Muir","Construction","Laid Down","1943-06-01","1943-06-01",
-"de_det|uss_muir","de_det","","USS","Muir","Construction","___","1943-06-01","1944-06-04",
-"de_det|uss_muir","de_det","","USS","Muir","Construction","Launched","1944-06-04","1944-06-04",
-"de_det|uss_muir","de_det","","USS","Muir","Fitting","___","1944-06-04","1944-08-01",
-"de_det|uss_muir","de_det","","USS","Muir","Fitting","Completed","1944-08-01","1944-08-01",
-"de_det|uss_muir","de_det","","USS","Muir","Active","___","1944-08-01","1947-09-01",
-"de_det|uss_muir","de_det","","USS","Muir","Reserve","___","1947-09-01","1956-02-02",
-"de_det|uss_muir","ff_gyeonggi","","ROKS","Gyeonggi","Reserve","Bought","1956-02-01","1956-02-01",
-"de_det|uss_muir","ff_gyeonggi","","ROKS","Gyeonggi","Active","___","1956-02-01","1977-12-01",
-"de_det|uss_muir","de_det","","USS","Muir","Reserve","Sold","1956-02-02","1956-02-02",
-"de_det|uss_muir","ff_gyeonggi","","ROKS","Gyeonggi","Active","Scrapped","1977-12-01","1977-12-01",
-"de_det|uss_neal_a_scott","de_det","","USS","Neal A. Scott","Construction","Laid Down","1943-06-01","1943-06-01",
-"de_det|uss_neal_a_scott","de_det","","USS","Neal A. Scott","Construction","___","1943-06-01","1944-06-04",
-"de_det|uss_neal_a_scott","de_det","","USS","Neal A. Scott","Construction","Launched","1944-06-04","1944-06-04",
-"de_det|uss_neal_a_scott","de_det","","USS","Neal A. Scott","Fitting","___","1944-06-04","1944-07-01",
-"de_det|uss_neal_a_scott","de_det","","USS","Neal A. Scott","Fitting","Completed","1944-07-01","1944-07-01",
-"de_det|uss_neal_a_scott","de_det","","USS","Neal A. Scott","Active","___","1944-07-01","1946-04-30",
-"de_det|uss_neal_a_scott","de_det","","USS","Neal A. Scott","Reserve","___","1946-04-30","1968-06-01",
-"de_det|uss_neal_a_scott","de_det","","USS","Neal A. Scott","Reserve","Scrapped","1968-06-01","1968-06-01",
-"de_det|uss_o`neill","de_det","","USS","O`Neill","Construction","Laid Down","1943-08-01","1943-08-01",
-"de_det|uss_o`neill","de_det","","USS","O`Neill","Construction","___","1943-08-01","1943-11-14",
-"de_det|uss_o`neill","de_det","","USS","O`Neill","Construction","Launched","1943-11-14","1943-11-14",
-"de_det|uss_o`neill","de_det","","USS","O`Neill","Fitting","___","1943-11-14","1943-12-01",
-"de_det|uss_o`neill","de_det","","USS","O`Neill","Fitting","Completed","1943-12-01","1943-12-01",
-"de_det|uss_o`neill","de_det","","USS","O`Neill","Active","___","1943-12-01","1946-05-02",
-"de_det|uss_o`neill","de_det","","USS","O`Neill","Reserve","___","1946-05-02","1950-10-23",
-"de_det|uss_o`neill","ff_van_ewijck","","HNLMS","Dubois","Reserve","Bought","1950-10-01","1950-10-01",
-"de_det|uss_o`neill","ff_van_ewijck","","HNLMS","Dubois","Active","___","1950-10-01","1967-12-01",
-"de_det|uss_o`neill","de_det","","USS","O`Neill","Reserve","Sold","1950-10-23","1950-10-23",
-"de_det|uss_o`neill","ff_van_ewijck","","HNLMS","Dubois","Active","Sold","1967-12-01","1967-12-01",
-"de_det|uss_osterhaus","de_det","","USS","Osterhaus","Construction","Laid Down","1942-11-01","1942-11-01",
-"de_det|uss_osterhaus","de_det","","USS","Osterhaus","Construction","___","1942-11-01","1943-04-18",
-"de_det|uss_osterhaus","de_det","","USS","Osterhaus","Construction","Launched","1943-04-18","1943-04-18",
-"de_det|uss_osterhaus","de_det","","USS","Osterhaus","Fitting","___","1943-04-18","1943-06-01",
-"de_det|uss_osterhaus","de_det","","USS","Osterhaus","Fitting","Completed","1943-06-01","1943-06-01",
-"de_det|uss_osterhaus","de_det","","USS","Osterhaus","Active","___","1943-06-01","1946-06-26",
-"de_det|uss_osterhaus","de_det","","USS","Osterhaus","Reserve","___","1946-06-26","1972-11-01",
-"de_det|uss_osterhaus","de_det","","USS","Osterhaus","Reserve","Scrapped","1972-11-01","1972-11-01",
-"de_det|uss_oswald","de_det","","USS","Oswald","Construction","Laid Down","1943-04-01","1943-04-01",
-"de_det|uss_oswald","de_det","","USS","Oswald","Construction","___","1943-04-01","1944-04-25",
-"de_det|uss_oswald","de_det","","USS","Oswald","Construction","Launched","1944-04-25","1944-04-25",
-"de_det|uss_oswald","de_det","","USS","Oswald","Fitting","___","1944-04-25","1944-06-01",
-"de_det|uss_oswald","de_det","","USS","Oswald","Fitting","Completed","1944-06-01","1944-06-01",
-"de_det|uss_oswald","de_det","","USS","Oswald","Active","___","1944-06-01","1946-04-30",
-"de_det|uss_oswald","de_det","","USS","Oswald","Reserve","___","1946-04-30","1972-08-01",
-"de_det|uss_oswald","de_det","","USS","Oswald","Reserve","Scrapped","1972-08-01","1972-08-01",
-"de_det|uss_parks","de_det","","USS","Parks","Construction","Laid Down","1942-11-01","1942-11-01",
-"de_det|uss_parks","de_det","","USS","Parks","Construction","___","1942-11-01","1943-04-18",
-"de_det|uss_parks","de_det","","USS","Parks","Construction","Launched","1943-04-18","1943-04-18",
-"de_det|uss_parks","de_det","","USS","Parks","Fitting","___","1943-04-18","1943-06-01",
-"de_det|uss_parks","de_det","","USS","Parks","Fitting","Completed","1943-06-01","1943-06-01",
-"de_det|uss_parks","de_det","","USS","Parks","Active","___","1943-06-01","1946-03-01",
-"de_det|uss_parks","de_det","","USS","Parks","Reserve","___","1946-03-01","1972-07-01",
-"de_det|uss_parks","de_det","","USS","Parks","Reserve","Scrapped","1972-07-01","1972-07-01",
-"de_det|uss_paul_g_baker","de_det","","USS","Paul G. Baker","Construction","Laid Down","1943-09-01","1943-09-01",
-"de_det|uss_paul_g_baker","de_det","","USS","Paul G. Baker","Construction","___","1943-09-01","1943-12-01",
-"de_det|uss_paul_g_baker","de_det","","USS","Paul G. Baker","Construction","Scrapped","1943-12-01","1943-12-01",
-"de_det|uss_paul_g_baker","de_det","","USS","Paul G. Baker","Construction","Cancelled","1943-12-01","1943-12-01",
-"de_det|uss_pennewill","de_det","","USS","Pennewill","Construction","Laid Down","1943-04-01","1943-04-01",
-"de_det|uss_pennewill","de_det","","USS","Pennewill","Construction","___","1943-04-01","1943-08-08",
-"de_det|uss_pennewill","de_det","","USS","Pennewill","Construction","Launched","1943-08-08","1943-08-08",
-"de_det|uss_pennewill","de_det","","USS","Pennewill","Fitting","___","1943-08-08","1943-09-01",
-"de_det|uss_pennewill","de_det","","USS","Pennewill","Fitting","Completed","1943-09-01","1943-09-01",
-"de_det|uss_pennewill","de_det","","USS","Pennewill","Active","___","1943-09-01","1944-08-01",
-"de_det|uss_pennewill","de_babitonga","","","Bertioga","Active","Bought","1944-08-01","1944-08-01",
-"de_det|uss_pennewill","de_det","","USS","Pennewill","Active","Sold","1944-08-01","1944-08-01",
-"de_det|uss_pennewill","de_babitonga","","","Bertioga","Active","___","1944-08-01","1964-01-01",
-"de_det|uss_pennewill","de_babitonga","","","Bertioga","Active","Scrapped","1964-01-01","1964-01-01",
-"de_det|uss_reybold","de_det","","USS","Reybold","Construction","Laid Down","1943-05-01","1943-05-01",
-"de_det|uss_reybold","de_det","","USS","Reybold","Construction","___","1943-05-01","1943-08-22",
-"de_det|uss_reybold","de_det","","USS","Reybold","Construction","Launched","1943-08-22","1943-08-22",
-"de_det|uss_reybold","de_det","","USS","Reybold","Fitting","___","1943-08-22","1943-09-01",
-"de_det|uss_reybold","de_det","","USS","Reybold","Fitting","Completed","1943-09-01","1943-09-01",
-"de_det|uss_reybold","de_det","","USS","Reybold","Active","___","1943-09-01","1944-08-15",
-"de_det|uss_reybold","de_babitonga","","","Bracui","Active","Bought","1944-08-01","1944-08-01",
-"de_det|uss_reybold","de_babitonga","","","Bracui","Active","___","1944-08-01","1972-07-01",
-"de_det|uss_reybold","de_det","","USS","Reybold","Active","Sold","1944-08-15","1944-08-15",
-"de_det|uss_reybold","de_babitonga","","","Bracui","Active","Scrapped","1972-07-01","1972-07-01",
-"de_det|uss_riddle","de_det","","USS","Riddle","Construction","Laid Down","1943-07-01","1943-07-01",
-"de_det|uss_riddle","de_det","","USS","Riddle","Construction","___","1943-07-01","1943-10-17",
-"de_det|uss_riddle","de_det","","USS","Riddle","Construction","Launched","1943-10-17","1943-10-17",
-"de_det|uss_riddle","de_det","","USS","Riddle","Fitting","___","1943-10-17","1943-11-01",
-"de_det|uss_riddle","de_det","","USS","Riddle","Fitting","Completed","1943-11-01","1943-11-01",
-"de_det|uss_riddle","de_det","","USS","Riddle","Active","___","1943-11-01","1946-06-08",
-"de_det|uss_riddle","de_det","","USS","Riddle","Reserve","___","1946-06-08","1950-08-12",
-"de_det|uss_riddle","de_det","","USS","Riddle","Reserve","Sold","1950-08-12","1950-08-12",
-"de_det|uss_rinehart","de_det","","USS","Rinehart","Construction","Laid Down","1943-10-01","1943-10-01",
-"de_det|uss_rinehart","de_det","","USS","Rinehart","Construction","___","1943-10-01","1944-01-09",
-"de_det|uss_rinehart","de_det","","USS","Rinehart","Construction","Launched","1944-01-09","1944-01-09",
-"de_det|uss_rinehart","de_det","","USS","Rinehart","Fitting","___","1944-01-09","1944-02-01",
-"de_det|uss_rinehart","de_det","","USS","Rinehart","Fitting","Completed","1944-02-01","1944-02-01",
-"de_det|uss_rinehart","de_det","","USS","Rinehart","Active","___","1944-02-01","1946-07-17",
-"de_det|uss_rinehart","de_det","","USS","Rinehart","Reserve","___","1946-07-17","1950-06-01",
-"de_det|uss_rinehart","de_det","","USS","Rinehart","Reserve","Sold","1950-06-01","1950-06-01",
-"de_det|uss_rinehart","ff_van_amstel","","HNLMS","De Bitter","Reserve","Bought","1950-06-01","1950-06-01",
-"de_det|uss_rinehart","ff_van_amstel","","HNLMS","De Bitter","Active","___","1950-06-01","1967-12-01",
-"de_det|uss_rinehart","ff_van_amstel","","HNLMS","De Bitter","Active","Sold","1967-12-01","1967-12-01",
-"de_det|uss_roberts","de_det","","USS","Roberts","Construction","Laid Down","1943-07-01","1943-07-01",
-"de_det|uss_roberts","de_det","","USS","Roberts","Construction","___","1943-07-01","1943-11-14",
-"de_det|uss_roberts","de_det","","USS","Roberts","Construction","Launched","1943-11-14","1943-11-14",
-"de_det|uss_roberts","de_det","","USS","Roberts","Fitting","___","1943-11-14","1944-09-01",
-"de_det|uss_roberts","de_det","","USS","Roberts","Fitting","Completed","1944-09-01","1944-09-01",
-"de_det|uss_roberts","de_det","","USS","Roberts","Active","___","1944-09-01","1947-03-02",
-"de_det|uss_roberts","de_det","","USS","Roberts","Training","___","1947-03-02","1968-09-21",
-"de_det|uss_roche","de_det","","USS","Roche","Construction","Laid Down","1943-10-01","1943-10-01",
-"de_det|uss_roche","de_det","","USS","Roche","Construction","___","1943-10-01","1944-01-09",
-"de_det|uss_roche","de_det","","USS","Roche","Construction","Launched","1944-01-09","1944-01-09",
-"de_det|uss_roche","de_det","","USS","Roche","Fitting","___","1944-01-09","1944-02-01",
-"de_det|uss_roche","de_det","","USS","Roche","Fitting","Completed","1944-02-01","1944-02-01",
-"de_det|uss_roche","de_det","","USS","Roche","Active","___","1944-02-01","1946-03-11",
-"de_det|uss_roche","de_det","","USS","Roche","Active","Sunk","1946-03-11","1946-03-11",
-"de_det|uss_russell_m_cox","de_det","","USS","Russell M. Cox","Construction","Laid Down","1943-10-01","1943-10-01",
-"de_det|uss_russell_m_cox","de_det","","USS","Russell M. Cox","Construction","___","1943-10-01","1944-09-01",
-"de_det|uss_russell_m_cox","de_det","","USS","Russell M. Cox","Construction","Scrapped","1944-09-01","1944-09-01",
-"de_det|uss_russell_m_cox","de_det","","USS","Russell M. Cox","Construction","Cancelled","1944-09-01","1944-09-01",
-"de_det|uss_samuel_s_miles","de_det","","USS","Samuel S. Miles","Construction","Laid Down","1943-07-01","1943-07-01",
-"de_det|uss_samuel_s_miles","de_det","","USS","Samuel S. Miles","Construction","___","1943-07-01","1943-10-03",
-"de_det|uss_samuel_s_miles","de_det","","USS","Samuel S. Miles","Construction","Launched","1943-10-03","1943-10-03",
-"de_det|uss_samuel_s_miles","de_det","","USS","Samuel S. Miles","Fitting","___","1943-10-03","1943-11-01",
-"de_det|uss_samuel_s_miles","de_det","","USS","Samuel S. Miles","Fitting","Completed","1943-11-01","1943-11-01",
-"de_det|uss_samuel_s_miles","de_det","","USS","Samuel S. Miles","Active","___","1943-11-01","1946-03-28",
-"de_det|uss_samuel_s_miles","de_det","","USS","Samuel S. Miles","Reserve","___","1946-03-28","1950-08-12",
-"de_det|uss_samuel_s_miles","de_det","","USS","Samuel S. Miles","Reserve","Sold","1950-08-12","1950-08-12",
-"de_det|uss_slater","de_det","","USS","Slater","Construction","Laid Down","1943-03-01","1943-03-01",
-"de_det|uss_slater","de_det","","USS","Slater","Construction","___","1943-03-01","1944-02-13",
-"de_det|uss_slater","de_det","","USS","Slater","Construction","Launched","1944-02-13","1944-02-13",
-"de_det|uss_slater","de_det","","USS","Slater","Fitting","___","1944-02-13","1944-05-01",
-"de_det|uss_slater","de_det","","USS","Slater","Fitting","Completed","1944-05-01","1944-05-01",
-"de_det|uss_slater","de_det","","USS","Slater","Active","___","1944-05-01","1947-09-26",
-"de_det|uss_slater","de_det","","USS","Slater","Reserve","___","1947-09-26","1951-03-01",
-"de_det|uss_slater","de_det","","USS","Slater","Reserve","Sold","1951-03-01","1951-03-01",
-"de_det|uss_slater","ff_leon","","","Aetos","Reserve","Bought","1951-03-15","1951-03-15",
-"de_det|uss_slater","ff_leon","","","Aetos","Active","___","1951-03-15","1991-07-01",
-"de_det|uss_slater","ff_leon","","","Aetos","Active","Sold","1991-07-01","1991-07-01",
-"de_det|uss_slater","de_det","","USS","Slater","Active","Museum","1993-01-01","1993-01-01","m_uss_intrepid"
-"de_det|uss_slater","de_det","","USS","Slater","Museum","___","1993-01-01","1997-10-26","m_uss_intrepid"
-"de_det|uss_slater","de_det","","USS","Slater","Museum","___","1997-10-26","","m_uss_slater"
-"de_det|uss_snyder","de_det","","USS","Snyder","Construction","Laid Down","1943-04-01","1943-04-01",
-"de_det|uss_snyder","de_det","","USS","Snyder","Construction","___","1943-04-01","1943-08-29",
-"de_det|uss_snyder","de_det","","USS","Snyder","Construction","Launched","1943-08-29","1943-08-29",
-"de_det|uss_snyder","de_det","","USS","Snyder","Fitting","___","1943-08-29","1944-05-01",
-"de_det|uss_snyder","de_det","","USS","Snyder","Fitting","Completed","1944-05-01","1944-05-01",
-"de_det|uss_snyder","de_det","","USS","Snyder","Active","___","1944-05-01","1960-05-05",
-"de_det|uss_snyder","de_det","","USS","Snyder","Reserve","___","1960-05-05","1972-08-01",
-"de_det|uss_snyder","de_det","","USS","Snyder","Reserve","Scrapped","1972-08-01","1972-08-01",
-"de_det|uss_stern","de_det","","USS","Stern","Construction","Laid Down","1943-08-01","1943-08-01",
-"de_det|uss_stern","de_det","","USS","Stern","Construction","___","1943-08-01","1943-10-31",
-"de_det|uss_stern","de_det","","USS","Stern","Construction","Launched","1943-10-31","1943-10-31",
-"de_det|uss_stern","de_det","","USS","Stern","Fitting","___","1943-10-31","1943-12-01",
-"de_det|uss_stern","de_det","","USS","Stern","Fitting","Completed","1943-12-01","1943-12-01",
-"de_det|uss_stern","de_det","","USS","Stern","Active","___","1943-12-01","1946-04-16",
-"de_det|uss_stern","de_det","","USS","Stern","Reserve","___","1946-04-16","1951-03-01",
-"de_det|uss_stern","de_det","","USS","Stern","Reserve","Sold","1951-03-01","1951-03-01",
-"de_det|uss_stern","ff_van_ewijck","","HNLMS","Van Zijll","Reserve","Bought","1951-03-01","1951-03-01",
-"de_det|uss_stern","ff_van_ewijck","","HNLMS","Van Zijll","Active","___","1951-03-01","1967-12-01",
-"de_det|uss_stern","ff_van_ewijck","","HNLMS","Van Zijll","Active","Sold","1967-12-01","1967-12-01",
-"de_det|uss_straub","de_det","","USS","Straub","Construction","Laid Down","1943-06-01","1943-06-01",
-"de_det|uss_straub","de_det","","USS","Straub","Construction","___","1943-06-01","1943-09-19",
-"de_det|uss_straub","de_det","","USS","Straub","Construction","Launched","1943-09-19","1943-09-19",
-"de_det|uss_straub","de_det","","USS","Straub","Fitting","___","1943-09-19","1943-10-01",
-"de_det|uss_straub","de_det","","USS","Straub","Fitting","Completed","1943-10-01","1943-10-01",
-"de_det|uss_straub","de_det","","USS","Straub","Active","___","1943-10-01","1947-10-17",
-"de_det|uss_straub","de_det","","USS","Straub","Reserve","___","1947-10-17","1973-08-01",
-"de_det|uss_straub","de_det","","USS","Straub","Reserve","Scrapped","1973-08-01","1973-08-01",
-"de_det|uss_sutton","de_det","","USS","Sutton","Construction","Laid Down","1943-08-01","1943-08-01",
-"de_det|uss_sutton","de_det","","USS","Sutton","Construction","___","1943-08-01","1944-08-06",
-"de_det|uss_sutton","de_det","","USS","Sutton","Construction","Launched","1944-08-06","1944-08-06",
-"de_det|uss_sutton","de_det","","USS","Sutton","Fitting","___","1944-08-06","1944-12-01",
-"de_det|uss_sutton","de_det","","USS","Sutton","Fitting","Completed","1944-12-01","1944-12-01",
-"de_det|uss_sutton","de_det","","USS","Sutton","Active","___","1944-12-01","1948-03-19",
-"de_det|uss_sutton","de_det","","USS","Sutton","Reserve","___","1948-03-19","1956-02-02",
-"de_det|uss_sutton","ff_gyeonggi","","ROKS","Gangwon","Reserve","Bought","1956-02-01","1956-02-01",
-"de_det|uss_sutton","ff_gyeonggi","","ROKS","Gangwon","Active","___","1956-02-01","1977-10-01",
-"de_det|uss_sutton","de_det","","USS","Sutton","Reserve","Sold","1956-02-02","1956-02-02",
-"de_det|uss_sutton","ff_gyeonggi","","ROKS","Gangwon","Active","Scrapped","1977-10-01","1977-10-01",
-"de_det|uss_swearer","de_det","","USS","Swearer","Construction","Laid Down","1943-08-01","1943-08-01",
-"de_det|uss_swearer","de_det","","USS","Swearer","Construction","___","1943-08-01","1943-10-31",
-"de_det|uss_swearer","de_det","","USS","Swearer","Construction","Launched","1943-10-31","1943-10-31",
-"de_det|uss_swearer","de_det","","USS","Swearer","Fitting","___","1943-10-31","1943-11-01",
-"de_det|uss_swearer","de_det","","USS","Swearer","Fitting","Completed","1943-11-01","1943-11-01",
-"de_det|uss_swearer","de_det","","USS","Swearer","Active","___","1943-11-01","1946-02-25",
-"de_det|uss_swearer","de_det","","USS","Swearer","Reserve","___","1946-02-25","1950-09-16",
-"de_det|uss_swearer","de_det","","USS","Swearer","Reserve","Sold","1950-09-16","1950-09-16",
-"de_det|uss_thomas","de_det","","USS","Thomas","Construction","Laid Down","1943-01-01","1943-01-01",
-"de_det|uss_thomas","de_det","","USS","Thomas","Construction","___","1943-01-01","1943-07-31",
-"de_det|uss_thomas","de_det","","USS","Thomas","Construction","Launched","1943-07-31","1943-07-31",
-"de_det|uss_thomas","de_det","","USS","Thomas","Fitting","___","1943-07-31","1943-11-01",
-"de_det|uss_thomas","de_det","","USS","Thomas","Fitting","Completed","1943-11-01","1943-11-01",
-"de_det|uss_thomas","de_det","","USS","Thomas","Active","___","1943-11-01","1946-03-13",
-"de_det|uss_thomas","de_det","","USS","Thomas","Reserve","___","1946-03-13","1948-12-22",
-"de_det|uss_thomas","de_det","","USS","Thomas","Reserve","Sold","1948-12-22","1948-12-22",
-"de_det|uss_thomas","ff_tai_ho","","ROCS","Tai Ho","Reserve","Bought","1949-02-01","1949-02-01",
-"de_det|uss_thomas","ff_tai_ho","","ROCS","Tai Ho","Active","___","1949-02-01","1972-01-01",
-"de_det|uss_thomas","ff_tai_ho","","ROCS","Tai Ho","Active","Scrapped","1972-01-01","1972-01-01",
-"de_det|uss_thornhill","de_det","","USS","Thornhill","Construction","Laid Down","1943-10-01","1943-10-01",
-"de_det|uss_thornhill","de_det","","USS","Thornhill","Construction","___","1943-10-01","1943-12-30",
-"de_det|uss_thornhill","de_det","","USS","Thornhill","Construction","Launched","1943-12-30","1943-12-30",
-"de_det|uss_thornhill","de_det","","USS","Thornhill","Fitting","___","1943-12-30","1944-02-01",
-"de_det|uss_thornhill","de_det","","USS","Thornhill","Fitting","Completed","1944-02-01","1944-02-01",
-"de_det|uss_thornhill","de_det","","USS","Thornhill","Active","___","1944-02-01","1947-06-17",
-"de_det|uss_thornhill","de_det","","USS","Thornhill","Reserve","___","1947-06-17","1951-01-10",
-"de_det|uss_thornhill","de_det","","USS","Thornhill","Reserve","Sold","1951-01-10","1951-01-10",
-"de_det|uss_thornhill","de_aldebaran_1951","","","Aldebaran","Reserve","Bought","1951-01-10","1951-01-10",
-"de_det|uss_thornhill","de_aldebaran_1951","","","Aldebaran","Active","___","1951-01-10","1976-01-01",
-"de_det|uss_thornhill","de_aldebaran_1951","","","Aldebaran","Active","Scrapped","1976-01-01","1976-01-01",
-"de_det|uss_tills","de_det","","USS","Tills","Construction","Laid Down","1943-06-01","1943-06-01",
-"de_det|uss_tills","de_det","","USS","Tills","Construction","___","1943-06-01","1943-10-03",
-"de_det|uss_tills","de_det","","USS","Tills","Construction","Launched","1943-10-03","1943-10-03",
-"de_det|uss_tills","de_det","","USS","Tills","Fitting","___","1943-10-03","1944-08-01",
-"de_det|uss_tills","de_det","","USS","Tills","Fitting","Completed","1944-08-01","1944-08-01",
-"de_det|uss_tills","de_det","","USS","Tills","Active","___","1944-08-08","1946-06-14",
-"de_det|uss_tills","de_det","","USS","Tills","Reserve","___","1946-06-14","1950-11-21",
-"de_det|uss_tills","de_det","","USS","Tills","Training","___","1950-11-21","1959-10-18",
-"de_det|uss_tills","de_det","","USS","Tills","Reserve","___","1959-10-18","1961-10-01",
-"de_det|uss_tills","de_det","","USS","Tills","Training","___","1961-10-01","1968-09-23",
-"de_det|uss_trumpeter","de_det","","USS","Trumpeter","Construction","Laid Down","1943-06-01","1943-06-01",
-"de_det|uss_trumpeter","de_det","","USS","Trumpeter","Construction","___","1943-06-01","1943-09-19",
-"de_det|uss_trumpeter","de_det","","USS","Trumpeter","Construction","Launched","1943-09-19","1943-09-19",
-"de_det|uss_trumpeter","de_det","","USS","Trumpeter","Fitting","___","1943-09-19","1943-10-01",
-"de_det|uss_trumpeter","de_det","","USS","Trumpeter","Fitting","Completed","1943-10-01","1943-10-01",
-"de_det|uss_trumpeter","de_det","","USS","Trumpeter","Active","___","1943-10-01","1947-12-05",
-"de_det|uss_trumpeter","de_det","","USS","Trumpeter","Reserve","___","1947-12-05","1973-08-01",
-"de_det|uss_trumpeter","de_det","","USS","Trumpeter","Reserve","Scrapped","1973-08-01","1973-08-01",
-"de_det|uss_waterman","de_det","","USS","Waterman","Construction","Laid Down","1943-02-01","1943-02-01",
-"de_det|uss_waterman","de_det","","USS","Waterman","Construction","___","1943-02-01","1943-06-20",
-"de_det|uss_waterman","de_det","","USS","Waterman","Construction","Launched","1943-06-20","1943-06-20",
-"de_det|uss_waterman","de_det","","USS","Waterman","Fitting","___","1943-06-20","1943-11-01",
-"de_det|uss_waterman","de_det","","USS","Waterman","Fitting","Completed","1943-11-01","1943-11-01",
-"de_det|uss_waterman","de_det","","USS","Waterman","Active","___","1943-11-01","1946-05-31",
-"de_det|uss_waterman","de_det","","USS","Waterman","Reserve","___","1946-05-31","1952-02-21",
-"de_det|uss_waterman","ff_aguirre","","","Aguirre","Reserve","Bought","1951-10-26","1951-10-26",
-"de_det|uss_waterman","ff_aguirre","","","Aguirre","Active","___","1951-10-26","1974-01-01",
-"de_det|uss_waterman","de_det","","USS","Waterman","Reserve","Sold","1952-02-21","1952-02-21",
-"de_det|uss_waterman","ff_aguirre","","","Aguirre","Target","Sunk","1974-01-01","1974-01-01",
-"de_det|uss_weaver","de_det","","USS","Weaver","Construction","Laid Down","1943-03-01","1943-03-01",
-"de_det|uss_weaver","de_det","","USS","Weaver","Construction","___","1943-03-01","1943-07-04",
-"de_det|uss_weaver","de_det","","USS","Weaver","Construction","Launched","1943-07-04","1943-07-04",
-"de_det|uss_weaver","de_det","","USS","Weaver","Fitting","___","1943-07-04","1943-12-01",
-"de_det|uss_weaver","de_det","","USS","Weaver","Fitting","Completed","1943-12-01","1943-12-01",
-"de_det|uss_weaver","de_det","","USS","Weaver","Active","___","1943-12-01","1947-05-29",
-"de_det|uss_weaver","de_det","","USS","Weaver","Reserve","___","1947-05-29","1952-02-21",
-"de_det|uss_weaver","ff_aguirre","","","Rodriguez","Reserve","Bought","1951-10-26","1951-10-26",
-"de_det|uss_weaver","ff_aguirre","","","Rodriguez","Active","___","1951-10-26","1979-01-01",
-"de_det|uss_weaver","de_det","","USS","Weaver","Reserve","Sold","1952-02-21","1952-02-21",
-"de_det|uss_weaver","ff_aguirre","","","Rodriguez","Active","Scrapped","1979-01-01","1979-01-01",
-"de_det|uss_wesson","de_det","","USS","Wesson","Construction","Laid Down","1943-07-01","1943-07-01",
-"de_det|uss_wesson","de_det","","USS","Wesson","Construction","___","1943-07-01","1943-10-17",
-"de_det|uss_wesson","de_det","","USS","Wesson","Construction","Launched","1943-10-17","1943-10-17",
-"de_det|uss_wesson","de_det","","USS","Wesson","Fitting","___","1943-10-17","1943-11-01",
-"de_det|uss_wesson","de_det","","USS","Wesson","Fitting","Completed","1943-11-01","1943-11-01",
-"de_det|uss_wesson","de_det","","USS","Wesson","Active","___","1943-11-01","1946-07-25",
-"de_det|uss_wesson","de_det","","USS","Wesson","Reserve","___","1946-07-25","1951-01-10",
-"de_det|uss_wesson","de_aldebaran_1951","","","Andromeda","Reserve","Bought","1951-01-10","1951-01-10",
-"de_det|uss_wesson","de_det","","USS","Wesson","Reserve","Sold","1951-01-10","1951-01-10",
-"de_det|uss_wesson","de_aldebaran_1951","","","Andromeda","Active","___","1951-01-10","1972-01-01",
-"de_det|uss_wesson","de_aldebaran_1951","","","Andromeda","Active","Scrapped","1972-01-01","1972-01-01",
-"de_det|uss_willard_keith","de_det","","USS","Willard Keith","Construction","Laid Down","1943-09-01","1943-09-01",
-"de_det|uss_willard_keith","de_det","","USS","Willard Keith","Construction","___","1943-09-01","1943-12-01",
-"de_det|uss_willard_keith","de_det","","USS","Willard Keith","Construction","Cancelled","1943-12-01","1943-12-01",
-"de_det|uss_willard_keith","de_det","","USS","Willard Keith","Construction","Scrapped","1943-12-01","1943-12-01",
-"de_det|uss_wingfield","de_det","","USS","Wingfield","Construction","Laid Down","1943-10-01","1943-10-01",
-"de_det|uss_wingfield","de_det","","USS","Wingfield","Construction","___","1943-10-01","1943-12-30",
-"de_det|uss_wingfield","de_det","","USS","Wingfield","Construction","Launched","1943-12-30","1943-12-30",
-"de_det|uss_wingfield","de_det","","USS","Wingfield","Fitting","___","1943-12-30","1944-01-01",
-"de_det|uss_wingfield","de_det","","USS","Wingfield","Fitting","Completed","1944-01-01","1944-01-01",
-"de_det|uss_wingfield","de_det","","USS","Wingfield","Active","___","1944-01-01","1947-08-26",
-"de_det|uss_wingfield","de_det","","USS","Wingfield","Reserve","___","1947-08-26","1950-09-15",
-"de_det|uss_wingfield","de_det","","USS","Wingfield","Reserve","Sold","1950-09-15","1950-09-15",
+"ff_marocain_1943|marocain","ff_marocain_1943","ff_marocain_1943","","Marocain","Construction","Laid Down","1943-09-07","1943-09-07","sy_dravo_wilmington"
+"ff_marocain_1943|marocain","ff_marocain_1943","ff_marocain_1943","","Marocain","Construction","___","1943-09-07","1944-01-01","sy_dravo_wilmington"
+"ff_marocain_1943|marocain","ff_marocain_1943","ff_marocain_1943","","Marocain","Construction","Launched","1944-01-01","1944-01-01","sy_dravo_wilmington"
+"ff_marocain_1943|marocain","ff_marocain_1943","ff_marocain_1943","","Marocain","Fitting","___","1944-01-01","1944-02-29","sy_dravo_wilmington"
+"ff_marocain_1943|marocain","ff_marocain_1943","ff_marocain_1943","","Marocain","Fitting","Completed","1944-02-29","1944-02-29","sy_dravo_wilmington"
+"ff_marocain_1943|marocain","ff_marocain_1943","ff_marocain_1943","","Marocain","Active","___","1944-02-29","1964-05-01",
+"ff_marocain_1943|marocain","ff_marocain_1943","ff_marocain_1943","","Marocain","Active","Scrapped","1964-05-01","1964-05-01",
+"ff_marocain_1943|hova","ff_marocain_1943","ff_marocain_1943","","Hova","Construction","Laid Down","1943-09-25","1943-09-25","sy_dravo_wilmington"
+"ff_marocain_1943|hova","ff_marocain_1943","ff_marocain_1943","","Hova","Construction","___","1943-09-25","1944-01-22","sy_dravo_wilmington"
+"ff_marocain_1943|hova","ff_marocain_1943","ff_marocain_1943","","Hova","Construction","Launched","1944-01-22","1944-01-22","sy_dravo_wilmington"
+"ff_marocain_1943|hova","ff_marocain_1943","ff_marocain_1943","","Hova","Fitting","___","1944-01-22","1944-03-18","sy_dravo_wilmington"
+"ff_marocain_1943|hova","ff_marocain_1943","ff_marocain_1943","","Hova","Fitting","Completed","1944-03-18","1944-03-18","sy_dravo_wilmington"
+"ff_marocain_1943|hova","ff_marocain_1943","ff_marocain_1943","","Hova","Active","___","1944-03-18","1964-05-01",
+"ff_marocain_1943|hova","ff_marocain_1943","ff_marocain_1943","","Hova","Active","Scrapped","1964-05-01","1964-05-01",
+"ff_marocain_1943|somali","ff_marocain_1943","ff_marocain_1943","","Somali","Construction","Laid Down","1943-10-23","1943-10-23","sy_dravo_wilmington"
+"ff_marocain_1943|somali","ff_marocain_1943","ff_marocain_1943","","Somali","Construction","___","1943-10-23","1944-02-12","sy_dravo_wilmington"
+"ff_marocain_1943|somali","ff_marocain_1943","ff_marocain_1943","","Somali","Construction","Launched","1944-02-12","1944-02-12","sy_dravo_wilmington"
+"ff_marocain_1943|somali","ff_marocain_1943","ff_marocain_1943","","Somali","Fitting","___","1944-02-12","1944-04-09","sy_dravo_wilmington"
+"ff_marocain_1943|somali","ff_marocain_1943","ff_marocain_1943","","Somali","Fitting","Completed","1944-04-09","1944-04-09","sy_dravo_wilmington"
+"ff_marocain_1943|somali","ff_marocain_1943","ff_marocain_1943","","Somali","Active","Refit","1944-04-09","1956-01-01",
+"ff_marocain_1943|somali","ff_marocain_1943","ff_marocain_1943|1956","","Somali","Training","Renamed","1956-01-01","1968-01-01",
+"ff_marocain_1943|somali","ff_marocain_1943","ff_marocain_1943|1956","","Arago","Training","___","1968-01-01","1972-08-31",
+"ff_marocain_1943|somali","ff_marocain_1943","ff_marocain_1943|1956","","Arago","Training","Scrapped","1972-08-31","1972-08-31",
+"de_det|uss_acree","de_det","de_det","USS","Acree","Construction","Laid Down","1942-11-30","1942-11-30","sy_federal_kearny"
+"de_det|uss_acree","de_det","de_det","USS","Acree","Construction","___","1942-11-30","1943-05-09","sy_federal_kearny"
+"de_det|uss_acree","de_det","de_det","USS","Acree","Construction","Launched","1943-05-09","1943-05-09","sy_federal_kearny"
+"de_det|uss_acree","de_det","de_det|1943","USS","Acree","Fitting","___","1943-05-09","1943-07-19","sy_federal_kearny"
+"de_det|uss_acree","de_det","de_det|1943","USS","Acree","Fitting","Completed","1943-07-19","1943-07-19","sy_federal_kearny"
+"de_det|uss_acree","de_det","de_det|1943","USS","Acree","Active","___","1943-07-19","1944-12-04",
+"de_det|uss_acree","ff_det_1944","ff_det_1944","USS","Acree","Active","Modernized","1944-12-04","1972-07-01","sy_bethlehem_alameda"
+"de_det|uss_acree","ff_det_1944","ff_det_1944","USS","Acree","Refit","___","1944-12-04","1945-01-31","sy_bethlehem_alameda"
+"de_det|uss_acree","ff_det_1944","ff_det_1944","USS","Acree","Active","___","1945-01-31","1946-04-01",
+"de_det|uss_acree","ff_det_1944","ff_det_1944","USS","Acree","Reserve","___","1946-04-01","1972-07-01",
+"de_det|uss_acree","ff_det_1944","ff_det_1944","USS","Acree","Reserve","Scrapped","1972-07-01","1972-07-01",
+"de_det|uss_alger","de_det","de_det","USS","Alger","Construction","Laid Down","1943-01-02","1943-01-02","sy_dravo_wilmington"
+"de_det|uss_alger","de_det","de_det","USS","Alger","Construction","___","1943-01-02","1943-07-08","sy_dravo_wilmington"
+"de_det|uss_alger","de_det","de_det","USS","Alger","Construction","Launched","1943-07-08","1943-07-08","sy_dravo_wilmington"
+"de_det|uss_alger","de_det","de_det|1943","USS","Alger","Fitting","___","1943-07-08","1943-11-12","sy_dravo_wilmington"
+"de_det|uss_alger","de_det","de_det|1943","USS","Alger","Fitting","Completed","1943-11-12","1943-11-12","sy_dravo_wilmington"
+"de_det|uss_alger","de_det","de_det|1943","USS","Alger","Active","___","1943-11-12","1945-03-10",
+"de_det|uss_alger","de_det","de_det|1943","USS","Alger","Active","Sold","1945-03-10","1945-03-10",
+"de_det|uss_alger","de_babitonga","de_babitonga","","Babitonga","Active","Bought","1945-03-01","1945-03-01",
+"de_det|uss_alger","de_babitonga","de_babitonga","","Babitonga","Active","Refit","1945-03-01","1964-01-01",
+"de_det|uss_alger","de_babitonga","de_babitonga","","Babitonga","Active","Scrapped","1964-01-01","1964-01-01",
+"de_det|uss_amick","de_det","de_det","USS","Amick","Construction","Laid Down","1943-01-07","1943-01-07","sy_federal_kearny"
+"de_det|uss_amick","de_det","de_det","USS","Amick","Construction","___","1943-01-07","1943-05-27","sy_federal_kearny"
+"de_det|uss_amick","de_det","de_det","USS","Amick","Construction","Launched","1943-05-27","1943-05-27","sy_federal_kearny"
+"de_det|uss_amick","de_det","de_det|1943","USS","Amick","Fitting","___","1943-05-27","1943-07-26","sy_federal_kearny"
+"de_det|uss_amick","de_det","de_det|1943","USS","Amick","Fitting","Completed","1943-07-26","1943-07-26","sy_federal_kearny"
+"de_det|uss_amick","de_det","de_det|1943","USS","Amick","Active","___","1943-07-26","1944-11-01",
+"de_det|uss_amick","ff_det_1944","ff_det_1944","USS","Amick","Active","Modernized","1944-11-01","1944-11-01","nsy_boston_navy_yard"
+"de_det|uss_amick","ff_det_1944","ff_det_1944","USS","Amick","Active","___","1944-11-01","1947-05-16",
+"de_det|uss_amick","ff_det_1944","ff_det_1944","USS","Amick","Reserve","___","1947-05-16","1955-06-14",
+"de_det|uss_amick","ff_det_1944","ff_det_1944","USS","Amick","Reserve","Sold","1955-06-14","1955-06-14",
+"de_det|uss_amick","ff_asahi","ff_asahi","JDS","Asahi","Reserve","Bought","1955-06-14","1955-06-14",
+"de_det|uss_amick","ff_asahi","ff_asahi","JDS","Asahi","Active","___","1955-06-14","1975-01-06",
+"de_det|uss_amick","ff_asahi","ff_asahi","JDS","Asahi","Active","Sold","1975-01-06","1975-01-06",
+"de_det|uss_amick","ff_det_1944","ff_det_1944|1975","USS","Amick","Active","Bought","1975-01-06","1975-01-06",
+"de_det|uss_amick","ff_det_1944","ff_det_1944|1975","USS","Amick","Reserve","___","1975-01-06","1975-06-15",
+"de_det|uss_amick","ff_det_1944","ff_det_1944|1975","USS","Amick","Reserve","Sold","1975-06-15","1975-06-15",
+"de_det|uss_amick","ff_datu_kalantiaw_1967","ff_datu_kalantiaw_1967","BRP","Datu Sikatuna","Reserve","Bought","1975-06-15","1975-06-15",
+"de_det|uss_amick","ff_datu_kalantiaw_1967","ff_datu_kalantiaw_1967","BRP","Datu Sikatuna","Active","___","1975-06-15","1989-01-01",
+"de_det|uss_amick","ff_datu_kalantiaw_1967","ff_datu_kalantiaw_1967","BRP","Datu Sikatuna","Active","Scrapped","1989-01-01","1989-01-01",
+"de_det|uss_atherton","de_det","de_det","USS","Atherton","Construction","Laid Down","1943-01-14","1943-01-14","sy_federal_kearny"
+"de_det|uss_atherton","de_det","de_det","USS","Atherton","Construction","___","1943-01-14","1943-05-27","sy_federal_kearny"
+"de_det|uss_atherton","de_det","de_det","USS","Atherton","Construction","Launched","1943-05-27","1943-05-27","sy_federal_kearny"
+"de_det|uss_atherton","de_det","de_det|1943","USS","Atherton","Fitting","___","1943-05-27","1943-08-29","sy_federal_kearny"
+"de_det|uss_atherton","de_det","de_det|1943","USS","Atherton","Fitting","Completed","1943-08-29","1943-08-29","sy_federal_kearny"
+"de_det|uss_atherton","de_det","de_det|1943","USS","Atherton","Active","___","1943-08-29","1945-05-28",
+"de_det|uss_atherton","ff_det_1944","ff_det_1944","USS","Atherton","Active","Modernized","1945-05-28","1945-05-28",
+"de_det|uss_atherton","ff_det_1944","ff_det_1944","USS","Atherton","Active","___","1945-05-28","1945-12-10",
+"de_det|uss_atherton","ff_det_1944","ff_det_1944","USS","Atherton","Reserve","___","1945-12-10","1955-06-14",
+"de_det|uss_atherton","ff_det_1944","ff_det_1944","USS","Atherton","Reserve","Sold","1955-06-14","1955-06-14",
+"de_det|uss_atherton","ff_asahi","ff_asahi","JDS","Hatsuhi","Reserve","Bought","1955-06-14","1955-06-14",
+"de_det|uss_atherton","ff_asahi","ff_asahi","JDS","Hatsuhi","Active","___","1955-06-14","1975-01-06",
+"de_det|uss_atherton","ff_asahi","ff_asahi","JDS","Hatsuhi","Active","Sold","1975-01-06","1975-01-06",
+"de_det|uss_atherton","ff_det_1944","ff_det_1944|1975","USS","Atherton","Active","Bought","1975-01-06","1975-01-06",
+"de_det|uss_atherton","ff_det_1944","ff_det_1944|1975","USS","Atherton","Reserve","___","1975-01-06","1975-06-15",
+"de_det|uss_atherton","ff_det_1944","ff_det_1944|1975","USS","Atherton","Reserve","Sold","1975-06-15","1975-06-15",
+"de_det|uss_atherton","ff_datu_kalantiaw_1967","ff_datu_kalantiaw_1967","BRP","Rajah Humabon","Reserve","Bought","1975-06-15","1975-06-15",
+"de_det|uss_atherton","ff_datu_kalantiaw_1967","ff_datu_kalantiaw_1967","BRP","Rajah Humabon","Active","___","1975-06-15","1991-01-01",
+"de_det|uss_atherton","gb_rajah_humabon_1991","BRP","Rajah Humabon","Active","Converted","1991-01-01","1991-01-01",
+"de_det|uss_atherton","gb_rajah_humabon_1991","BRP","Rajah Humabon","Active","___","1991-01-01","1993-01-01",
+"de_det|uss_atherton","gb_rajah_humabon_1991","BRP","Rajah Humabon","Reserve","___","1993-01-01","1996-01-01",
+"de_det|uss_atherton","gb_rajah_humabon_1991","BRP","Rajah Humabon","Active","___","1996-01-01","2018-03-15",
+"de_det|uss_atherton","gb_rajah_humabon_1991","BRP","Rajah Humabon","Active","Scrapped","2018-03-15","2018-03-15",
+"de_det|uss_baker","de_det","de_det|1943","USS","Baker","Construction","Laid Down","1943-09-09","1943-09-09","sy_federal_kearny"
+"de_det|uss_baker","de_det","de_det|1943","USS","Baker","Construction","___","1943-09-09","1943-11-28","sy_federal_kearny"
+"de_det|uss_baker","de_det","de_det|1943","USS","Baker","Construction","Launched","1943-11-28","1943-11-28","sy_federal_kearny"
+"de_det|uss_baker","de_det","de_det|1943","USS","Baker","Fitting","___","1943-11-28","1943-12-23","sy_federal_kearny"
+"de_det|uss_baker","de_det","de_det|1943","USS","Baker","Fitting","Completed","1943-12-23","1943-12-23","sy_federal_kearny"
+"de_det|uss_baker","de_det","de_det|1943","USS","Baker","Active","___","1943-12-23","1946-03-04",
+"de_det|uss_baker","de_det","de_det|1943","USS","Baker","Reserve","___","1946-03-04","1952-03-29",
+"de_det|uss_baker","de_det","de_det|1943","USS","Baker","Reserve","Sold","1952-03-29","1952-03-29",
+"de_det|uss_baker","ff_senegalais_1943","ff_senegalais_1943|1950","","Malgache","Reserve","Bought","1952-03-29","1952-03-29",
+"de_det|uss_baker","ff_senegalais_1943","ff_senegalais_1943|1950","","Malgache","Active","___","1952-03-29","1969-01-01",
+"de_det|uss_baker","ff_senegalais_1943","unarmed","","Malgache","Target","___","1969-01-01","1970-01-01",
+"de_det|uss_baker","ff_senegalais_1943","unarmed","","Malgache","Target","Sunk","1970-01-01","1970-01-01",
+"de_det|uss_bangust","de_det","de_det","USS","Bangust","Construction","Laid Down","1943-02-11","1943-02-11","sy_western_pipe"
+"de_det|uss_bangust","de_det","de_det","USS","Bangust","Construction","___","1943-02-11","1943-06-06","sy_western_pipe"
+"de_det|uss_bangust","de_det","de_det","USS","Bangust","Construction","Launched","1943-06-06","1943-06-06","sy_western_pipe"
+"de_det|uss_bangust","de_det","de_det|1943","USS","Bangust","Fitting","___","1943-06-06","1943-10-30","sy_western_pipe"
+"de_det|uss_bangust","de_det","de_det|1943","USS","Bangust","Fitting","Completed","1943-10-30","1943-10-30","sy_western_pipe"
+"de_det|uss_bangust","de_det","de_det|1943","USS","Bangust","Active","___","1943-10-30","1946-11-17",
+"de_det|uss_bangust","de_det","de_det|1943","USS","Bangust","Reserve","___","1946-11-17","1952-02-21",
+"de_det|uss_bangust","de_det","de_det|1943","USS","Bangust","Reserve","Sold","1952-02-21","1952-02-21",
+"de_det|uss_bangust","ff_aguirre","ff_aguirre","BAP","Castilla","Reserve","Bought","1952-02-21","1952-02-21",
+"de_det|uss_bangust","ff_aguirre","ff_aguirre","BAP","Castilla","Active","___","1952-02-21","1979-01-01",
+"de_det|uss_bangust","ff_aguirre","ff_aguirre","BAP","Castilla","Active","Scrapped","1979-01-01","1979-01-01",
+"de_det|uss_baron","de_det","de_det","USS","Baron","Construction","Laid Down","1942-11-30","1942-11-30","sy_federal_kearny"
+"de_det|uss_baron","de_det","de_det","USS","Baron","Construction","___","1942-11-30","1943-05-09","sy_federal_kearny"
+"de_det|uss_baron","de_det","de_det","USS","Baron","Construction","Launched","1943-05-09","1943-05-09","sy_federal_kearny"
+"de_det|uss_baron","de_det","de_det","USS","Baron","Fitting","___","1943-05-09","1943-07-05","sy_federal_kearny"
+"de_det|uss_baron","de_det","de_det","USS","Baron","Fitting","Completed","1943-07-05","1943-07-05","sy_federal_kearny"
+"de_det|uss_baron","de_det","de_det","USS","Baron","Active","Refit","1943-07-05","1944-10-01",
+"de_det|uss_baron","de_det","de_det|1944","USS","Baron","Active","___","1944-10-01","1946-04-26",
+"de_det|uss_baron","de_det","de_det|1944","USS","Baron","Reserve","___","1946-04-26","1952-05-03",
+"de_det|uss_baron","de_det","de_det|1944","USS","Baron","Reserve","Sold","1952-05-03","1952-05-03",
+"de_det|uss_baron","de_uruguay_1952","de_uruguay_1952","ROU","Uruguay","Reserve","Bought","1952-05-03","1952-05-03",
+"de_det|uss_baron","de_uruguay_1952","de_uruguay_1952","ROU","Uruguay","Active","___","1952-05-03","1969-01-01",
+"de_det|uss_baron","ff_uruguay_1969","ff_uruguay_1969","ROU","Uruguay","Active","Modernized","1969-01-01","1969-01-01",
+"de_det|uss_baron","ff_uruguay_1969","ff_uruguay_1969","ROU","Uruguay","Active","Refit","1969-01-01","1980-01-01",
+"de_det|uss_baron","ff_uruguay_1969","ff_uruguay_1969|1980","ROU","Uruguay","Active","___","1980-01-01","1990-01-01",
+"de_det|uss_baron","ff_uruguay_1969","unarmed","ROU","Uruguay","Target","___","1990-01-01","1995-01-01",
+"de_det|uss_baron","ff_uruguay_1969","unarmed","ROU","Uruguay","Target","Sunk","1995-01-01","1995-01-01",
+"de_det|uss_booth","de_det","de_det","USS","Booth","Construction","Laid Down","1943-01-30","1943-01-30","sy_federal_kearny"
+"de_det|uss_booth","de_det","de_det","USS","Booth","Construction","___","1943-01-30","1943-06-21","sy_federal_kearny"
+"de_det|uss_booth","de_det","de_det","USS","Booth","Construction","Launched","1943-06-21","1943-06-21","sy_federal_kearny"
+"de_det|uss_booth","de_det","de_det|1943","USS","Booth","Fitting","___","1943-06-21","1943-09-19","sy_federal_kearny"
+"de_det|uss_booth","de_det","de_det|1943","USS","Booth","Fitting","Completed","1943-09-19","1943-09-19","sy_federal_kearny"
+"de_det|uss_booth","de_det","de_det|1943","USS","Booth","Active","Refit","1943-09-19","1944-04-01",
+"de_det|uss_booth","de_det","de_det|1944","USS","Booth","Active","___","1944-04-01","1945-06-01",
+"de_det|uss_booth","ff_det_1944","ff_det_1944|40mm_6","USS","Booth","Active","Modernized","1945-06-01","1945-06-01",
+"de_det|uss_booth","ff_det_1944","ff_det_1944|40mm_6","USS","Booth","Active","___","1945-06-01","1946-06-14",
+"de_det|uss_booth","ff_det_1944","ff_det_1944|40mm_6","USS","Booth","Reserve","___","1946-06-14","1967-12-15",
+"de_det|uss_booth","ff_det_1944","ff_det_1944|40mm_6","USS","Booth","Reserve","Sold","1967-12-15","1967-12-15",
+"de_det|uss_booth","ff_datu_kalantiaw_1967","ff_datu_kalantiaw_1967","BRP","Datu Kalantiaw","Reserve","Bought","1967-12-15","1967-12-15",
+"de_det|uss_booth","ff_datu_kalantiaw_1967","ff_datu_kalantiaw_1967","BRP","Datu Kalantiaw","Active","___","1967-12-15","1981-09-21",
+"de_det|uss_booth","ff_datu_kalantiaw_1967","ff_datu_kalantiaw_1967","BRP","Datu Kalantiaw","Active","Sunk","1981-09-21","1981-09-21",
+"de_det|uss_bostwick","de_det","de_det","USS","Bostwick","Construction","Laid Down","1943-02-06","1943-02-06","sy_dravo_wilmington"
+"de_det|uss_bostwick","de_det","de_det","USS","Bostwick","Construction","___","1943-02-06","1943-08-30","sy_dravo_wilmington"
+"de_det|uss_bostwick","de_det","de_det","USS","Bostwick","Construction","Launched","1943-08-30","1943-08-30","sy_dravo_wilmington"
+"de_det|uss_bostwick","de_det","de_det|1943","USS","Bostwick","Fitting","___","1943-08-30","1943-12-01","sy_dravo_wilmington"
+"de_det|uss_bostwick","de_det","de_det|1943","USS","Bostwick","Fitting","Completed","1943-12-01","1943-12-01","sy_dravo_wilmington"
+"de_det|uss_bostwick","de_det","de_det|1943","USS","Bostwick","Active","Refit","1943-12-01","1943-12-01",
+"de_det|uss_bostwick","de_det","de_det|1944","USS","Bostwick","Active","___","1943-12-01","1946-04-30",
+"de_det|uss_bostwick","de_det","de_det|1944","USS","Bostwick","Reserve","___","1946-04-30","1948-12-14",
+"de_det|uss_bostwick","de_det","de_det|1944","USS","Bostwick","Reserve","Sold","1948-12-14","1948-12-14",
+"de_det|uss_bostwick","de_taihe_1948","de_taihe_1948","ROCS","Taicang","Reserve","Bought","1948-12-14","1948-12-14",
+"de_det|uss_bostwick","de_taihe_1948","de_taihe_1948","ROCS","Taicang","Active","___","1948-12-14","1949-10-01",
+"de_det|uss_bostwick","de_taihe_1948","de_taihe_1948","ROCS","Taicang","Active","Captured","1949-10-01","1949-10-01",
+"de_det|uss_bostwick","de_taihe_1949","de_taihe_1949","ROCS","Taicang","Active","Captured","1949-10-01","1949-10-01",
+"de_det|uss_bostwick","de_taihe_1949","de_taihe_1949","ROCS","Taicang","Active","___","1949-10-01","1965-01-01",
+"de_det|uss_bostwick","ff_taihe_1965","ff_taihe_1965","ROCS","Taicang","Active","Modernized","1965-01-01","1965-01-01",
+"de_det|uss_bostwick","ff_taihe_1965","ff_taihe_1965","ROCS","Taicang","Active","___","1965-01-01","1972-01-01",
+"de_det|uss_bostwick","ff_taihe_1965","ff_taihe_1965","ROCS","Taicang","Active","Scrapped","1972-01-01","1972-01-01",
+"de_det|uss_breeman","de_det","de_det|1943","USS","Breeman","Construction","Laid Down","1943-03-30","1943-03-30","sy_dravo_wilmington"
+"de_det|uss_breeman","de_det","de_det|1943","USS","Breeman","Construction","___","1943-03-30","1943-09-04","sy_dravo_wilmington"
+"de_det|uss_breeman","de_det","de_det|1943","USS","Breeman","Construction","Launched","1943-09-04","1943-09-04","sy_dravo_wilmington"
+"de_det|uss_breeman","de_det","de_det|1943","USS","Breeman","Fitting","___","1943-09-04","1943-12-12","sy_dravo_wilmington"
+"de_det|uss_breeman","de_det","de_det|1943","USS","Breeman","Fitting","Completed","1943-12-12","1943-12-12","sy_dravo_wilmington"
+"de_det|uss_breeman","de_det","de_det|1943","USS","Breeman","Active","Refit","1943-12-12","1944-08-01",
+"de_det|uss_breeman","de_det","de_det|1944","USS","Breeman","Active","___","1944-08-01","1946-04-26",
+"de_det|uss_breeman","de_det","de_det|1944","USS","Breeman","Reserve","___","1946-04-26","1948-12-22",
+"de_det|uss_breeman","de_det","de_det|1944","USS","Breeman","Reserve","Sold","1948-12-22","1948-12-22",
+"de_det|uss_breeman","de_taihe_1948","de_taihe_1948","ROCS","Taihu","Reserve","Bought","1948-12-22","1948-12-22",
+"de_det|uss_breeman","de_taihe_1948","de_taihe_1948","ROCS","Taihu","Active","___","1948-12-22","1949-10-01",
+"de_det|uss_breeman","de_taihe_1948","de_taihe_1948","ROCS","Taihu","Active","Captured","1949-10-01","1949-10-01",
+"de_det|uss_breeman","de_taihe_1949","de_taihe_1949","ROCS","Taihu","Active","Captured","1949-10-01","1949-10-01",
+"de_det|uss_breeman","de_taihe_1949","de_taihe_1949","ROCS","Taihu","Active","___","1949-10-01","1965-01-01",
+"de_det|uss_breeman","ff_taihe_1965","ff_taihe_1965","ROCS","Taihu","Active","Modernized","1965-01-01","1965-01-01",
+"de_det|uss_breeman","ff_taihe_1965","ff_taihe_1965","ROCS","Taihu","Active","___","1965-01-01","1972-12-01",
+"de_det|uss_breeman","ff_taihe_1965","ff_taihe_1965","ROCS","Taihu","Active","Scrapped","1972-12-01","1972-12-01",
+"de_det|uss_bright","de_det","de_det|1943","USS","Bright","Construction","Laid Down","1943-06-09","1943-06-09","sy_western_pipe"
+"de_det|uss_bright","de_det","de_det|1943","USS","Bright","Construction","___","1943-06-09","1943-09-26","sy_western_pipe"
+"de_det|uss_bright","de_det","de_det|1943","USS","Bright","Construction","Launched","1943-09-26","1943-09-26","sy_western_pipe"
+"de_det|uss_bright","de_det","de_det|1943","USS","Bright","Fitting","___","1943-09-26","1944-04-01","sy_western_pipe"
+"de_det|uss_bright","ff_det_1944","ff_det_1944","USS","Bright","Fitting","Modernized","1944-04-01","1944-04-01","sy_western_pipe"
+"de_det|uss_bright","ff_det_1944","ff_det_1944","USS","Bright","Fitting","___","1944-04-01","1944-06-30","sy_western_pipe"
+"de_det|uss_bright","ff_det_1944","ff_det_1944","USS","Bright","Fitting","Completed","1944-06-30","1944-06-30","sy_western_pipe"
+"de_det|uss_bright","ff_det_1944","ff_det_1944","USS","Bright","Active","___","1944-06-30","1946-04-19",
+"de_det|uss_bright","ff_det_1944","ff_det_1944","USS","Bright","Reserve","___","1946-04-19","1950-11-11",
+"de_det|uss_bright","ff_det_1944","ff_det_1944","USS","Bright","Reserve","Sold","1950-11-11","1950-11-11",
+"de_det|uss_bright","ff_senegalais_1943","ff_senegalais_1943|1950","","Touareg","Reserve","Bought","1950-11-11","1950-11-11",
+"de_det|uss_bright","ff_senegalais_1943","ff_senegalais_1943|1950","","Touareg","Active","___","1950-11-11","1964-05-01",
+"de_det|uss_bright","ff_senegalais_1943","ff_senegalais_1943|1950","","Touareg","Active","Scrapped","1964-05-01","1964-05-01",
+"de_det|uss_bronstein","de_det","de_det|1943","USS","Bronstein","Construction","Laid Down","1943-08-26","1943-08-26","sy_federal_kearny"
+"de_det|uss_bronstein","de_det","de_det|1943","USS","Bronstein","Construction","___","1943-08-26","1943-11-14","sy_federal_kearny"
+"de_det|uss_bronstein","de_det","de_det|1943","USS","Bronstein","Construction","Launched","1943-11-14","1943-11-14","sy_federal_kearny"
+"de_det|uss_bronstein","de_det","de_det|1943","USS","Bronstein","Fitting","___","1943-11-14","1943-12-13","sy_federal_kearny"
+"de_det|uss_bronstein","de_det","de_det|1943","USS","Bronstein","Fitting","Completed","1943-12-13","1943-12-13","sy_federal_kearny"
+"de_det|uss_bronstein","de_det","de_det|1943","USS","Bronstein","Active","Refit","1943-12-13","1944-08-01",
+"de_det|uss_bronstein","de_det","de_det|1944","USS","Bronstein","Active","___","1944-08-01","1945-11-05",
+"de_det|uss_bronstein","de_det","de_det|1944","USS","Bronstein","Reserve","___","1945-11-05","1952-05-03",
+"de_det|uss_bronstein","de_det","de_det|1944","USS","Bronstein","Reserve","Sold","1952-05-03","1952-05-03",
+"de_det|uss_bronstein","de_uruguay_1952","de_uruguay_1952","ROU","Artigas","Reserve","Bought","1952-05-03","1952-05-03",
+"de_det|uss_bronstein","de_uruguay_1952","de_uruguay_1952","ROU","Artigas","Active","___","1952-05-03","1969-01-01",
+"de_det|uss_bronstein","ff_uruguay_1969","ff_uruguay_1969","ROU","Artigas","Active","Modernized","1969-01-01","1969-01-01",
+"de_det|uss_bronstein","ff_uruguay_1969","ff_uruguay_1969","ROU","Artigas","Active","Refit","1969-01-01","1980-01-01",
+"de_det|uss_bronstein","ff_uruguay_1969","ff_uruguay_1969|1980","ROU","Artigas","Active","___","1980-01-01","1988-01-01",
+"de_det|uss_bronstein","ff_uruguay_1969","ff_uruguay_1969|1980","ROU","Artigas","Active","Scrapped","1988-01-01","1988-01-01",
+"de_det|uss_burrows","de_det","de_det|1943","USS","Burrows","Construction","Laid Down","1943-03-20","1943-03-20","sy_dravo_wilmington"
+"de_det|uss_burrows","de_det","de_det|1943","USS","Burrows","Construction","___","1943-03-20","1943-10-02","sy_dravo_wilmington"
+"de_det|uss_burrows","de_det","de_det|1943","USS","Burrows","Construction","Launched","1943-10-02","1943-10-02","sy_dravo_wilmington"
+"de_det|uss_burrows","de_det","de_det|1943","USS","Burrows","Fitting","___","1943-10-02","1943-12-19","sy_dravo_wilmington"
+"de_det|uss_burrows","de_det","de_det|1943","USS","Burrows","Fitting","Completed","1943-12-19","1943-12-19","sy_dravo_wilmington"
+"de_det|uss_burrows","de_det","de_det|1943","USS","Burrows","Active","___","1943-12-19","1944-08-01",
+"de_det|uss_burrows","ff_det_1944","ff_det_1944","USS","Burrows","Active","Modernized","1944-08-01","1944-08-01",
+"de_det|uss_burrows","ff_det_1944","ff_det_1944","USS","Burrows","Active","___","1944-08-01","1946-04-26",
+"de_det|uss_burrows","ff_det_1944","ff_det_1944","USS","Burrows","Reserve","___","1946-04-26","1950-06-01",
+"de_det|uss_burrows","ff_det_1944","ff_det_1944","USS","Burrows","Reserve","Sold","1950-06-01","1950-06-01",
+"de_det|uss_burrows","ff_van_amstel","ff_van_amstel","HNLMS","Van Amstel","Reserve","Bought","1950-06-01","1950-06-01",
+"de_det|uss_burrows","ff_van_amstel","ff_van_amstel","HNLMS","Van Amstel","Active","___","1950-06-01","1968-02-01",
+"de_det|uss_burrows","ff_van_amstel","ff_van_amstel","HNLMS","Van Amstel","Active","Scrapped","1968-02-01","1968-02-01",
+"de_det|uss_cannon","de_det","de_det","USS","Cannon","Construction","Laid Down","1942-11-14","1942-11-14","sy_dravo_wilmington"
+"de_det|uss_cannon","de_det","de_det","USS","Cannon","Construction","___","1942-11-14","1943-05-25","sy_dravo_wilmington"
+"de_det|uss_cannon","de_det","de_det","USS","Cannon","Construction","Launched","1943-05-25","1943-05-25","sy_dravo_wilmington"
+"de_det|uss_cannon","de_det","de_det|1943","USS","Cannon","Fitting","___","1943-05-25","1943-09-26","sy_dravo_wilmington"
+"de_det|uss_cannon","de_det","de_det|1943","USS","Cannon","Fitting","Completed","1943-09-26","1943-09-26","sy_dravo_wilmington"
+"de_det|uss_cannon","de_det","de_det|1943","USS","Cannon","Active","___","1943-09-26","1944-12-19",
+"de_det|uss_cannon","de_det","de_det|1943","USS","Cannon","Active","Sold","1944-12-19","1944-12-19",
+"de_det|uss_cannon","de_babitonga","de_babitonga","","Baependi","Active","Bought","1944-12-19","1944-12-19",
+"de_det|uss_cannon","de_babitonga","de_babitonga","","Baependi","Active","Refit","1944-12-19","1960-01-01",
+"de_det|uss_cannon","de_babitonga","de_babitonga|1960","","Baependi","Active","___","1960-01-01","1975-01-01",
+"de_det|uss_cannon","de_babitonga","de_babitonga|1960","","Baependi","Active","Scrapped","1975-01-01","1975-01-01",
+"de_det|uss_carroll","de_det","de_det","USS","Carroll","Construction","Laid Down","1943-01-30","1943-01-30","sy_federal_kearny"
+"de_det|uss_carroll","de_det","de_det","USS","Carroll","Construction","___","1943-01-30","1943-06-21","sy_federal_kearny"
+"de_det|uss_carroll","de_det","de_det","USS","Carroll","Construction","Launched","1943-06-21","1943-06-21","sy_federal_kearny"
+"de_det|uss_carroll","de_det","de_det|1943","USS","Carroll","Fitting","___","1943-06-21","1943-10-24","sy_federal_kearny"
+"de_det|uss_carroll","de_det","de_det|1943","USS","Carroll","Fitting","Completed","1943-10-24","1943-10-24","sy_federal_kearny"
+"de_det|uss_carroll","de_det","de_det|1943","USS","Carroll","Active","Refit","1943-10-24","1944-04-01",
+"de_det|uss_carroll","de_det","de_det|1944","USS","Carroll","Active","___","1944-04-01","1946-06-19",
+"de_det|uss_carroll","de_det","de_det|1944","USS","Carroll","Reserve","___","1946-06-19","1965-08-01",
+"de_det|uss_carroll","de_det","de_det|1944","USS","Carroll","Reserve","Scrapped","1965-08-01","1965-08-01",
+"de_det|uss_carter","de_det","de_det|1943","USS","Carter","Construction","Laid Down","1943-11-19","1943-11-19","sy_dravo_wilmington"
+"de_det|uss_carter","de_det","de_det|1943","USS","Carter","Construction","___","1943-11-19","1944-02-29","sy_dravo_wilmington"
+"de_det|uss_carter","de_det","de_det|1943","USS","Carter","Construction","Launched","1944-02-29","1944-02-29","sy_dravo_wilmington"
+"de_det|uss_carter","de_det","de_det|1943","USS","Carter","Fitting","___","1944-02-29","1944-05-03","sy_dravo_wilmington"
+"de_det|uss_carter","de_det","de_det|1943","USS","Carter","Fitting","Completed","1944-05-03","1944-05-03","sy_dravo_wilmington"
+"de_det|uss_carter","de_det","de_det|1943","USS","Carter","Active","___","1944-05-03","1945-06-01",
+"de_det|uss_carter","ff_det_1944","ff_det_1944","USS","Carter","Active","Modernized","1945-06-01","1945-06-01",
+"de_det|uss_carter","ff_det_1944","ff_det_1944","USS","Carter","Active","___","1945-06-01","1946-04-10",
+"de_det|uss_carter","ff_det_1944","ff_det_1944","USS","Carter","Reserve","___","1946-04-10","1948-12-14",
+"de_det|uss_carter","ff_det_1944","ff_det_1944","USS","Carter","Reserve","Sold","1948-12-14","1948-12-14",
+"de_det|uss_carter","de_taihe_1948","de_taihe_1948","ROCS","Taizhao","Reserve","Bought","1948-12-14","1948-12-14",
+"de_det|uss_carter","de_taihe_1948","de_taihe_1948","ROCS","Taizhao","Active","___","1948-12-14","1949-10-01",
+"de_det|uss_carter","de_taihe_1948","de_taihe_1948","ROCS","Taizhao","Active","Captured","1949-10-01","1949-10-01",
+"de_det|uss_carter","de_taihe_1949","de_taihe_1949","ROCS","Taizhao","Active","Captured","1949-10-01","1949-10-01",
+"de_det|uss_carter","de_taihe_1949","de_taihe_1949","ROCS","Taizhao","Active","___","1949-10-01","1965-01-01",
+"de_det|uss_carter","ff_taihe_1965","ff_taihe_1965","ROCS","Taizhao","Active","Modernized","1965-01-01","1965-01-01",
+"de_det|uss_carter","ff_taihe_1965","ff_taihe_1965","ROCS","Taizhao","Active","___","1965-01-01","1973-12-01",
+"de_det|uss_carter","ff_taihe_1965","ff_taihe_1965","ROCS","Taizhao","Active","Scrapped","1973-12-01","1973-12-01",
+"de_det|uss_cates","de_det","de_det|1943","USS","Cates","Construction","Laid Down","1943-03-01","1943-03-01","sy_tampa_shipbuilding"
+"de_det|uss_cates","de_det","de_det|1943","USS","Cates","Construction","___","1943-03-01","1943-10-10","sy_tampa_shipbuilding"
+"de_det|uss_cates","de_det","de_det|1943","USS","Cates","Construction","Launched","1943-10-10","1943-10-10","sy_tampa_shipbuilding"
+"de_det|uss_cates","de_det","de_det|1943","USS","Cates","Fitting","___","1943-10-10","1943-12-15","sy_tampa_shipbuilding"
+"de_det|uss_cates","de_det","de_det|1943","USS","Cates","Fitting","Completed","1943-12-15","1943-12-15","sy_tampa_shipbuilding"
+"de_det|uss_cates","de_det","de_det|1943","USS","Cates","Active","___","1943-12-15","1944-11-01",
+"de_det|uss_cates","ff_det_1944","ff_det_1944","USS","Cates","Active","Modernized","1944-11-01","1944-11-01","nsy_new_york_navy_yard"
+"de_det|uss_cates","ff_det_1944","ff_det_1944","USS","Cates","Active","Refit","1944-11-01","1945-06-01",
+"de_det|uss_cates","ff_det_1944","ff_det_1944|40mm_6","USS","Cates","Active","___","1945-06-01","1947-03-28",
+"de_det|uss_cates","ff_det_1944","ff_det_1944|40mm_6","USS","Cates","Reserve","___","1947-03-28","1950-11-11",
+"de_det|uss_cates","ff_det_1944","ff_det_1944|40mm_6","USS","Cates","Reserve","Sold","1950-11-11","1950-11-11",
+"de_det|uss_cates","ff_senegalais_1943","ff_senegalais_1943|1950","","Soudanais","Reserve","Bought","1950-11-11","1950-11-11",
+"de_det|uss_cates","ff_senegalais_1943","ff_senegalais_1943|1950","","Soudanais","Active","___","1950-11-11","1959-01-01",
+"de_det|uss_cates","ff_senegalais_1943","ff_senegalais_1943|1950","","Soudanais","Active","Scrapped","1959-01-01","1959-01-01",
+"de_det|uss_christopher","de_det","de_det","USS","Christopher","Construction","Laid Down","1942-12-07","1942-12-07","sy_dravo_wilmington"
+"de_det|uss_christopher","de_det","de_det","USS","Christopher","Construction","___","1942-12-07","1943-06-19","sy_dravo_wilmington"
+"de_det|uss_christopher","de_det","de_det","USS","Christopher","Construction","Launched","1943-06-19","1943-06-19","sy_dravo_wilmington"
+"de_det|uss_christopher","de_det","de_det|1943","USS","Christopher","Fitting","___","1943-06-19","1943-10-23","sy_dravo_wilmington"
+"de_det|uss_christopher","de_det","de_det|1943","USS","Christopher","Fitting","Completed","1943-10-23","1943-10-23","sy_dravo_wilmington"
+"de_det|uss_christopher","de_det","de_det|1943","USS","Christopher","Active","___","1943-10-23","1944-12-19",
+"de_det|uss_christopher","de_det","de_det|1943","USS","Christopher","Active","Sold","1944-12-19","1944-12-19",
+"de_det|uss_christopher","de_babitonga","de_babitonga","","Benavente","Active","Bought","1944-12-19","1944-12-19",
+"de_det|uss_christopher","de_babitonga","de_babitonga","","Benavente","Active","Refit","1944-12-19","1960-01-01",
+"de_det|uss_christopher","de_babitonga","de_babitonga|1960","","Benavente","Active","___","1960-01-01","1964-01-01",
+"de_det|uss_christopher","de_babitonga","de_babitonga|1960","","Benavente","Active","Scrapped","1964-01-01","1964-01-01",
+"de_det|uss_clarence_l_evans","de_det","de_det","USS","Clarence L. Evans","Construction","Laid Down","1943-12-23","1943-12-23","sy_dravo_wilmington"
+"de_det|uss_clarence_l_evans","de_det","de_det","USS","Clarence L. Evans","Construction","___","1943-12-23","1944-03-22","sy_dravo_wilmington"
+"de_det|uss_clarence_l_evans","de_det","de_det","USS","Clarence L. Evans","Construction","Launched","1944-03-22","1944-03-22","sy_dravo_wilmington"
+"de_det|uss_clarence_l_evans","de_det","de_det","USS","Clarence L. Evans","Fitting","___","1944-03-22","1944-04-01","sy_dravo_wilmington"
+"de_det|uss_clarence_l_evans","de_det","ff_det_1944","USS","Clarence L. Evans","Fitting","Modernized","1944-04-01","1944-04-01","sy_dravo_wilmington"
+"de_det|uss_clarence_l_evans","de_det","ff_det_1944","USS","Clarence L. Evans","Fitting","___","1944-04-01","1944-06-25","sy_dravo_wilmington"
+"de_det|uss_clarence_l_evans","de_det","ff_det_1944","USS","Clarence L. Evans","Fitting","Completed","1944-06-25","1944-06-25","sy_dravo_wilmington"
+"de_det|uss_clarence_l_evans","de_det","ff_det_1944","USS","Clarence L. Evans","Active","___","1944-06-25","1947-05-29",
+"de_det|uss_clarence_l_evans","de_det","ff_det_1944","USS","Clarence L. Evans","Reserve","___","1947-05-29","1952-03-29",
+"de_det|uss_clarence_l_evans","de_det","ff_det_1944","USS","Clarence L. Evans","Reserve","Sold","1952-03-29","1952-03-29",
+"de_det|uss_clarence_l_evans","ff_senegalais_1943","ff_senegalais_1943|1950","","Berbere","Reserve","Bought","1952-03-29","1952-03-29",
+"de_det|uss_clarence_l_evans","ff_senegalais_1943","ff_senegalais_1943|1950","","Berbere","Active","___","1952-03-29","1960-01-01",
+"de_det|uss_clarence_l_evans","ff_senegalais_1943","ff_senegalais_1943|1950","","Berbere","Active","Scrapped","1960-01-01","1960-01-01",
+"de_det|uss_coffman","de_det","de_det|1943","USS","Coffman","Construction","Laid Down","1943-09-09","1943-09-09","sy_federal_kearny"
+"de_det|uss_coffman","de_det","de_det|1943","USS","Coffman","Construction","___","1943-09-09","1943-11-28","sy_federal_kearny"
+"de_det|uss_coffman","de_det","de_det|1943","USS","Coffman","Construction","Launched","1943-11-28","1943-11-28","sy_federal_kearny"
+"de_det|uss_coffman","de_det","de_det|1943","USS","Coffman","Fitting","___","1943-11-28","1943-12-27","sy_federal_kearny"
+"de_det|uss_coffman","de_det","de_det|1943","USS","Coffman","Fitting","Completed","1943-12-27","1943-12-27","sy_federal_kearny"
+"de_det|uss_coffman","de_det","de_det|1943","USS","Coffman","Active","___","1943-12-27","1946-04-30",
+"de_det|uss_coffman","de_det","de_det|1943","USS","Coffman","Reserve","___","1946-04-30","1972-07-01",
+"de_det|uss_coffman","de_det","de_det|1943","USS","Coffman","Reserve","Scrapped","1972-07-01","1972-07-01",
+"de_det|uss_cooner","de_det","de_det","USS","Cooner","Construction","Laid Down","1943-02-22","1943-02-22","sy_federal_kearny"
+"de_det|uss_cooner","de_det","de_det","USS","Cooner","Construction","___","1943-02-22","1943-07-23","sy_federal_kearny"
+"de_det|uss_cooner","de_det","de_det","USS","Cooner","Construction","Launched","1943-07-23","1943-07-23","sy_federal_kearny"
+"de_det|uss_cooner","de_det","de_det|1943","USS","Cooner","Fitting","___","1943-07-23","1943-08-21","sy_federal_kearny"
+"de_det|uss_cooner","de_det","de_det|1943","USS","Cooner","Fitting","Completed","1943-08-21","1943-08-21","sy_federal_kearny"
+"de_det|uss_cooner","de_det","de_det|1943","USS","Cooner","Active","___","1943-08-21","1944-09-01",
+"de_det|uss_cooner","ff_det_1944","ff_det_1944","USS","Cooner","Active","Modernized","1944-09-01","1944-09-01","nsy_new_york_navy_yard"
+"de_det|uss_cooner","ff_det_1944","ff_det_1944","USS","Cooner","Active","___","1944-09-01","1946-06-25",
+"de_det|uss_cooner","ff_det_1944","ff_det_1944","USS","Cooner","Reserve","___","1946-06-25","1972-07-01",
+"de_det|uss_cooner","ff_det_1944","ff_det_1944","USS","Cooner","Reserve","Scrapped","1972-07-01","1972-07-01",
+"de_det|uss_corbesier","de_det","de_det|1943","USS","Corbesier","Construction","Laid Down","1943-04-24","1943-04-24","sy_dravo_wilmington"
+"de_det|uss_corbesier","de_det","de_det|1943","USS","Corbesier","Construction","___","1943-04-24","1943-09-24","sy_dravo_wilmington"
+"de_det|uss_corbesier","de_det","de_det|1943","USS","Corbesier","Construction","Sold","1943-09-24","1943-09-24","sy_dravo_wilmington"
+"de_det|uss_corbesier","ff_senegalais_1943","ff_senegalais_1943","","Senegalais","Construction","Bought","1943-09-24","1943-09-24","sy_dravo_wilmington"
+"de_det|uss_corbesier","ff_senegalais_1943","ff_senegalais_1943","","Senegalais","Construction","___","1943-09-24","1943-11-11","sy_dravo_wilmington"
+"de_det|uss_corbesier","ff_senegalais_1943","ff_senegalais_1943","","Senegalais","Construction","Launched","1943-11-11","1943-11-11","sy_dravo_wilmington"
+"de_det|uss_corbesier","ff_senegalais_1943","ff_senegalais_1943","","Senegalais","Fitting","___","1943-11-11","1944-01-02","sy_dravo_wilmington"
+"de_det|uss_corbesier","ff_senegalais_1943","ff_senegalais_1943","","Senegalais","Fitting","Completed","1944-01-02","1944-01-02","sy_dravo_wilmington"
+"de_det|uss_corbesier","ff_senegalais_1943","ff_senegalais_1943","","Senegalais","Active","Refit","1944-01-02","1952-01-01",
+"de_det|uss_corbesier","ff_senegalais_1943","ff_senegalais_1943|1950","","Senegalais","Active","Renamed","1952-01-01","1962-08-01",
+"de_det|uss_corbesier","ff_senegalais_1943","ff_senegalais_1943|1950","","Yser","Active","___","1962-08-01","1965-05-01",
+"de_det|uss_corbesier","ff_senegalais_1943","ff_senegalais_1943|1950","","Yser","Active","Scrapped","1965-05-01","1965-05-01",
+"de_det|uss_cronin","de_det","de_det|1943","USS","Cronin","Construction","Laid Down","1943-05-13","1943-05-13","sy_dravo_wilmington"
+"de_det|uss_cronin","de_det","de_det|1943","USS","Cronin","Construction","___","1943-05-13","1943-09-24","sy_dravo_wilmington"
+"de_det|uss_cronin","de_det","de_det|1943","USS","Cronin","Construction","Sold","1943-09-24","1943-09-24","sy_dravo_wilmington"
+"de_det|uss_cronin","ff_senegalais_1943","ff_senegalais_1943","","Algerien","Construction","Bought","1943-09-24","1943-09-24","sy_dravo_wilmington"
+"de_det|uss_cronin","ff_senegalais_1943","ff_senegalais_1943","","Algerien","Construction","___","1943-09-24","1943-11-27","sy_dravo_wilmington"
+"de_det|uss_cronin","ff_senegalais_1943","ff_senegalais_1943","","Algerien","Construction","Launched","1943-11-27","1943-11-27","sy_dravo_wilmington"
+"de_det|uss_cronin","ff_senegalais_1943","ff_senegalais_1943","","Algerien","Fitting","___","1943-11-27","1944-01-23","sy_dravo_wilmington"
+"de_det|uss_cronin","ff_senegalais_1943","ff_senegalais_1943","","Algerien","Fitting","Completed","1944-01-23","1944-01-23","sy_dravo_wilmington"
+"de_det|uss_cronin","ff_senegalais_1943","ff_senegalais_1943","","Algerien","Active","Refit","1944-01-23","1952-01-01",
+"de_det|uss_cronin","ff_senegalais_1943","ff_senegalais_1943|1950","","Algerien","Active","Renamed","1952-01-01","1962-08-01",
+"de_det|uss_cronin","ff_senegalais_1943","ff_senegalais_1943|1950","","Oise","Active","___","1962-08-01","1965-05-01",
+"de_det|uss_cronin","ff_senegalais_1943","ff_senegalais_1943|1950","","Oise","Active","Scrapped","1965-05-01","1965-05-01",
+"de_det|uss_crosley","de_det","de_det|1943","USS","Crosley","Construction","Laid Down","1943-06-23","1943-06-23",sy_dravo_wilmington"
+"de_det|uss_crosley","de_det","de_det|1943","USS","Crosley","Construction","___","1943-06-23","1943-09-24",sy_dravo_wilmington"
+"de_det|uss_crosley","de_det","de_det|1943","USS","Crosley","Construction","Sold","1943-09-24","1943-09-24",sy_dravo_wilmington"
+"de_det|uss_crosley","ff_senegalais_1943","ff_senegalais_1943","","Tunisien","Construction","Bought","1943-09-24","1943-09-24",sy_dravo_wilmington"
+"de_det|uss_crosley","ff_senegalais_1943","ff_senegalais_1943","","Tunisien","Construction","___","1943-09-24","1943-12-17",sy_dravo_wilmington"
+"de_det|uss_crosley","ff_senegalais_1943","ff_senegalais_1943","","Tunisien","Construction","Launched","1943-12-17","1943-12-17",sy_dravo_wilmington"
+"de_det|uss_crosley","ff_senegalais_1943","ff_senegalais_1943","","Tunisien","Fitting","___","1943-12-17","1944-02-11",sy_dravo_wilmington"
+"de_det|uss_crosley","ff_senegalais_1943","ff_senegalais_1943","","Tunisien","Fitting","Completed","1944-02-11","1944-02-11",sy_dravo_wilmington"
+"de_det|uss_crosley","ff_senegalais_1943","ff_senegalais_1943","","Tunisien","Active","___","1944-02-11","1964-05-01",
+"de_det|uss_crosley","ff_senegalais_1943","ff_senegalais_1943","","Tunisien","Active","Sold","1964-05-01","1964-05-01",
+"de_det|uss_crosley","ff_det_1944","ff_det_1944|40mm_6","","Tunisien","Active","Bought","1964-05-01","1964-05-01",
+"de_det|uss_crosley","ff_det_1944","ff_det_1944|40mm_6","","Tunisien","Reserve","___","1964-05-01","1964-06-01",
+"de_det|uss_crosley","ff_det_1944","ff_det_1944|40mm_6","","Tunisien","Reserve","Scrapped","1964-06-01","1964-06-01",
+"de_det|uss_curtis_w_howard","de_det","de_det|1943","USS","Curtis W. Howard","Construction","Laid Down","1943-08-01","1943-08-01","sy_western_pipe"
+"de_det|uss_curtis_w_howard","de_det","de_det|1943","USS","Curtis W. Howard","Construction","___","1943-08-01","1944-03-26","sy_western_pipe"
+"de_det|uss_curtis_w_howard","de_det","de_det|1943","USS","Curtis W. Howard","Construction","Launched","1944-03-26","1944-03-26","sy_western_pipe"
+"de_det|uss_curtis_w_howard","de_det","de_det|1943","USS","Curtis W. Howard","Fitting","___","1944-03-26","1944-09-01","sy_western_pipe"
+"de_det|uss_curtis_w_howard","de_det","de_det|1943","USS","Curtis W. Howard","Fitting","Scrapped","1944-09-01","1944-09-01","sy_western_pipe"
+"de_det|uss_curtis_w_howard","de_det","de_det|1943","USS","Curtis W. Howard","Fitting","Cancelled","1944-09-01","1944-09-01","sy_western_pipe"
+"de_det|uss_earl_k_olsen","de_det","de_det|1943","USS","Earl K. Olsen","Construction","Laid Down","1943-03-09","1943-03-09","sy_tampa_shipbuilding"
+"de_det|uss_earl_k_olsen","de_det","de_det|1943","USS","Earl K. Olsen","Construction","___","1943-03-09","1944-02-13","sy_tampa_shipbuilding"
+"de_det|uss_earl_k_olsen","de_det","de_det|1943","USS","Earl K. Olsen","Construction","Launched","1944-02-13","1944-02-13","sy_tampa_shipbuilding"
+"de_det|uss_earl_k_olsen","de_det","de_det|1943","USS","Earl K. Olsen","Fitting","___","1944-02-13","1944-03-01","sy_tampa_shipbuilding"
+"de_det|uss_earl_k_olsen","ff_det_1944","ff_det_1944","USS","Earl K. Olsen","Fitting","Modernized","1944-03-01","1944-03-01","sy_tampa_shipbuilding"
+"de_det|uss_earl_k_olsen","ff_det_1944","ff_det_1944","USS","Earl K. Olsen","Fitting","___","1944-03-01","1944-04-10","sy_tampa_shipbuilding"
+"de_det|uss_earl_k_olsen","ff_det_1944","ff_det_1944","USS","Earl K. Olsen","Fitting","Completed","1944-04-10","1944-04-10","sy_tampa_shipbuilding"
+"de_det|uss_earl_k_olsen","ff_det_1944","ff_det_1944","USS","Earl K. Olsen","Active","___","1944-04-10","1944-06-24",
+"de_det|uss_earl_k_olsen","ff_det_1944","ff_det_1944","USS","Earl K. Olsen","Training","___","1944-06-24","1944-08-13",
+"de_det|uss_earl_k_olsen","ff_det_1944","ff_det_1944","USS","Earl K. Olsen","Active","Refit","1944-08-13","1945-06-01",
+"de_det|uss_earl_k_olsen","ff_det_1944","ff_det_1944|40mm_6","USS","Earl K. Olsen","Active","___","1945-06-01","1946-06-17",
+"de_det|uss_earl_k_olsen","ff_det_1944","ff_det_1944|40mm_6","USS","Earl K. Olsen","Reserve","___","1946-06-17","1950-11-21",
+"de_det|uss_earl_k_olsen","ff_det_1944","ff_det_1944|40mm_6","USS","Earl K. Olsen","Training","Refit","1950-11-21","1955-01-01",
+"de_det|uss_earl_k_olsen","ff_det_1944","ff_det_1944|1955","USS","Earl K. Olsen","Training","___","1955-01-01","1958-02-25",
+"de_det|uss_earl_k_olsen","ff_det_1944","ff_det_1944|1955","USS","Earl K. Olsen","Reserve","___","1958-02-25","1972-08-01",
+"de_det|uss_earl_k_olsen","ff_det_1944","ff_det_1944|1955","USS","Earl K. Olsen","Reserve","Scrapped","1972-08-01","1972-08-01",
+"de_det|uss_ebert","de_det","de_det|1943","USS","Ebert","Construction","Laid Down","1943-04-01","1943-04-01","sy_tampa_shipbuilding"
+"de_det|uss_ebert","de_det","de_det|1943","USS","Ebert","Construction","___","1943-04-01","1944-05-11","sy_tampa_shipbuilding"
+"de_det|uss_ebert","de_det","de_det|1943","USS","Ebert","Construction","Launched","1944-05-11","1944-05-11","sy_tampa_shipbuilding"
+"de_det|uss_ebert","de_det","de_det|1944","USS","Ebert","Fitting","___","1944-05-11","1944-06-14","sy_tampa_shipbuilding"
+"de_det|uss_ebert","de_det","de_det|1944","USS","Ebert","Fitting","Completed","1944-06-14","1944-06-14","sy_tampa_shipbuilding"
+"de_det|uss_ebert","de_det","de_det|1944","USS","Ebert","Active","___","1944-06-14","1944-12-23",
+"de_det|uss_ebert","ff_det_1944","ff_det_1944","USS","Ebert","Active","Modernized","1944-12-23","1944-12-23","nsy_new_york_navy_yard"
+"de_det|uss_ebert","ff_det_1944","ff_det_1944","USS","Ebert","Refit","___","1944-12-23","1944-12-31","nsy_new_york_navy_yard"
+"de_det|uss_ebert","ff_det_1944","ff_det_1944","USS","Ebert","Active","Refit","1944-12-31","1945-06-01",
+"de_det|uss_ebert","ff_det_1944","ff_det_1944|40mm_6","USS","Ebert","Active","___","1945-06-01","1946-06-14",
+"de_det|uss_ebert","ff_det_1944","ff_det_1944|40mm_6","USS","Ebert","Reserve","___","1946-06-14","1951-03-15",
+"de_det|uss_ebert","ff_det_1944","ff_det_1944|40mm_6","USS","Ebert","Reserve","Sold","1951-03-15","1951-03-15",
+"de_det|uss_ebert","ff_leon","ff_leon","","Ierax","Reserve","Bought","1951-03-15","1951-03-15",
+"de_det|uss_ebert","ff_leon","ff_leon","","Ierax","Active","___","1951-03-15","1991-08-01",
+"de_det|uss_ebert","ff_leon","ff_leon","","Ierax","Reserve","___","1991-08-01","2000-01-01",
+"de_det|uss_ebert","ff_leon","unarmed","","Ierax","Target","___","2000-01-01","2002-07-01",
+"de_det|uss_ebert","ff_leon","unarmed","","Ierax","Target","Sunk","2002-07-01","2002-07-01",
+"de_det|uss_eisner","de_det","de_det|1943","USS","Eisner","Construction","Laid Down","1943-09-23","1943-09-23","sy_federal_kearny"
+"de_det|uss_eisner","de_det","de_det|1943","USS","Eisner","Construction","___","1943-09-23","1943-12-12","sy_federal_kearny"
+"de_det|uss_eisner","de_det","de_det|1943","USS","Eisner","Construction","Launched","1943-12-12","1943-12-12","sy_federal_kearny"
+"de_det|uss_eisner","de_det","de_det|1943","USS","Eisner","Fitting","___","1943-12-12","1944-01-01","sy_federal_kearny"
+"de_det|uss_eisner","de_det","de_det|1943","USS","Eisner","Fitting","Completed","1944-01-01","1944-01-01","sy_federal_kearny"
+"de_det|uss_eisner","de_det","de_det|1943","USS","Eisner","Active","___","1944-01-01","1945-06-01",
+"de_det|uss_eisner","ff_det_1944","ff_det_1944|40mm_6","USS","Eisner","Active","Modernized","1945-06-01","1945-06-01",
+"de_det|uss_eisner","ff_det_1944","ff_det_1944|40mm_6","USS","Eisner","Active","___","1945-06-01","1946-07-15",
+"de_det|uss_eisner","ff_det_1944","ff_det_1944|40mm_6","USS","Eisner","Reserve","___","1946-07-15","1951-03-01",
+"de_det|uss_eisner","ff_det_1944","ff_det_1944|40mm_6","USS","Eisner","Reserve","Sold","1951-03-01","1951-03-01",
+"de_det|uss_eisner","ff_van_amstel","ff_van_amstel","HNLMS","De Zeeuw","Reserve","Bought","1951-03-01","1951-03-01",
+"de_det|uss_eisner","ff_van_amstel","ff_van_amstel","HNLMS","De Zeeuw","Active","___","1951-03-01","1967-12-15",
+"de_det|uss_eisner","ff_van_amstel","ff_van_amstel","HNLMS","De Zeeuw","Active","Sold","1967-12-15","1967-12-15",
+"de_det|uss_eisner","ff_det_1944","ff_det_1944|40mm_6","","De Zeeuw","Active","Bought","1967-12-15","1967-12-15",
+"de_det|uss_eisner","ff_det_1944","ff_det_1944|40mm_6","","De Zeeuw","Reserve","___","1967-12-15","1968-02-01",
+"de_det|uss_eisner","ff_det_1944","ff_det_1944|40mm_6","","De Zeeuw","Reserve","Sold","1968-02-01","1968-02-01",
+"de_det|uss_eldridge","de_det","de_det|1943","USS","Eldridge","Construction","Laid Down","1943-02-22","1943-02-22","sy_federal_kearny"
+"de_det|uss_eldridge","de_det","de_det|1943","USS","Eldridge","Construction","___","1943-02-22","1943-07-25","sy_federal_kearny"
+"de_det|uss_eldridge","de_det","de_det|1943","USS","Eldridge","Construction","Launched","1943-07-25","1943-07-25","sy_federal_kearny"
+"de_det|uss_eldridge","de_det","de_det|1943","USS","Eldridge","Fitting","___","1943-07-25","1943-08-27","sy_federal_kearny"
+"de_det|uss_eldridge","de_det","de_det|1943","USS","Eldridge","Fitting","Completed","1943-08-27","1943-08-27","sy_federal_kearny"
+"de_det|uss_eldridge","de_det","de_det|1943","USS","Eldridge","Active","Refit","1943-08-27","1944-03-01",
+"de_det|uss_eldridge","de_det","de_det|1944","USS","Eldridge","Active","___","1944-03-01","1944-06-01",
+"de_det|uss_eldridge","ff_det_1944","ff_det_1944","USS","Eldridge","Active","Modernized","1944-06-01","1944-06-01",
+"de_det|uss_eldridge","ff_det_1944","ff_det_1944","USS","Eldridge","Active","Refit","1944-06-01","1945-05-15",
+"de_det|uss_eldridge","ff_det_1944","ff_det_1944|40mm_6","USS","Eldridge","Active","___","1945-05-15","1946-06-17",
+"de_det|uss_eldridge","ff_det_1944","ff_det_1944|40mm_6","USS","Eldridge","Reserve","___","1946-06-17","1951-01-15",
+"de_det|uss_eldridge","ff_det_1944","ff_det_1944|40mm_6","USS","Eldridge","Reserve","Sold","1951-01-15","1951-01-15",
+"de_det|uss_eldridge","ff_leon","ff_leon","","Leon","Reserve","Bought","1951-01-15","1951-01-15",
+"de_det|uss_eldridge","ff_leon","ff_leon","","Leon","Active","___","1951-01-15","1992-11-05",
+"de_det|uss_eldridge","ff_leon","ff_leon","","Leon","Reserve","___","1992-11-05","1999-11-11",
+"de_det|uss_eldridge","ff_leon","ff_leon","","Leon","Reserve","Scrapped","1999-11-11","1999-11-11",
+"de_det|uss_gandy","de_det","de_det|1943","USS","Gandy","Construction","Laid Down","1943-03-01","1943-03-01","sy_tampa_shipbuilding"
+"de_det|uss_gandy","de_det","de_det|1943","USS","Gandy","Construction","___","1943-03-01","1943-12-12","sy_tampa_shipbuilding"
+"de_det|uss_gandy","de_det","de_det|1943","USS","Gandy","Construction","Launched","1943-12-12","1943-12-12","sy_tampa_shipbuilding"
+"de_det|uss_gandy","de_det","de_det|1943","USS","Gandy","Fitting","___","1943-12-12","1944-02-07","sy_tampa_shipbuilding"
+"de_det|uss_gandy","de_det","de_det|1943","USS","Gandy","Fitting","Completed","1944-02-07","1944-02-07","sy_tampa_shipbuilding"
+"de_det|uss_gandy","de_det","de_det|1943","USS","Gandy","Active","___","1944-02-07","1944-04-01",
+"de_det|uss_gandy","ff_det_1944","ff_det_1944","USS","Gandy","Active","Modernized","1944-04-01","1944-04-01","nsy_new_york_navy_yard"
+"de_det|uss_gandy","ff_det_1944","ff_det_1944","USS","Gandy","Active","Refit","1944-04-01","1945-06-01",
+"de_det|uss_gandy","ff_det_1944","ff_det_1944|40mm_6","USS","Gandy","Active","___","1945-06-01","1946-06-17",
+"de_det|uss_gandy","ff_det_1944","ff_det_1944|40mm_6","USS","Gandy","Reserve","___","1946-06-17","1951-01-10",
+"de_det|uss_gandy","ff_det_1944","ff_det_1944|40mm_6","USS","Gandy","Reserve","Sold","1951-01-10","1951-01-10",
+"de_det|uss_gandy","ff_aldebaran_1951","ff_aldebaran_1951","","Altair","Reserve","Bought","1951-01-10","1951-01-10",
+"de_det|uss_gandy","ff_aldebaran_1951","ff_aldebaran_1951","","Altair","Active","Refit","1951-01-10","1960-01-01",
+"de_det|uss_gandy","ff_aldebaran_1951","ff_aldebaran_1951|1960","","Altair","Active","___","1960-01-01","1971-01-01",
+"de_det|uss_gandy","ff_aldebaran_1951","unarmed","","Altair","Target","Sunk","1971-01-01","1971-01-01",
+"de_det|uss_garfield_thomas","de_det","de_det|1943","USS","Garfield Thomas","Construction","Laid Down","1943-09-23","1943-09-23","sy_federal_kearny"
+"de_det|uss_garfield_thomas","de_det","de_det|1943","USS","Garfield Thomas","Construction","___","1943-09-23","1943-12-12","sy_federal_kearny"
+"de_det|uss_garfield_thomas","de_det","de_det|1943","USS","Garfield Thomas","Construction","Launched","1943-12-12","1943-12-12","sy_federal_kearny"
+"de_det|uss_garfield_thomas","de_det","de_det|1943","USS","Garfield Thomas","Fitting","___","1943-12-12","1944-01-24","sy_federal_kearny"
+"de_det|uss_garfield_thomas","de_det","de_det|1943","USS","Garfield Thomas","Fitting","Completed","1944-01-24","1944-01-24","sy_federal_kearny"
+"de_det|uss_garfield_thomas","de_det","de_det|1943","USS","Garfield Thomas","Active","___","1944-01-24","1945-05-19",
+"de_det|uss_garfield_thomas","ff_det_1944","ff_det_1944|40mm_6","USS","Garfield Thomas","Active","Modernized","1945-05-19","1945-05-19","nsy_new_york_navy_yard"
+"de_det|uss_garfield_thomas","ff_det_1944","ff_det_1944|40mm_6","USS","Garfield Thomas","Refit","___","1945-05-19","1945-05-19","nsy_new_york_navy_yard"
+"de_det|uss_garfield_thomas","ff_det_1944","ff_det_1944|40mm_6","USS","Garfield Thomas","Active","___","1945-05-19","1947-03-27",
+"de_det|uss_garfield_thomas","ff_det_1944","ff_det_1944|40mm_6","USS","Garfield Thomas","Reserve","___","1947-03-27","1951-01-15",
+"de_det|uss_garfield_thomas","ff_det_1944","ff_det_1944|40mm_6","USS","Garfield Thomas","Reserve","Sold","1951-01-15","1951-01-15",
+"de_det|uss_garfield_thomas","ff_leon","ff_leon","","Panthir","Reserve","Bought","1951-01-15","1951-01-15",
+"de_det|uss_garfield_thomas","ff_leon","ff_leon","","Panthir","Active","___","1951-01-15","1992-07-15",
+"de_det|uss_garfield_thomas","ff_leon","ff_leon","","Panthir","Reserve","___","1992-07-15","1998-01-01",
+"de_det|uss_garfield_thomas","ff_leon","unarmed","","Panthir","Target","___","1998-01-01","2000-01-01",
+"de_det|uss_garfield_thomas","ff_leon","unarmed","","Panthir","Target","Sunk","2000-01-01","2000-01-01",
+"de_det|uss_gaynier","de_det","de_det|1943","USS","Gaynier","Construction","Laid Down","1943-08-01","1943-08-01","sy_western_pipe"
+"de_det|uss_gaynier","de_det","de_det|1943","USS","Gaynier","Construction","___","1943-08-01","1944-01-30","sy_western_pipe"
+"de_det|uss_gaynier","de_det","de_det|1943","USS","Gaynier","Construction","Launched","1944-01-30","1944-01-30","sy_western_pipe"
+"de_det|uss_gaynier","de_det","de_det|1943","USS","Gaynier","Fitting","___","1944-01-30","1944-09-01","sy_western_pipe"
+"de_det|uss_gaynier","de_det","de_det|1943","USS","Gaynier","Fitting","Scrapped","1944-09-01","1944-09-01","sy_western_pipe"
+"de_det|uss_gaynier","de_det","de_det|1943","USS","Gaynier","Fitting","Cancelled","1944-09-01","1944-09-01","sy_western_pipe"
+"de_det|uss_george_m_campbell","de_det","de_det|1943","USS","George M. Campbell","Construction","Laid Down","1943-10-01","1943-10-01","sy_tampa_shipbuilding"
+"de_det|uss_george_m_campbell","de_det","de_det|1943","USS","George M. Campbell","Construction","___","1943-10-01","1944-10-15","sy_tampa_shipbuilding"
+"de_det|uss_george_m_campbell","de_det","de_det|1943","USS","George M. Campbell","Construction","Launched","1944-10-15","1944-10-15","sy_tampa_shipbuilding"
+"de_det|uss_george_m_campbell","de_det","de_det|1943","USS","George M. Campbell","Fitting","___","1944-10-15","1944-11-01","sy_tampa_shipbuilding"
+"de_det|uss_george_m_campbell","de_det","de_det|1943","USS","George M. Campbell","Fitting","Cancelled","1944-11-01","1944-11-01","sy_tampa_shipbuilding"
+"de_det|uss_george_m_campbell","de_det","de_det|1943","USS","George M. Campbell","Fitting","Scrapped","1944-11-01","1944-11-01","sy_tampa_shipbuilding"
+"de_det|uss_gustafson","de_det","de_det|1943","USS","Gustafson","Construction","Laid Down","1943-07-05","1943-07-05","sy_federal_kearny"
+"de_det|uss_gustafson","de_det","de_det|1943","USS","Gustafson","Construction","___","1943-07-05","1943-10-03","sy_federal_kearny"
+"de_det|uss_gustafson","de_det","de_det|1943","USS","Gustafson","Construction","Launched","1943-10-03","1943-10-03","sy_federal_kearny"
+"de_det|uss_gustafson","de_det","de_det|1943","USS","Gustafson","Fitting","___","1943-10-03","1943-11-01","sy_federal_kearny"
+"de_det|uss_gustafson","de_det","de_det|1943","USS","Gustafson","Fitting","Completed","1943-11-01","1943-11-01","sy_federal_kearny"
+"de_det|uss_gustafson","de_det","de_det|1943","USS","Gustafson","Active","___","1943-11-01","1944-12-21",
+"de_det|uss_gustafson","ff_det_1944","ff_det_1944|40mm_6","USS","Gustafson","Active","Modernized","1944-12-21","1944-12-21","nsy_new_york_navy_yard"
+"de_det|uss_gustafson","ff_det_1944","ff_det_1944|40mm_6","USS","Gustafson","Refit","___","1944-12-21","1945-01-22","nsy_new_york_navy_yard"
+"de_det|uss_gustafson","ff_det_1944","ff_det_1944|40mm_6","USS","Gustafson","Active","___","1945-01-22","1946-06-26",
+"de_det|uss_gustafson","ff_det_1944","ff_det_1944|40mm_6","USS","Gustafson","Reserve","___","1946-06-26","1950-10-23",
+"de_det|uss_gustafson","ff_det_1944","ff_det_1944|40mm_6","USS","Gustafson","Reserve","Sold","1950-10-23","1950-10-23",
+"de_det|uss_gustafson","ff_van_amstel","ff_van_amstel","HNLMS","Van Ewijck","Reserve","Bought","1950-10-23","1950-10-23",
+"de_det|uss_gustafson","ff_van_amstel","ff_van_amstel","HNLMS","Van Ewijck","Active","___","1950-10-23","1967-12-15",
+"de_det|uss_gustafson","ff_van_amstel","ff_van_amstel","HNLMS","Van Ewijck","Active","Sold","1967-12-15","1967-12-15",
+"de_det|uss_gustafson","ff_det_1944","ff_det_1944|1975","","Van Ewijck","Active","Bought","1967-12-15","1967-12-15",
+"de_det|uss_gustafson","ff_det_1944","ff_det_1944|1975","","Van Ewijck","Reserve","___","1967-12-15","1968-02-01",
+"de_det|uss_gustafson","ff_det_1944","ff_det_1944|1975","","Van Ewijck","Reserve","Scrapped","1968-02-01","1968-02-01",
+"de_det|uss_hemminger","de_det","de_det|1943","USS","Hemminger","Construction","Laid Down","1943-05-08","1943-05-08","sy_western_pipe"
+"de_det|uss_hemminger","de_det","de_det|1943","USS","Hemminger","Construction","___","1943-05-08","1943-09-12","sy_western_pipe"
+"de_det|uss_hemminger","de_det","de_det|1943","USS","Hemminger","Construction","Launched","1943-09-12","1943-09-12","sy_western_pipe"
+"de_det|uss_hemminger","de_det","de_det|1943","USS","Hemminger","Fitting","___","1943-09-12","1944-05-30","sy_western_pipe"
+"de_det|uss_hemminger","de_det","de_det|1943","USS","Hemminger","Fitting","Completed","1944-05-30","1944-05-30","sy_western_pipe"
+"de_det|uss_hemminger","de_det","de_det|1943","USS","Hemminger","Active","___","1944-05-30","1946-06-17",
+"de_det|uss_hemminger","de_det","de_det|1943","USS","Hemminger","Reserve","___","1946-06-17","1950-12-01",
+"de_det|uss_hemminger","de_det","de_det|1943","USS","Hemminger","Active","___","1950-12-01","1958-02-21",
+"de_det|uss_hemminger","de_det","de_det|1943","USS","Hemminger","Reserve","___","1958-02-21","1959-07-22",
+"de_det|uss_hemminger","de_det","de_det|1943","USS","Hemminger","Reserve","Sold","1959-07-22","1959-07-22",
+"de_det|uss_hemminger","ff_pin_klao_1959","ff_pin_klao_1959","HTMS","Pin Klao","Reserve","Bought","1959-07-22","1959-07-22",
+"de_det|uss_hemminger","ff_pin_klao_1959","ff_pin_klao_1959","HTMS","Pin Klao","Refit","___","1959-07-22","1959-08-31",
+"de_det|uss_hemminger","ff_pin_klao_1959","ff_pin_klao_1959","HTMS","Pin Klao","Active","Refit","1959-08-31","1966-01-01",
+"de_det|uss_hemminger","ff_pin_klao_1959","ff_pin_klao_1959|1966","HTMS","Pin Klao","Active","___","1966-01-01","1990-01-01",
+"de_det|uss_hemminger","ff_pin_klao_1959","ff_pin_klao_1959|1966","HTMS","Pin Klao","Training","___","1990-01-01","2025-09-10",
+"de_det|uss_hemminger","ff_pin_klao_1959","ff_pin_klao_1959|1966","HTMS","Pin Klao","Training","Museum","2025-09-10","2025-09-10",
+"de_det|uss_hemminger","ff_pin_klao_1959","ff_pin_klao_1959|1966","HTMS","Pin Klao","Museum","___","2025-09-10","",
+"de_det|uss_herzog","de_det","de_det|1943","USS","Herzog","Construction","Laid Down","1943-05-17","1943-05-17","sy_federal_kearny"
+"de_det|uss_herzog","de_det","de_det|1943","USS","Herzog","Construction","___","1943-05-17","1943-09-05","sy_federal_kearny"
+"de_det|uss_herzog","de_det","de_det|1943","USS","Herzog","Construction","Launched","1943-09-05","1943-09-05","sy_federal_kearny"
+"de_det|uss_herzog","de_det","de_det|1943","USS","Herzog","Fitting","___","1943-09-05","1943-10-06","sy_federal_kearny"
+"de_det|uss_herzog","de_det","de_det|1943","USS","Herzog","Fitting","Completed","1943-10-06","1943-10-06","sy_federal_kearny"
+"de_det|uss_herzog","de_det","de_det|1943","USS","Herzog","Active","___","1943-10-06","1944-08-01",
+"de_det|uss_herzog","de_det","de_det|1943","USS","Herzog","Active","Sold","1944-08-01","1944-08-01",
+"de_det|uss_herzog","de_babitonga","de_babitonga","","Beberibe","Active","Bought","1944-08-01","1944-08-01",
+"de_det|uss_herzog","de_babitonga","de_babitonga","","Beberibe","Active","___","1944-08-01","1968-01-01",
+"de_det|uss_herzog","de_babitonga","de_babitonga","","Beberibe","Active","Scrapped","1968-01-01","1968-01-01",
+"de_det|uss_hilbert","de_det","de_det|1943","USS","Hilbert","Construction","Laid Down","1943-03-23","1943-03-23","sy_western_pipe"
+"de_det|uss_hilbert","de_det","de_det|1943","USS","Hilbert","Construction","___","1943-03-23","1943-07-18","sy_western_pipe"
+"de_det|uss_hilbert","de_det","de_det|1943","USS","Hilbert","Construction","Launched","1943-07-18","1943-07-18","sy_western_pipe"
+"de_det|uss_hilbert","de_det","de_det|1943","USS","Hilbert","Fitting","___","1943-07-18","1944-02-04","sy_western_pipe"
+"de_det|uss_hilbert","de_det","de_det|1943","USS","Hilbert","Fitting","Completed","1944-02-04","1944-02-04","sy_western_pipe"
+"de_det|uss_hilbert","de_det","de_det|1943","USS","Hilbert","Active","___","1944-02-04","1946-06-19",
+"de_det|uss_hilbert","de_det","de_det|1943","USS","Hilbert","Reserve","___","1946-06-19","1972-08-01",
+"de_det|uss_hilbert","de_det","de_det|1943","USS","Hilbert","Reserve","Scrapped","1972-08-01","1972-08-01",
+"de_det|uss_john_j_van_buren","de_det","de_det|1943","USS","John J. van Buren","Construction","Laid Down","1943-08-01","1943-08-01","sy_western_pipe"
+"de_det|uss_john_j_van_buren","de_det","de_det|1943","USS","John J. van Buren","Construction","___","1943-08-01","1944-01-16","sy_western_pipe"
+"de_det|uss_john_j_van_buren","de_det","de_det|1943","USS","John J. van Buren","Construction","Launched","1944-01-16","1944-01-16","sy_western_pipe"
+"de_det|uss_john_j_van_buren","de_det","de_det|1943","USS","John J. van Buren","Fitting","___","1944-01-16","1944-09-01","sy_western_pipe"
+"de_det|uss_john_j_van_buren","de_det","de_det|1943","USS","John J. van Buren","Fitting","Scrapped","1944-09-01","1944-09-01","sy_western_pipe"
+"de_det|uss_john_j_van_buren","de_det","de_det|1943","USS","John J. van Buren","Fitting","Cancelled","1944-09-01","1944-09-01","sy_western_pipe"
+"de_det|uss_kyne","de_det","de_det|1943","USS","Kyne","Construction","Laid Down","1943-04-16","1943-04-16","sy_western_pipe"
+"de_det|uss_kyne","de_det","de_det|1943","USS","Kyne","Construction","___","1943-04-16","1943-08-15","sy_western_pipe"
+"de_det|uss_kyne","de_det","de_det|1943","USS","Kyne","Construction","Launched","1943-08-15","1943-08-15","sy_western_pipe"
+"de_det|uss_kyne","de_det","de_det|1943","USS","Kyne","Fitting","___","1943-08-15","1944-04-04","sy_western_pipe"
+"de_det|uss_kyne","de_det","de_det|1943","USS","Kyne","Fitting","Completed","1944-04-04","1944-04-04","sy_western_pipe"
+"de_det|uss_kyne","de_det","de_det|1943","USS","Kyne","Active","___","1944-04-04","1945-12-01",
+"de_det|uss_kyne","ff_det_1944","ff_det_1944|40mm_6","USS","Kyne","Active","Modernized","1945-12-01","1945-12-01",
+"de_det|uss_kyne","ff_det_1944","ff_det_1944|40mm_6","USS","Kyne","Active","___","1945-12-01","1946-06-14",
+"de_det|uss_kyne","ff_det_1944","ff_det_1944|40mm_6","USS","Kyne","Reserve","___","1946-06-14","1947-01-01",
+"de_det|uss_kyne","ff_det_1944","ff_det_1944|40mm_6","USS","Kyne","Training","___","1947-01-01","1960-06-17",
+"de_det|uss_kyne","ff_det_1944","ff_det_1944|40mm_6","USS","Kyne","Reserve","___","1960-06-17","1972-08-01",
+"de_det|uss_kyne","ff_det_1944","ff_det_1944|40mm_6","USS","Kyne","Reserve","Scrapped","1972-08-01","1972-08-01",
+"de_det|uss_lamons","de_det","de_det|1943","USS","Lamons","Construction","Laid Down","1943-04-10","1943-04-10","sy_western_pipe"
+"de_det|uss_lamons","de_det","de_det|1943","USS","Lamons","Construction","___","1943-04-10","1943-08-01","sy_western_pipe"
+"de_det|uss_lamons","de_det","de_det|1943","USS","Lamons","Construction","Launched","1943-08-01","1943-08-01","sy_western_pipe"
+"de_det|uss_lamons","de_det","de_det|1943","USS","Lamons","Fitting","___","1943-08-01","1944-02-29","sy_western_pipe"
+"de_det|uss_lamons","de_det","de_det|1943","USS","Lamons","Fitting","Completed","1944-02-29","1944-02-29","sy_western_pipe"
+"de_det|uss_lamons","de_det","de_det|1943","USS","Lamons","Active","Refit","1944-02-29","1944-05-01",
+"de_det|uss_lamons","de_det","de_det|1944","USS","Lamons","Active","___","1944-05-01","1946-06-14",
+"de_det|uss_lamons","de_det","de_det|1944","USS","Lamons","Reserve","___","1946-06-14","1972-08-01",
+"de_det|uss_lamons","de_det","de_det|1944","USS","Lamons","Reserve","Scrapped","1972-08-01","1972-08-01",
+"de_det|uss_levy","de_det","de_det","USS","Levy","Construction","Laid Down","1942-10-19","1942-10-19","sy_federal_kearny"
+"de_det|uss_levy","de_det","de_det","USS","Levy","Construction","___","1942-10-19","1943-03-28","sy_federal_kearny"
+"de_det|uss_levy","de_det","de_det","USS","Levy","Construction","Launched","1943-03-28","1943-03-28","sy_federal_kearny"
+"de_det|uss_levy","de_det","de_det|1943","USS","Levy","Fitting","___","1943-03-28","1943-05-13","sy_federal_kearny"
+"de_det|uss_levy","de_det","de_det|1943","USS","Levy","Fitting","Completed","1943-05-13","1943-05-13","sy_federal_kearny"
+"de_det|uss_levy","de_det","de_det|1943","USS","Levy","Active","___","1943-05-13","1944-12-08",
+"de_det|uss_levy","ff_det_1944","ff_det_1944|40mm_6","USS","Levy","Active","Modernized","1944-12-08","1944-12-08","nb_san_diego"
+"de_det|uss_levy","ff_det_1944","ff_det_1944|40mm_6","USS","Levy","Active","___","1944-12-08","1947-04-04",
+"de_det|uss_levy","ff_det_1944","ff_det_1944|40mm_6","USS","Levy","Reserve","___","1947-04-04","1973-08-02",
+"de_det|uss_levy","ff_det_1944","ff_det_1944|40mm_6","USS","Levy","Reserve","Scrapped","1973-08-02","1973-08-02",
+"de_det|uss_marts","de_det","de_det|1943","USS","Marts","Construction","Laid Down","1943-04-26","1943-04-26","sy_federal_kearny"
+"de_det|uss_marts","de_det","de_det|1943","USS","Marts","Construction","___","1943-04-26","1943-08-08","sy_federal_kearny"
+"de_det|uss_marts","de_det","de_det|1943","USS","Marts","Construction","Launched","1943-08-08","1943-08-08","sy_federal_kearny"
+"de_det|uss_marts","de_det","de_det|1943","USS","Marts","Fitting","___","1943-08-08","1943-09-03","sy_federal_kearny"
+"de_det|uss_marts","de_det","de_det|1943","USS","Marts","Fitting","Completed","1943-09-03","1943-09-03","sy_federal_kearny"
+"de_det|uss_marts","de_det","de_det|1943","USS","Marts","Active","___","1943-09-03","1945-03-20",
+"de_det|uss_marts","de_det","de_det|1943","USS","Marts","Active","Sold","1945-03-20","1945-03-20",
+"de_det|uss_marts","de_babitonga","de_babitonga","","Bocaina","Active","Bought","1945-03-20","1945-03-20",
+"de_det|uss_marts","de_babitonga","de_babitonga","","Bocaina","Active","Refit","1945-03-20","1960-01-01",
+"de_det|uss_marts","de_babitonga","de_babitonga|1960","","Bocaina","Active","___","1960-01-01","1975-01-01",
+"de_det|uss_marts","de_babitonga","de_babitonga|1960","","Bocaina","Active","Scrapped","1975-01-01","1975-01-01",
+"de_det|uss_mcann","de_det","de_det|1943","USS","McAnn","Construction","Laid Down","1943-05-17","1943-05-17","sy_federal_kearny"
+"de_det|uss_mcann","de_det","de_det|1943","USS","McAnn","Construction","___","1943-05-17","1943-09-05","sy_federal_kearny"
+"de_det|uss_mcann","de_det","de_det|1943","USS","McAnn","Construction","Launched","1943-09-05","1943-09-05","sy_federal_kearny"
+"de_det|uss_mcann","de_det","de_det|1943","USS","McAnn","Fitting","___","1943-09-05","1943-10-11","sy_federal_kearny"
+"de_det|uss_mcann","de_det","de_det|1943","USS","McAnn","Fitting","Completed","1943-10-11","1943-10-11","sy_federal_kearny"
+"de_det|uss_mcann","de_det","de_det|1943","USS","McAnn","Active","___","1943-10-11","1944-08-15",
+"de_det|uss_mcann","de_det","de_det|1943","USS","McAnn","Active","Sold","1944-08-15","1944-08-15",
+"de_det|uss_mcann","de_babitonga","de_babitonga","","Bauru","Active","Bought","1944-08-15","1944-08-15",
+"de_det|uss_mcann","de_babitonga","de_babitonga","","Bauru","Active","___","1944-08-15","1981-09-01",
+"de_det|uss_mcann","de_babitonga","de_babitonga","","Bauru","Reserve","___","1981-09-01","1982-07-21",
+"de_det|uss_mcann","de_babitonga","de_babitonga","","Bauru","Reserve","Museum","1982-07-21","1982-07-21","m_brazilian_navy_cultural_center"
+"de_det|uss_mcann","de_babitonga","de_babitonga","","Bauru","Museum","___","1982-07-21","","m_brazilian_navy_cultural_center"
+"de_det|uss_mcclelland","de_det","de_det|1943","USS","McClelland","Construction","Laid Down","1943-07-21","1943-07-21","sy_western_pipe"
+"de_det|uss_mcclelland","de_det","de_det|1943","USS","McClelland","Construction","___","1943-07-21","1943-11-28","sy_western_pipe"
+"de_det|uss_mcclelland","de_det","de_det|1943","USS","McClelland","Construction","Launched","1943-11-28","1943-11-28","sy_western_pipe"
+"de_det|uss_mcclelland","de_det","de_det|1944","USS","McClelland","Fitting","___","1943-11-28","1944-09-19","sy_western_pipe"
+"de_det|uss_mcclelland","de_det","de_det|1944","USS","McClelland","Fitting","Completed","1944-09-19","1944-09-19","sy_western_pipe"
+"de_det|uss_mcclelland","de_det","de_det|1944","USS","McClelland","Active","___","1944-09-19","1946-05-15",
+"de_det|uss_mcclelland","de_det","de_det|1944","USS","McClelland","Reserve","___","1946-05-15","1950-07-14",
+"de_det|uss_mcclelland","ff_det_1944","ff_det_1944|40mm_6_20mm_9","USS","McClelland","Active","Modernized","1950-07-14","1950-07-14",
+"de_det|uss_mcclelland","ff_det_1944","ff_det_1944|40mm_6_20mm_9","USS","McClelland","Active","Refit","1950-07-14","1956-01-01",
+"de_det|uss_mcclelland","ff_det_1944","ff_det_1944|1955","USS","McClelland","Active","___","1956-01-01","1960-09-12",
+"de_det|uss_mcclelland","ff_det_1944","ff_det_1944|1955","USS","McClelland","Reserve","___","1960-09-12","1972-08-01",
+"de_det|uss_mcclelland","ff_det_1944","ff_det_1944|1955","USS","McClelland","Reserve","Scrapped","1972-08-01","1972-08-01",
+"de_det|uss_mcconnell","de_det","de_det","USS","McConnell","Construction","Laid Down","1942-10-19","1942-10-19","sy_federal_kearny"
+"de_det|uss_mcconnell","de_det","de_det","USS","McConnell","Construction","___","1942-10-19","1943-03-28","sy_federal_kearny"
+"de_det|uss_mcconnell","de_det","de_det","USS","McConnell","Construction","Launched","1943-03-28","1943-03-28","sy_federal_kearny"
+"de_det|uss_mcconnell","de_det","de_det","USS","McConnell","Fitting","___","1943-03-28","1943-05-28","sy_federal_kearny"
+"de_det|uss_mcconnell","de_det","de_det","USS","McConnell","Fitting","Completed","1943-05-28","1943-05-28","sy_federal_kearny"
+"de_det|uss_mcconnell","de_det","de_det","USS","McConnell","Active","Refit","1943-05-28","1944-07-01",
+"de_det|uss_mcconnell","de_det","de_det|1943","USS","McConnell","Active","___","1944-07-01","1945-01-01","nsy_mare_island_naval_shipyard"
+"de_det|uss_mcconnell","ff_det_1944","ff_det_1944|40mm_6","USS","McConnell","Active","Modernized","1945-01-01","1945-01-01",
+"de_det|uss_mcconnell","ff_det_1944","ff_det_1944|40mm_6","USS","McConnell","Active","___","1945-01-01","1946-06-29",
+"de_det|uss_mcconnell","ff_det_1944","ff_det_1944|40mm_6","USS","McConnell","Reserve","___","1946-06-29","1972-10-01",
+"de_det|uss_mcconnell","ff_det_1944","ff_det_1944|40mm_6","USS","McConnell","Reserve","Scrapped","1972-10-01","1972-10-01",
+"de_det|uss_micka","de_det","de_det|1943","USS","Micka","Construction","Laid Down","1943-05-03","1943-05-03","sy_federal_kearny"
+"de_det|uss_micka","de_det","de_det|1943","USS","Micka","Construction","___","1943-05-03","1943-08-22","sy_federal_kearny"
+"de_det|uss_micka","de_det","de_det|1943","USS","Micka","Construction","Launched","1943-08-22","1943-08-22","sy_federal_kearny"
+"de_det|uss_micka","de_det","de_det|1943","USS","Micka","Fitting","___","1943-08-22","1943-09-23","sy_federal_kearny"
+"de_det|uss_micka","de_det","de_det|1943","USS","Micka","Fitting","Completed","1943-09-23","1943-09-23","sy_federal_kearny"
+"de_det|uss_micka","de_det","de_det|1943","USS","Micka","Active","___","1943-09-23","1945-06-11",
+"de_det|uss_micka","ff_det_1944","ff_det_1944|40mm_6","USS","Micka","Active","Modernized","1945-06-11","1945-06-11","nsy_charleston_navy_shipyard"
+"de_det|uss_micka","ff_det_1944","ff_det_1944|40mm_6","USS","Micka","Active","___","1945-06-11","1946-06-14",
+"de_det|uss_micka","ff_det_1944","ff_det_1944|40mm_6","USS","Micka","Reserve","___","1946-06-14","1965-08-01",
+"de_det|uss_micka","ff_det_1944","ff_det_1944|40mm_6","USS","Micka","Reserve","Scrapped","1965-08-01","1965-08-01",
+"de_det|uss_milton_lewis","de_det","de_det|1943","USS","Milton Lewis","Construction","Laid Down","1943-08-01","1943-08-01","sy_tampa_shipbuilding"
+"de_det|uss_milton_lewis","de_det","de_det|1943","USS","Milton Lewis","Construction","___","1943-08-01","1944-08-06","sy_tampa_shipbuilding"
+"de_det|uss_milton_lewis","de_det","de_det|1943","USS","Milton Lewis","Construction","Launched","1944-08-06","1944-08-06","sy_tampa_shipbuilding"
+"de_det|uss_milton_lewis","de_det","de_det|1943","USS","Milton Lewis","Fitting","___","1944-08-06","1944-09-01","sy_tampa_shipbuilding"
+"de_det|uss_milton_lewis","de_det","de_det|1943","USS","Milton Lewis","Fitting","Cancelled","1944-09-01","1944-09-01","sy_tampa_shipbuilding"
+"de_det|uss_milton_lewis","de_det","de_det|1943","USS","Milton Lewis","Fitting","Scrapped","1944-09-01","1944-09-01","sy_tampa_shipbuilding"
+"de_det|uss_muir","de_det","de_det|1943","USS","Muir","Construction","Laid Down","1943-06-01","1943-06-01","sy_tampa_shipbuilding"
+"de_det|uss_muir","de_det","de_det|1943","USS","Muir","Construction","___","1943-06-01","1944-06-04","sy_tampa_shipbuilding"
+"de_det|uss_muir","de_det","de_det|1943","USS","Muir","Construction","Launched","1944-06-04","1944-06-04","sy_tampa_shipbuilding"
+"de_det|uss_muir","de_det","de_det|1944","USS","Muir","Fitting","___","1944-06-04","1944-08-30","sy_tampa_shipbuilding"
+"de_det|uss_muir","de_det","de_det|1944","USS","Muir","Fitting","Completed","1944-08-30","1944-08-30","sy_tampa_shipbuilding"
+"de_det|uss_muir","de_det","de_det|1944","USS","Muir","Active","___","1944-08-30","1945-06-01",
+"de_det|uss_muir","ff_det_1944","ff_det_1944","USS","Muir","Active","Modernized","1945-06-01","1945-06-01",
+"de_det|uss_muir","ff_det_1944","ff_det_1944","USS","Muir","Active","___","1945-06-01","1947-09-01",
+"de_det|uss_muir","ff_det_1944","ff_det_1944","USS","Muir","Reserve","___","1947-09-01","1956-02-02",
+"de_det|uss_muir","ff_det_1944","ff_det_1944","USS","Muir","Reserve","Sold","1956-02-02","1956-02-02",
+"de_det|uss_muir","ff_gyeonggi","ff_gyeonggi","ROKS","Gyeonggi","Reserve","Bought","1956-02-02","1956-02-02",
+"de_det|uss_muir","ff_gyeonggi","ff_gyeonggi","ROKS","Gyeonggi","Active","Refit","1956-02-02","1964-01-01",
+"de_det|uss_muir","ff_gyeonggi","ff_gyeonggi|1964","ROKS","Gyeonggi","Active","___","1964-01-01","1977-12-28",
+"de_det|uss_muir","ff_gyeonggi","ff_gyeonggi|1964","ROKS","Gyeonggi","Active","Sold","1977-12-28","1977-12-28",
+"de_det|uss_neal_a_scott","de_det","de_det|1943","USS","Neal A. Scott","Construction","Laid Down","1943-06-01","1943-06-01","sy_tampa_shipbuilding"
+"de_det|uss_neal_a_scott","de_det","de_det|1943","USS","Neal A. Scott","Construction","___","1943-06-01","1944-06-04","sy_tampa_shipbuilding"
+"de_det|uss_neal_a_scott","de_det","de_det|1943","USS","Neal A. Scott","Construction","Launched","1944-06-04","1944-06-04","sy_tampa_shipbuilding"
+"de_det|uss_neal_a_scott","de_det","de_det|1944","USS","Neal A. Scott","Fitting","___","1944-06-04","1944-07-31","sy_tampa_shipbuilding"
+"de_det|uss_neal_a_scott","de_det","de_det|1944","USS","Neal A. Scott","Fitting","Completed","1944-07-31","1944-07-31","sy_tampa_shipbuilding"
+"de_det|uss_neal_a_scott","de_det","de_det|1944","USS","Neal A. Scott","Active","___","1944-07-31","1944-10-01",
+"de_det|uss_neal_a_scott","ff_det_1944","ff_det_1944","USS","Neal A. Scott","Active","Modernized","1944-10-01","1944-10-01","nsy_boston_navy_yard"
+"de_det|uss_neal_a_scott","ff_det_1944","ff_det_1944","USS","Neal A. Scott","Active","___","1944-10-01","1946-04-30",
+"de_det|uss_neal_a_scott","ff_det_1944","ff_det_1944","USS","Neal A. Scott","Reserve","___","1946-04-30","1968-06-01",
+"de_det|uss_neal_a_scott","ff_det_1944","ff_det_1944","USS","Neal A. Scott","Reserve","Scrapped","1968-06-01","1968-06-01",
+"de_det|uss_o_neill","de_det","de_det|1943","USS","O'Neill","Construction","Laid Down","1943-08-26","1943-08-26","sy_federal_kearny"
+"de_det|uss_o_neill","de_det","de_det|1943","USS","O'Neill","Construction","___","1943-08-26","1943-11-14","sy_federal_kearny"
+"de_det|uss_o_neill","de_det","de_det|1943","USS","O'Neill","Construction","Launched","1943-11-14","1943-11-14","sy_federal_kearny"
+"de_det|uss_o_neill","de_det","de_det|1943","USS","O'Neill","Fitting","___","1943-11-14","1943-12-06","sy_federal_kearny"
+"de_det|uss_o_neill","de_det","de_det|1943","USS","O'Neill","Fitting","Completed","1943-12-06","1943-12-06","sy_federal_kearny"
+"de_det|uss_o_neill","de_det","de_det|1943","USS","O'Neill","Active","Refit","1943-12-06","1944-02-01",
+"de_det|uss_o_neill","de_det","de_det|1944","USS","O'Neill","Active","___","1944-02-01","1946-05-02",
+"de_det|uss_o_neill","de_det","de_det|1944","USS","O'Neill","Reserve","___","1946-05-02","1950-10-23",
+"de_det|uss_o_neill","de_det","de_det|1944","USS","O'Neill","Reserve","Sold","1950-10-23","1950-10-23",
+"de_det|uss_o_neill","ff_van_amstel","ff_van_amstel","HNLMS","Dubois","Reserve","Bought","1950-10-23","1950-10-23",
+"de_det|uss_o_neill","ff_van_amstel","ff_van_amstel","HNLMS","Dubois","Active","___","1950-10-23","1967-12-01",
+"de_det|uss_o_neill","ff_van_amstel","ff_van_amstel","HNLMS","Dubois","Active","Sold","1967-12-01","1967-12-01",
+"de_det|uss_o_neill","ff_det_1944","ff_det_1944|1975","","Dubois","Active","Bought","1967-12-01","1967-12-01",
+"de_det|uss_o_neill","ff_det_1944","ff_det_1944|1975","","Dubois","Reserve","___","1967-12-01","1968-02-01",
+"de_det|uss_o_neill","ff_det_1944","ff_det_1944|1975","","Dubois","Reserve","Scrapped","1968-02-01","1968-02-01",
+"de_det|uss_osterhaus","de_det","de_det","USS","Osterhaus","Construction","Laid Down","1942-11-11","1942-11-11","sy_federal_kearny"
+"de_det|uss_osterhaus","de_det","de_det","USS","Osterhaus","Construction","___","1942-11-11","1943-04-18","sy_federal_kearny"
+"de_det|uss_osterhaus","de_det","de_det","USS","Osterhaus","Construction","Launched","1943-04-18","1943-04-18","sy_federal_kearny"
+"de_det|uss_osterhaus","de_det","de_det|1943","USS","Osterhaus","Fitting","___","1943-04-18","1943-06-12","sy_federal_kearny"
+"de_det|uss_osterhaus","de_det","de_det|1943","USS","Osterhaus","Fitting","Completed","1943-06-12","1943-06-12","sy_federal_kearny"
+"de_det|uss_osterhaus","de_det","de_det|1943","USS","Osterhaus","Active","___","1943-06-12","1946-06-26",
+"de_det|uss_osterhaus","de_det","de_det|1943","USS","Osterhaus","Reserve","___","1946-06-26","1972-11-01",
+"de_det|uss_osterhaus","de_det","de_det|1943","USS","Osterhaus","Reserve","Scrapped","1972-11-01","1972-11-01",
+"de_det|uss_oswald","de_det","de_det|1943","USS","Oswald","Construction","Laid Down","1943-04-01","1943-04-01","sy_tampa_shipbuilding"
+"de_det|uss_oswald","de_det","de_det|1943","USS","Oswald","Construction","___","1943-04-01","1944-04-25","sy_tampa_shipbuilding"
+"de_det|uss_oswald","de_det","de_det|1943","USS","Oswald","Construction","Launched","1944-04-25","1944-04-25","sy_tampa_shipbuilding"
+"de_det|uss_oswald","de_det","de_det|1944","USS","Oswald","Fitting","___","1944-04-25","1944-06-12","sy_tampa_shipbuilding"
+"de_det|uss_oswald","de_det","de_det|1944","USS","Oswald","Fitting","Completed","1944-06-12","1944-06-12","sy_tampa_shipbuilding"
+"de_det|uss_oswald","de_det","de_det|1944","USS","Oswald","Active","___","1944-06-12","1946-04-30",
+"de_det|uss_oswald","de_det","de_det|1944","USS","Oswald","Reserve","___","1946-04-30","1972-08-01",
+"de_det|uss_oswald","de_det","de_det|1944","USS","Oswald","Reserve","Scrapped","1972-08-01","1972-08-01",
+"de_det|uss_parks","de_det","de_det","USS","Parks","Construction","Laid Down","1942-11-11","1942-11-11","sy_federal_kearny"
+"de_det|uss_parks","de_det","de_det","USS","Parks","Construction","___","1942-11-11","1943-04-18","sy_federal_kearny"
+"de_det|uss_parks","de_det","de_det","USS","Parks","Construction","Launched","1943-04-18","1943-04-18","sy_federal_kearny"
+"de_det|uss_parks","de_det","de_det|1943","USS","Parks","Fitting","___","1943-04-18","1943-06-23","sy_federal_kearny"
+"de_det|uss_parks","de_det","de_det|1943","USS","Parks","Fitting","Completed","1943-06-23","1943-06-23","sy_federal_kearny"
+"de_det|uss_parks","de_det","de_det|1943","USS","Parks","Active","___","1943-06-23","1945-03-01",
+"de_det|uss_parks","ff_det_1944","ff_det_1944|40mm_6","USS","Parks","Active","Modernized","1945-03-01","1945-03-01",
+"de_det|uss_parks","ff_det_1944","ff_det_1944|40mm_6","USS","Parks","Active","___","1945-03-01","1946-03-01",
+"de_det|uss_parks","ff_det_1944","ff_det_1944|40mm_6","USS","Parks","Reserve","___","1946-03-01","1972-07-01",
+"de_det|uss_parks","ff_det_1944","ff_det_1944|40mm_6","USS","Parks","Reserve","Scrapped","1972-07-01","1972-07-01",
+"de_det|uss_paul_g_baker","de_det","de_det|1943","USS","Paul G. Baker","Construction","Laid Down","1943-09-01","1943-09-01","sy_western_pipe"
+"de_det|uss_paul_g_baker","de_det","de_det|1943","USS","Paul G. Baker","Construction","___","1943-09-01","1943-12-01","sy_western_pipe"
+"de_det|uss_paul_g_baker","de_det","de_det|1943","USS","Paul G. Baker","Construction","Scrapped","1943-12-01","1943-12-01","sy_western_pipe"
+"de_det|uss_paul_g_baker","de_det","de_det|1943","USS","Paul G. Baker","Construction","Cancelled","1943-12-01","1943-12-01","sy_western_pipe"
+"de_det|uss_pennewill","de_det","de_det|1943","USS","Pennewill","Construction","Laid Down","1943-04-26","1943-04-26","sy_federal_kearny"
+"de_det|uss_pennewill","de_det","de_det|1943","USS","Pennewill","Construction","___","1943-04-26","1943-08-08","sy_federal_kearny"
+"de_det|uss_pennewill","de_det","de_det|1943","USS","Pennewill","Construction","Launched","1943-08-08","1943-08-08","sy_federal_kearny"
+"de_det|uss_pennewill","de_det","de_det|1943","USS","Pennewill","Fitting","___","1943-08-08","1943-09-15","sy_federal_kearny"
+"de_det|uss_pennewill","de_det","de_det|1943","USS","Pennewill","Fitting","Completed","1943-09-15","1943-09-15","sy_federal_kearny"
+"de_det|uss_pennewill","de_det","de_det|1943","USS","Pennewill","Active","___","1943-09-15","1944-08-01",
+"de_det|uss_pennewill","de_det","de_det|1943","USS","Pennewill","Active","Sold","1944-08-01","1944-08-01",
+"de_det|uss_pennewill","de_babitonga","de_babitonga","","Bertioga","Active","Bought","1944-08-01","1944-08-01",
+"de_det|uss_pennewill","de_babitonga","de_babitonga","","Bertioga","Active","___","1944-08-01","1964-01-01",
+"de_det|uss_pennewill","de_babitonga","de_babitonga","","Bertioga","Active","Scrapped","1964-01-01","1964-01-01",
+"de_det|uss_reybold","de_det","de_det|1943","USS","Reybold","Construction","Laid Down","1943-05-03","1943-05-03","sy_federal_kearny"
+"de_det|uss_reybold","de_det","de_det|1943","USS","Reybold","Construction","___","1943-05-03","1943-08-22","sy_federal_kearny"
+"de_det|uss_reybold","de_det","de_det|1943","USS","Reybold","Construction","Launched","1943-08-22","1943-08-22","sy_federal_kearny"
+"de_det|uss_reybold","de_det","de_det|1943","USS","Reybold","Fitting","___","1943-08-22","1943-09-29","sy_federal_kearny"
+"de_det|uss_reybold","de_det","de_det|1943","USS","Reybold","Fitting","Completed","1943-09-29","1943-09-29","sy_federal_kearny"
+"de_det|uss_reybold","de_det","de_det|1943","USS","Reybold","Active","___","1943-09-29","1944-08-15",
+"de_det|uss_reybold","de_det","de_det|1943","USS","Reybold","Active","Sold","1944-08-15","1944-08-15",
+"de_det|uss_reybold","de_babitonga","de_babitonga","","Bracui","Active","Bought","1944-08-15","1944-08-15",
+"de_det|uss_reybold","de_babitonga","de_babitonga","","Bracui","Active","___","1944-08-15","1972-07-01",
+"de_det|uss_reybold","de_babitonga","de_babitonga","","Bracui","Active","Scrapped","1972-07-01","1972-07-01",
+"de_det|uss_riddle","de_det","de_det|1943","USS","Riddle","Construction","Laid Down","1943-07-29","1943-07-29","sy_federal_kearny"
+"de_det|uss_riddle","de_det","de_det|1943","USS","Riddle","Construction","___","1943-07-29","1943-10-17","sy_federal_kearny"
+"de_det|uss_riddle","de_det","de_det|1943","USS","Riddle","Construction","Launched","1943-10-17","1943-10-17","sy_federal_kearny"
+"de_det|uss_riddle","de_det","de_det|1943","USS","Riddle","Fitting","___","1943-10-17","1943-11-17","sy_federal_kearny"
+"de_det|uss_riddle","de_det","de_det|1943","USS","Riddle","Fitting","Completed","1943-11-17","1943-11-17","sy_federal_kearny"
+"de_det|uss_riddle","de_det","de_det|1943","USS","Riddle","Active","___","1943-11-17","1946-06-08",
+"de_det|uss_riddle","de_det","de_det|1943","USS","Riddle","Reserve","___","1946-06-08","1950-08-12",
+"de_det|uss_riddle","de_det","de_det|1943","USS","Riddle","Reserve","Sold","1950-08-12","1950-08-12",
+"de_det|uss_riddle","ff_senegalais_1943","ff_senegalais_1943","","Kabyle","Reserve","Bought","1950-08-12","1950-08-12",
+"de_det|uss_riddle","ff_senegalais_1943","ff_senegalais_1943","","Kabyle","Reserve","___","1950-08-12","1959-01-01",
+"de_det|uss_riddle","ff_senegalais_1943","ff_senegalais_1943","","Kabyle","Reserve","Scrapped","1959-01-01","1959-01-01",
+"de_det|uss_rinehart","de_det","de_det|1943","USS","Rinehart","Construction","Laid Down","1943-10-01","1943-10-01","sy_federal_kearny"
+"de_det|uss_rinehart","de_det","de_det|1943","USS","Rinehart","Construction","___","1943-10-01","1944-01-09","sy_federal_kearny"
+"de_det|uss_rinehart","de_det","de_det|1943","USS","Rinehart","Construction","Launched","1944-01-09","1944-01-09","sy_federal_kearny"
+"de_det|uss_rinehart","de_det","de_det|1943","USS","Rinehart","Fitting","___","1944-01-09","1944-02-01","sy_federal_kearny"
+"de_det|uss_rinehart","de_det","de_det|1943","USS","Rinehart","Fitting","Completed","1944-02-01","1944-02-01","sy_federal_kearny"
+"de_det|uss_rinehart","de_det","de_det|1943","USS","Rinehart","Active","Refit","1944-02-01","1944-07-01",
+"de_det|uss_rinehart","de_det","de_det|1944","USS","Rinehart","Active","___","1944-07-01","1945-06-01",
+"de_det|uss_rinehart","ff_det_1944","ff_det_1944|40mm_6","USS","Rinehart","Active","___","1945-06-01","1945-06-01","nsy_new_york_navy_yard"
+"de_det|uss_rinehart","ff_det_1944","ff_det_1944|40mm_6","USS","Rinehart","Active","___","1945-06-01","1946-07-17",
+"de_det|uss_rinehart","ff_det_1944","ff_det_1944|40mm_6","USS","Rinehart","Reserve","___","1946-07-17","1950-06-01",
+"de_det|uss_rinehart","ff_det_1944","ff_det_1944|40mm_6","USS","Rinehart","Reserve","Sold","1950-06-01","1950-06-01",
+"de_det|uss_rinehart","ff_van_amstel","ff_van_amstel","HNLMS","De Bitter","Reserve","Bought","1950-06-01","1950-06-01",
+"de_det|uss_rinehart","ff_van_amstel","ff_van_amstel","HNLMS","De Bitter","Active","___","1950-06-01","1967-12-01",
+"de_det|uss_rinehart","ff_van_amstel","ff_van_amstel","HNLMS","De Bitter","Reserve","___","1967-12-01","1968-02-01",
+"de_det|uss_rinehart","ff_van_amstel","ff_van_amstel","HNLMS","De Bitter","Reserve","Scrapped","1968-02-01","1968-02-01",
+"de_det|uss_roberts","de_det","de_det|1943","USS","Roberts","Construction","Laid Down","1943-07-07","1943-07-07","sy_western_pipe"
+"de_det|uss_roberts","de_det","de_det|1943","USS","Roberts","Construction","___","1943-07-07","1943-11-14","sy_western_pipe"
+"de_det|uss_roberts","de_det","de_det|1943","USS","Roberts","Construction","Launched","1943-11-14","1943-11-14","sy_western_pipe"
+"de_det|uss_roberts","de_det","de_det|1944","USS","Roberts","Fitting","___","1943-11-14","1944-09-02","sy_western_pipe"
+"de_det|uss_roberts","de_det","de_det|1944","USS","Roberts","Fitting","Completed","1944-09-02","1944-09-02","sy_western_pipe"
+"de_det|uss_roberts","de_det","de_det|1944","USS","Roberts","Active","___","1944-09-02","1945-12-01",
+"de_det|uss_roberts","ff_det_1944","ff_det_1944|40mm_6","USS","Roberts","Active","Modernized","1945-12-01","1945-12-01",
+"de_det|uss_roberts","ff_det_1944","ff_det_1944|40mm_6","USS","Roberts","Active","___","1945-12-01","1947-03-02",
+"de_det|uss_roberts","ff_det_1944","ff_det_1944|40mm_6","USS","Roberts","Training","Refit","1947-03-02","1961-01-01",
+"de_det|uss_roberts","ff_det_1944","ff_det_1944|1961","USS","Roberts","Training","___","1961-01-01","1961-01-01",
+"de_det|uss_roberts","ff_det_1944","ff_det_1944|1961","USS","Roberts","Active","___","1961-01-01","1962-08-01",
+"de_det|uss_roberts","ff_det_1944","ff_det_1944|1961","USS","Roberts","Training","___","1962-08-01","1968-09-21",
+"de_det|uss_roberts","ff_det_1944","unarmed","USS","Roberts","Target","___","1968-09-21","1971-11-01",
+"de_det|uss_roberts","ff_det_1944","unarmed","USS","Roberts","Target","Sunk","1971-11-01","1971-11-01",
+"de_det|uss_roche","de_det","de_det|1943","USS","Roche","Construction","Laid Down","1943-10-21","1943-10-21","sy_federal_kearny"
+"de_det|uss_roche","de_det","de_det|1943","USS","Roche","Construction","___","1943-10-21","1944-01-09","sy_federal_kearny"
+"de_det|uss_roche","de_det","de_det|1943","USS","Roche","Construction","Launched","1944-01-09","1944-01-09","sy_federal_kearny"
+"de_det|uss_roche","de_det","de_det|1943","USS","Roche","Fitting","___","1944-01-09","1944-02-21","sy_federal_kearny"
+"de_det|uss_roche","de_det","de_det|1943","USS","Roche","Fitting","Completed","1944-02-21","1944-02-21","sy_federal_kearny"
+"de_det|uss_roche","de_det","de_det|1943","USS","Roche","Active","___","1944-02-21","1944-09-09",
+"de_det|uss_roche","ff_det_1944","ff_det_1944","USS","Roche","Active","Modernized","1944-09-09","1944-09-09","nsy_new_york_navy_yard"
+"de_det|uss_roche","ff_det_1944","ff_det_1944","USS","Roche","Refit","___","1944-09-09","1944-10-25","nsy_new_york_navy_yard"
+"de_det|uss_roche","ff_det_1944","ff_det_1944","USS","Roche","Active","Refit","1944-10-25","1945-06-01",
+"de_det|uss_roche","ff_det_1944","ff_det_1944|40mm_6","USS","Roche","Active","Crippled","1945-06-01","1945-09-29",
+"de_det|uss_roche","ff_det_1944","ff_det_1944|40mm_6","USS","Roche","Damaged","___","1945-09-29","1946-03-11",
+"de_det|uss_roche","ff_det_1944","ff_det_1944|40mm_6","USS","Roche","Damaged","Sunk","1946-03-11","1946-03-11",
+"de_det|uss_russell_m_cox","de_det","de_det|1943","USS","Russell M. Cox","Construction","Laid Down","1943-10-01","1943-10-01","sy_tampa_shipbuilding"
+"de_det|uss_russell_m_cox","de_det","de_det|1943","USS","Russell M. Cox","Construction","___","1943-10-01","1944-09-01","sy_tampa_shipbuilding"
+"de_det|uss_russell_m_cox","de_det","de_det|1943","USS","Russell M. Cox","Construction","Scrapped","1944-09-01","1944-09-01","sy_tampa_shipbuilding"
+"de_det|uss_russell_m_cox","de_det","de_det|1943","USS","Russell M. Cox","Construction","Cancelled","1944-09-01","1944-09-01","sy_tampa_shipbuilding"
+"de_det|uss_samuel_s_miles","de_det","de_det|1943","USS","Samuel S. Miles","Construction","Laid Down","1943-07-05","1943-07-05","sy_federal_kearny"
+"de_det|uss_samuel_s_miles","de_det","de_det|1943","USS","Samuel S. Miles","Construction","___","1943-07-05","1943-10-03","sy_federal_kearny"
+"de_det|uss_samuel_s_miles","de_det","de_det|1943","USS","Samuel S. Miles","Construction","Launched","1943-10-03","1943-10-03","sy_federal_kearny"
+"de_det|uss_samuel_s_miles","de_det","de_det|1943","USS","Samuel S. Miles","Fitting","___","1943-10-03","1943-11-04","sy_federal_kearny"
+"de_det|uss_samuel_s_miles","de_det","de_det|1943","USS","Samuel S. Miles","Fitting","Completed","1943-11-04","1943-11-04","sy_federal_kearny"
+"de_det|uss_samuel_s_miles","de_det","de_det|1943","USS","Samuel S. Miles","Active","___","1943-11-04","1944-08-01",
+"de_det|uss_samuel_s_miles","ff_det_1944","ff_det_1944|40mm_6","USS","Samuel S. Miles","Active","Modernized","1944-08-01","1944-08-01",
+"de_det|uss_samuel_s_miles","ff_det_1944","ff_det_1944|40mm_6","USS","Samuel S. Miles","Active","___","1944-08-01","1946-03-28",
+"de_det|uss_samuel_s_miles","ff_det_1944","ff_det_1944|40mm_6","USS","Samuel S. Miles","Reserve","___","1946-03-28","1950-08-12",
+"de_det|uss_samuel_s_miles","ff_det_1944","ff_det_1944|40mm_6","USS","Samuel S. Miles","Reserve","Sold","1950-08-12","1950-08-12",
+"de_det|uss_samuel_s_miles","ff_senegalais_1943","ff_senegalais_1943|1950","","Arabe","Reserve","Bought","1950-08-12","1950-08-12",
+"de_det|uss_samuel_s_miles","ff_senegalais_1943","ff_senegalais_1943|1950","","Arabe","Reserve","___","1950-08-12","1968-01-01",
+"de_det|uss_samuel_s_miles","ff_senegalais_1943","ff_senegalais_1943|1950","","Arabe","Reserve","Scrapped","1968-01-01","1968-01-01",
+"de_det|uss_slater","de_det","de_det|1943","USS","Slater","Construction","Laid Down","1943-03-09","1943-03-09","sy_tampa_shipbuilding"
+"de_det|uss_slater","de_det","de_det|1943","USS","Slater","Construction","___","1943-03-09","1944-02-13","sy_tampa_shipbuilding"
+"de_det|uss_slater","de_det","de_det|1943","USS","Slater","Construction","Launched","1944-02-13","1944-02-13","sy_tampa_shipbuilding"
+"de_det|uss_slater","de_det","de_det|1944","USS","Slater","Fitting","___","1944-02-13","1944-05-01","sy_tampa_shipbuilding"
+"de_det|uss_slater","de_det","de_det|1944","USS","Slater","Fitting","Completed","1944-05-01","1944-05-01","sy_tampa_shipbuilding"
+"de_det|uss_slater","de_det","de_det|1944","USS","Slater","Active","___","1944-05-01","1945-01-01",
+"de_det|uss_slater","ff_det_1944","ff_det_1944","USS","Slater","Active","Modernized","1945-01-01","1945-01-01","nsy_new_york_navy_yard"
+"de_det|uss_slater","ff_det_1944","ff_det_1944","USS","Slater","Active","Refit","1945-01-01","1945-04-01",
+"de_det|uss_slater","ff_det_1944","ff_det_1944|40mm_6","USS","Slater","Active","___","1945-04-01","1947-09-26",
+"de_det|uss_slater","ff_det_1944","ff_det_1944|40mm_6","USS","Slater","Reserve","___","1947-09-26","1951-03-15",
+"de_det|uss_slater","ff_det_1944","ff_det_1944|40mm_6","USS","Slater","Reserve","Sold","1951-03-15","1951-03-15",
+"de_det|uss_slater","ff_leon","ff_leon","","Aetos","Reserve","Bought","1951-03-15","1951-03-15",
+"de_det|uss_slater","ff_leon","ff_leon","","Aetos","Active","___","1951-03-15","1991-07-05",
+"de_det|uss_slater","ff_leon","ff_leon","","Aetos","Active","Sold","1991-07-05","1991-07-05",
+"de_det|uss_slater","ff_det_1944","","USS","Slater","Active","Museum","1991-07-05","1991-07-05",
+"de_det|uss_slater","ff_det_1944","","USS","Slater","Museum","___","1991-07-05","1993-01-01",
+"de_det|uss_slater","ff_det_1944","","USS","Slater","Museum","___","1993-01-01","1993-01-01","m_uss_intrepid"
+"de_det|uss_slater","ff_det_1944","","USS","Slater","Museum","___","1993-01-01","1997-10-26","m_uss_intrepid"
+"de_det|uss_slater","ff_det_1944","","USS","Slater","Museum","___","1997-10-26","","m_uss_slater"
+"de_det|uss_snyder","de_det","de_det|1943","USS","Snyder","Construction","Laid Down","1943-04-28","1943-04-28","sy_western_pipe"
+"de_det|uss_snyder","de_det","de_det|1943","USS","Snyder","Construction","___","1943-04-28","1943-08-29","sy_western_pipe"
+"de_det|uss_snyder","de_det","de_det|1943","USS","Snyder","Construction","Launched","1943-08-29","1943-08-29","sy_western_pipe"
+"de_det|uss_snyder","de_det","de_det|1944","USS","Snyder","Fitting","___","1943-08-29","1944-05-05","sy_western_pipe"
+"de_det|uss_snyder","de_det","de_det|1944","USS","Snyder","Fitting","Completed","1944-05-05","1944-05-05","sy_western_pipe"
+"de_det|uss_snyder","de_det","de_det|1944","USS","Snyder","Active","___","1944-05-05","1945-12-01",
+"de_det|uss_snyder","de_det","de_det|1944","USS","Snyder","Reserve","___","1945-12-01","1946-10-01",
+"de_det|uss_snyder","ff_det_1944","ff_det_1944|40mm_6_20mm_9","USS","Snyder","Reserve","Modernized","1946-10-01","1946-10-01",
+"de_det|uss_snyder","ff_det_1944","ff_det_1944|40mm_6_20mm_9","USS","Snyder","Training","___","1946-10-01","1960-05-05",
+"de_det|uss_snyder","ff_det_1944","ff_det_1944|40mm_6_20mm_9","USS","Snyder","Reserve","___","1960-05-05","1972-08-01",
+"de_det|uss_snyder","ff_det_1944","ff_det_1944|40mm_6_20mm_9","USS","Snyder","Reserve","Scrapped","1972-08-01","1972-08-01",
+"de_det|uss_stern","de_det","de_det|1943","USS","Stern","Construction","Laid Down","1943-08-12","1943-08-12","sy_federal_kearny"
+"de_det|uss_stern","de_det","de_det|1943","USS","Stern","Construction","___","1943-08-12","1943-10-31","sy_federal_kearny"
+"de_det|uss_stern","de_det","de_det|1943","USS","Stern","Construction","Launched","1943-10-31","1943-10-31","sy_federal_kearny"
+"de_det|uss_stern","de_det","de_det|1943","USS","Stern","Fitting","___","1943-10-31","1943-12-01","sy_federal_kearny"
+"de_det|uss_stern","de_det","de_det|1943","USS","Stern","Fitting","Completed","1943-12-01","1943-12-01","sy_federal_kearny"
+"de_det|uss_stern","de_det","de_det|1943","USS","Stern","Active","Refit","1943-12-01","1944-06-01",
+"de_det|uss_stern","de_det","de_det|1944","USS","Stern","Active","___","1944-06-01","1946-04-16",
+"de_det|uss_stern","de_det","de_det|1944","USS","Stern","Reserve","___","1946-04-16","1951-03-01",
+"de_det|uss_stern","de_det","de_det|1944","USS","Stern","Reserve","Sold","1951-03-01","1951-03-01",
+"de_det|uss_stern","ff_van_amstel","ff_van_amstel","HNLMS","Van Zijll","Reserve","Bought","1951-03-01","1951-03-01",
+"de_det|uss_stern","ff_van_amstel","ff_van_amstel","HNLMS","Van Zijll","Active","___","1951-03-01","1967-12-01",
+"de_det|uss_stern","ff_van_amstel","ff_van_amstel","HNLMS","Van Zijll","Active","Sold","1967-12-01","1967-12-01",
+"de_det|uss_stern","ff_det_1944","ff_det_1944|1975","","Van Zijll","Active","Bought","1967-12-01","1967-12-01",
+"de_det|uss_stern","ff_det_1944","ff_det_1944|1975","","Van Zijll","Reserve","___","1967-12-01","1968-01-01",
+"de_det|uss_stern","ff_det_1944","ff_det_1944|1975","","Van Zijll","Reserve","Scrapped","1968-01-01","1968-01-01",
+"de_det|uss_straub","de_det","de_det|1943","USS","Straub","Construction","Laid Down","1943-06-07","1943-06-07","sy_federal_kearny"
+"de_det|uss_straub","de_det","de_det|1943","USS","Straub","Construction","___","1943-06-07","1943-09-19","sy_federal_kearny"
+"de_det|uss_straub","de_det","de_det|1943","USS","Straub","Construction","Launched","1943-09-19","1943-09-19","sy_federal_kearny"
+"de_det|uss_straub","de_det","de_det|1943","USS","Straub","Fitting","___","1943-09-19","1943-10-25","sy_federal_kearny"
+"de_det|uss_straub","de_det","de_det|1943","USS","Straub","Fitting","Completed","1943-10-25","1943-10-25","sy_federal_kearny"
+"de_det|uss_straub","de_det","de_det|1943","USS","Straub","Active","Refit","1943-10-25","1944-12-01",
+"de_det|uss_straub","de_det","de_det|1944","USS","Straub","Active","___","1944-12-01","1947-10-17",
+"de_det|uss_straub","de_det","de_det|1944","USS","Straub","Reserve","___","1947-10-17","1973-08-01",
+"de_det|uss_straub","de_det","de_det|1944","USS","Straub","Reserve","Scrapped","1973-08-01","1973-08-01",
+"de_det|uss_sutton","de_det","de_det|1943","USS","Sutton","Construction","Laid Down","1943-08-23","1943-08-23","sy_tampa_shipbuilding"
+"de_det|uss_sutton","de_det","de_det|1943","USS","Sutton","Construction","___","1943-08-23","1944-08-06","sy_tampa_shipbuilding"
+"de_det|uss_sutton","de_det","de_det|1943","USS","Sutton","Construction","Launched","1944-08-06","1944-08-06","sy_tampa_shipbuilding"
+"de_det|uss_sutton","de_det","de_det|1944","USS","Sutton","Fitting","___","1944-08-06","1944-12-22","sy_tampa_shipbuilding"
+"de_det|uss_sutton","de_det","de_det|1944","USS","Sutton","Fitting","Completed","1944-12-22","1944-12-22","sy_tampa_shipbuilding"
+"de_det|uss_sutton","de_det","de_det|1944","USS","Sutton","Active","___","1944-12-22","1948-03-19",
+"de_det|uss_sutton","de_det","de_det|1944","USS","Sutton","Reserve","___","1948-03-19","1956-02-02",
+"de_det|uss_sutton","de_det","de_det|1944","USS","Sutton","Reserve","Sold","1956-02-02","1956-02-02",
+"de_det|uss_sutton","ff_gyeonggi","ff_gyeonggi","ROKS","Gangwon","Reserve","Bought","1956-02-02","1956-02-02",
+"de_det|uss_sutton","ff_gyeonggi","ff_gyeonggi","ROKS","Gangwon","Active","Refit","1956-02-02","1964-01-01",
+"de_det|uss_sutton","ff_gyeonggi","ff_gyeonggi|1964","ROKS","Gangwon","Active","___","1964-01-01","1977-10-01",
+"de_det|uss_sutton","ff_gyeonggi","ff_gyeonggi|1964","ROKS","Gangwon","Active","Sold","1977-10-01","1977-10-01",
+"de_det|uss_swearer","de_det","de_det|1943","USS","Swearer","Construction","Laid Down","1943-08-12","1943-08-12","sy_federal_kearny"
+"de_det|uss_swearer","de_det","de_det|1943","USS","Swearer","Construction","___","1943-08-12","1943-10-31","sy_federal_kearny"
+"de_det|uss_swearer","de_det","de_det|1943","USS","Swearer","Construction","Launched","1943-10-31","1943-10-31","sy_federal_kearny"
+"de_det|uss_swearer","de_det","de_det|1943","USS","Swearer","Fitting","___","1943-10-31","1943-11-23","sy_federal_kearny"
+"de_det|uss_swearer","de_det","de_det|1943","USS","Swearer","Fitting","Completed","1943-11-23","1943-11-23","sy_federal_kearny"
+"de_det|uss_swearer","de_det","de_det|1943","USS","Swearer","Active","___","1943-11-23","1944-05-01",
+"de_det|uss_swearer","ff_det_1944","ff_det_1944|40mm_6","USS","Swearer","Active","Modernized","1944-05-01","1944-05-01","nsy_pearl_harbor"
+"de_det|uss_swearer","ff_det_1944","ff_det_1944|40mm_6","USS","Swearer","Active","___","1944-05-01","1946-02-25",
+"de_det|uss_swearer","ff_det_1944","ff_det_1944|40mm_6","USS","Swearer","Reserve","___","1946-02-25","1950-09-16",
+"de_det|uss_swearer","ff_det_1944","ff_det_1944|40mm_6","USS","Swearer","Reserve","Sold","1950-09-16","1950-09-16",
+"de_det|uss_swearer","ff_senegalais_1943","ff_senegalais_1943|1950","","Bambara","Reserve","Bought","1950-09-16","1950-09-16",
+"de_det|uss_swearer","ff_senegalais_1943","ff_senegalais_1943|1950","","Bambara","Reserve","___","1950-09-16","1959-01-01",
+"de_det|uss_swearer","ff_senegalais_1943","ff_senegalais_1943|1950","","Bambara","Reserve","Scrapped","1959-01-01","1959-01-01",
+"de_det|uss_thomas","de_det","de_det","USS","Thomas","Construction","Laid Down","1943-01-16","1943-01-16","sy_dravo_pittsburgh"
+"de_det|uss_thomas","de_det","de_det","USS","Thomas","Construction","___","1943-01-16","1943-07-31","sy_dravo_pittsburgh"
+"de_det|uss_thomas","de_det","de_det","USS","Thomas","Construction","Launched","1943-07-31","1943-07-31","sy_dravo_pittsburgh"
+"de_det|uss_thomas","de_det","de_det|1943","USS","Thomas","Fitting","___","1943-07-31","1943-11-21","sy_dravo_pittsburgh"
+"de_det|uss_thomas","de_det","de_det|1943","USS","Thomas","Fitting","Completed","1943-11-21","1943-11-21","sy_dravo_pittsburgh"
+"de_det|uss_thomas","de_det","de_det|1943","USS","Thomas","Active","Refit","1943-11-21","1943-11-21",
+"de_det|uss_thomas","de_det","de_det|1944","USS","Thomas","Active","___","1943-11-21","1946-03-13",
+"de_det|uss_thomas","de_det","de_det|1944","USS","Thomas","Reserve","___","1946-03-13","1948-12-22",
+"de_det|uss_thomas","de_det","de_det|1944","USS","Thomas","Reserve","Sold","1948-12-22","1948-12-22",
+"de_det|uss_thomas","de_taihe_1948","de_taihe_1948","ROCS","Taihe","Reserve","Bought","1948-12-22","1948-12-22",
+"de_det|uss_thomas","de_taihe_1948","de_taihe_1948","ROCS","Taihe","Active","___","1948-12-22","1949-10-01",
+"de_det|uss_thomas","de_taihe_1948","de_taihe_1948","ROCS","Taihe","Active","Captured","1949-10-01","1949-10-01",
+"de_det|uss_thomas","de_taihe_1949","de_taihe_1949","ROCS","Taihe","Active","Captured","1949-10-01","1949-10-01",
+"de_det|uss_thomas","de_taihe_1949","de_taihe_1949","ROCS","Taihe","Active","___","1949-10-01","1965-01-01",
+"de_det|uss_thomas","ff_taihe_1965","ff_taihe_1965","ROCS","Taihe","Active","Modernized","1965-01-01","1965-01-01",
+"de_det|uss_thomas","ff_taihe_1965","ff_taihe_1965","ROCS","Taihe","Active","___","1965-01-01","1972-01-01",
+"de_det|uss_thomas","ff_taihe_1965","ff_taihe_1965","ROCS","Taihe","Active","Scrapped","1972-01-01","1972-01-01",
+"de_det|uss_thornhill","de_det","de_det|1943","USS","Thornhill","Construction","Laid Down","1943-10-07","1943-10-07","sy_federal_kearny"
+"de_det|uss_thornhill","de_det","de_det|1943","USS","Thornhill","Construction","___","1943-10-07","1943-12-30","sy_federal_kearny"
+"de_det|uss_thornhill","de_det","de_det|1943","USS","Thornhill","Construction","Launched","1943-12-30","1943-12-30","sy_federal_kearny"
+"de_det|uss_thornhill","de_det","de_det|1943","USS","Thornhill","Fitting","___","1943-12-30","1944-02-01","sy_federal_kearny"
+"de_det|uss_thornhill","de_det","de_det|1943","USS","Thornhill","Fitting","Completed","1944-02-01","1944-02-01","sy_federal_kearny"
+"de_det|uss_thornhill","de_det","de_det|1943","USS","Thornhill","Active","___","1944-02-01","1944-07-01",
+"de_det|uss_thornhill","ff_det_1944","ff_det_1944","USS","Thornhill","Active","Modernized","1944-07-01","1944-07-01",
+"de_det|uss_thornhill","ff_det_1944","ff_det_1944","USS","Thornhill","Active","Refit","1944-07-01","1945-05-01",
+"de_det|uss_thornhill","ff_det_1944","ff_det_1944|40mm_6","USS","Thornhill","Active","___","1945-05-01","1947-06-17",
+"de_det|uss_thornhill","ff_det_1944","ff_det_1944|40mm_6","USS","Thornhill","Reserve","___","1947-06-17","1951-01-10",
+"de_det|uss_thornhill","ff_det_1944","ff_det_1944|40mm_6","USS","Thornhill","Reserve","Sold","1951-01-10","1951-01-10",
+"de_det|uss_thornhill","ff_aldebaran_1951","ff_aldebaran_1951","","Aldebaran","Reserve","Bought","1951-01-10","1951-01-10",
+"de_det|uss_thornhill","ff_aldebaran_1951","ff_aldebaran_1951","","Aldebaran","Active","Refit","1951-01-10","1960-01-01",
+"de_det|uss_thornhill","ff_aldebaran_1951","ff_aldebaran_1951|1960","","Aldebaran","Active","___","1960-01-01","1976-01-01",
+"de_det|uss_thornhill","ff_aldebaran_1951","ff_aldebaran_1951|1960","","Aldebaran","Active","Scrapped","1976-01-01","1976-01-01",
+"de_det|uss_tills","de_det","de_det|1943","USS","Tills","Construction","Laid Down","1943-06-23","1943-06-23","sy_western_pipe"
+"de_det|uss_tills","de_det","de_det|1943","USS","Tills","Construction","___","1943-06-23","1943-10-03","sy_western_pipe"
+"de_det|uss_tills","de_det","de_det|1943","USS","Tills","Construction","Launched","1943-10-03","1943-10-03","sy_western_pipe"
+"de_det|uss_tills","de_det","de_det|1944","USS","Tills","Fitting","___","1943-10-03","1944-08-08","sy_western_pipe"
+"de_det|uss_tills","de_det","de_det|1944","USS","Tills","Fitting","Completed","1944-08-08","1944-08-08","sy_western_pipe"
+"de_det|uss_tills","de_det","de_det|1944","USS","Tills","Active","___","1944-08-08","1946-06-14",
+"de_det|uss_tills","de_det","de_det|1944","USS","Tills","Reserve","___","1946-06-14","1947-03-01",
+"de_det|uss_tills","ff_det_1944","ff_det_1944|40mm_6","USS","Tills","Reserve","Modernized","1947-03-01","1947-03-01",
+"de_det|uss_tills","ff_det_1944","ff_det_1944|40mm_6","USS","Tills","Training","Refit","1947-03-01","1955-01-01",
+"de_det|uss_tills","ff_det_1944","ff_det_1944|1955","USS","Tills","Training","___","1955-01-01","1959-10-18",
+"de_det|uss_tills","ff_det_1944","ff_det_1944|1955","USS","Tills","Reserve","___","1959-10-18","1961-10-01",
+"de_det|uss_tills","ff_det_1944","ff_det_1944|1955","USS","Tills","Active","Refit","1961-10-01","1962-08-01",
+"de_det|uss_tills","ff_det_1944","ff_det_1944|1962","USS","Tills","Training","___","1962-08-01","1968-09-23",
+"de_det|uss_tills","ff_det_1944","unarmed","USS","Tills","Target","___","1968-09-23","1969-04-03",
+"de_det|uss_tills","ff_det_1944","unarmed","USS","Tills","Target","Sunk","1969-04-03","1969-04-03",
+"de_det|uss_trumpeter","de_det","de_det|1943","USS","Trumpeter","Construction","Laid Down","1943-06-07","1943-06-07","sy_federal_kearny"
+"de_det|uss_trumpeter","de_det","de_det|1943","USS","Trumpeter","Construction","___","1943-06-07","1943-09-19","sy_federal_kearny"
+"de_det|uss_trumpeter","de_det","de_det|1943","USS","Trumpeter","Construction","Launched","1943-09-19","1943-09-19","sy_federal_kearny"
+"de_det|uss_trumpeter","de_det","de_det|1943","USS","Trumpeter","Fitting","___","1943-09-19","1943-10-16","sy_federal_kearny"
+"de_det|uss_trumpeter","de_det","de_det|1943","USS","Trumpeter","Fitting","Completed","1943-10-16","1943-10-16","sy_federal_kearny"
+"de_det|uss_trumpeter","de_det","de_det|1943","USS","Trumpeter","Active","___","1943-10-16","1945-06-19",
+"de_det|uss_trumpeter","ff_det_1944","ff_det_1944|40mm_6","USS","Trumpeter","Active","Modernized","1945-06-19","1945-06-19","nsy_boston_navy_yard"
+"de_det|uss_trumpeter","ff_det_1944","ff_det_1944|40mm_6","USS","Trumpeter","Refit","___","1945-06-19","1945-07-23","nsy_boston_navy_yard"
+"de_det|uss_trumpeter","ff_det_1944","ff_det_1944|40mm_6","USS","Trumpeter","Active","___","1945-07-23","1947-12-05",
+"de_det|uss_trumpeter","ff_det_1944","ff_det_1944|40mm_6","USS","Trumpeter","Reserve","___","1947-12-05","1973-08-01",
+"de_det|uss_trumpeter","ff_det_1944","ff_det_1944|40mm_6","USS","Trumpeter","Reserve","Scrapped","1973-08-01","1973-08-01",
+"de_det|uss_waterman","de_det","de_det|1943","USS","Waterman","Construction","Laid Down","1943-02-24","1943-02-24","sy_western_pipe"
+"de_det|uss_waterman","de_det","de_det|1943","USS","Waterman","Construction","___","1943-02-24","1943-06-20","sy_western_pipe"
+"de_det|uss_waterman","de_det","de_det|1943","USS","Waterman","Construction","Launched","1943-06-20","1943-06-20","sy_western_pipe"
+"de_det|uss_waterman","de_det","de_det|1943","USS","Waterman","Fitting","___","1943-06-20","1943-11-30","sy_western_pipe"
+"de_det|uss_waterman","de_det","de_det|1943","USS","Waterman","Fitting","Completed","1943-11-30","1943-11-30","sy_western_pipe"
+"de_det|uss_waterman","de_det","de_det|1943","USS","Waterman","Active","___","1943-11-30","1946-05-31",
+"de_det|uss_waterman","de_det","de_det|1943","USS","Waterman","Reserve","___","1946-05-31","1952-02-21",
+"de_det|uss_waterman","de_det","de_det|1943","USS","Waterman","Reserve","Sold","1952-02-21","1952-02-21",
+"de_det|uss_waterman","ff_aguirre","ff_aguirre","BAP","Aguirre","Reserve","Bought","1952-02-21","1952-02-21",
+"de_det|uss_waterman","ff_aguirre","ff_aguirre","BAP","Aguirre","Active","___","1952-02-21","1974-01-01",
+"de_det|uss_waterman","ff_aguirre","ff_aguirre","BAP","Aguirre","Target","Sunk","1974-01-01","1974-01-01",
+"de_det|uss_weaver","de_det","de_det|1943","USS","Weaver","Construction","Laid Down","1943-03-13","1943-03-13","sy_western_pipe"
+"de_det|uss_weaver","de_det","de_det|1943","USS","Weaver","Construction","___","1943-03-13","1943-07-04","sy_western_pipe"
+"de_det|uss_weaver","de_det","de_det|1943","USS","Weaver","Construction","Launched","1943-07-04","1943-07-04","sy_western_pipe"
+"de_det|uss_weaver","de_det","de_det|1943","USS","Weaver","Fitting","___","1943-07-04","1943-12-31","sy_western_pipe"
+"de_det|uss_weaver","de_det","de_det|1943","USS","Weaver","Fitting","Completed","1943-12-31","1943-12-31","sy_western_pipe"
+"de_det|uss_weaver","de_det","de_det|1943","USS","Weaver","Active","Refit","1943-12-31","1944-03-01",
+"de_det|uss_weaver","de_det","de_det|1944","USS","Weaver","Active","___","1944-03-01","1947-05-29",
+"de_det|uss_weaver","de_det","de_det|1944","USS","Weaver","Reserve","___","1947-05-29","1952-02-21",
+"de_det|uss_weaver","de_det","de_det|1944","USS","Weaver","Reserve","Sold","1952-02-21","1952-02-21",
+"de_det|uss_weaver","ff_aguirre","ff_aguirre","BAP","Rodriguez","Reserve","Bought","1952-02-21","1952-02-21",
+"de_det|uss_weaver","ff_aguirre","ff_aguirre","BAP","Rodriguez","Active","___","1952-02-21","1979-01-01",
+"de_det|uss_weaver","ff_aguirre","ff_aguirre","BAP","Rodriguez","Active","Scrapped","1979-01-01","1979-01-01",
+"de_det|uss_wesson","de_det","de_det|1943","USS","Wesson","Construction","Laid Down","1943-07-29","1943-07-29","sy_federal_kearny"
+"de_det|uss_wesson","de_det","de_det|1943","USS","Wesson","Construction","___","1943-07-29","1943-10-17","sy_federal_kearny"
+"de_det|uss_wesson","de_det","de_det|1943","USS","Wesson","Construction","Launched","1943-10-17","1943-10-17","sy_federal_kearny"
+"de_det|uss_wesson","de_det","de_det|1943","USS","Wesson","Fitting","___","1943-10-17","1943-11-11","sy_federal_kearny"
+"de_det|uss_wesson","de_det","de_det|1943","USS","Wesson","Fitting","Completed","1943-11-11","1943-11-11","sy_federal_kearny"
+"de_det|uss_wesson","de_det","de_det|1943","USS","Wesson","Active","___","1943-11-11","1945-06-01",
+"de_det|uss_wesson","ff_det_1944","ff_det_1944|40mm_6","USS","Wesson","Active","Modernized","1945-06-01","1945-06-01","nsy_mare_island_naval_shipyard"
+"de_det|uss_wesson","ff_det_1944","ff_det_1944|40mm_6","USS","Wesson","Active","___","1945-06-01","1946-07-25",
+"de_det|uss_wesson","ff_det_1944","ff_det_1944|40mm_6","USS","Wesson","Reserve","___","1946-07-25","1951-01-10",
+"de_det|uss_wesson","ff_det_1944","ff_det_1944|40mm_6","USS","Wesson","Reserve","Sold","1951-01-10","1951-01-10",
+"de_det|uss_wesson","ff_aldebaran_1951","ff_aldebaran_1951","","Andromeda","Reserve","Bought","1951-01-10","1951-01-10",
+"de_det|uss_wesson","ff_aldebaran_1951","ff_aldebaran_1951","","Andromeda","Active","Refit","1951-01-10","1960-01-01",
+"de_det|uss_wesson","ff_aldebaran_1951","ff_aldebaran_1951|1960","","Andromeda","Active","___","1960-01-01","1972-01-01",
+"de_det|uss_wesson","ff_aldebaran_1951","ff_aldebaran_1951|1960","","Andromeda","Active","Scrapped","1972-01-01","1972-01-01",
+"de_det|uss_willard_keith","de_det","de_det|1943","USS","Willard Keith","Construction","Laid Down","1943-09-01","1943-09-01","sy_western_pipe"
+"de_det|uss_willard_keith","de_det","de_det|1943","USS","Willard Keith","Construction","___","1943-09-01","1943-12-01","sy_western_pipe"
+"de_det|uss_willard_keith","de_det","de_det|1943","USS","Willard Keith","Construction","Cancelled","1943-12-01","1943-12-01","sy_western_pipe"
+"de_det|uss_willard_keith","de_det","de_det|1943","USS","Willard Keith","Construction","Scrapped","1943-12-01","1943-12-01","sy_western_pipe"
+"de_det|uss_wingfield","de_det","de_det|1943","USS","Wingfield","Construction","Laid Down","1943-10-07","1943-10-07","sy_federal_kearny"
+"de_det|uss_wingfield","de_det","de_det|1943","USS","Wingfield","Construction","___","1943-10-07","1943-12-30","sy_federal_kearny"
+"de_det|uss_wingfield","de_det","de_det|1943","USS","Wingfield","Construction","Launched","1943-12-30","1943-12-30","sy_federal_kearny"
+"de_det|uss_wingfield","de_det","de_det|1943","USS","Wingfield","Fitting","___","1943-12-30","1944-01-28","sy_federal_kearny"
+"de_det|uss_wingfield","de_det","de_det|1943","USS","Wingfield","Fitting","Completed","1944-01-28","1944-01-28","sy_federal_kearny"
+"de_det|uss_wingfield","de_det","de_det|1943","USS","Wingfield","Active","Refit","1944-01-28","1944-07-01",
+"de_det|uss_wingfield","de_det","de_det|1944","USS","Wingfield","Active","___","1944-07-01","1945-06-01",
+"de_det|uss_wingfield","ff_det_1944","ff_det_1944","USS","Wingfield","Active","Modernized","1945-06-01","1945-06-01","nsy_new_york_navy_yard"
+"de_det|uss_wingfield","ff_det_1944","ff_det_1944","USS","Wingfield","Active","___","1945-06-01","1947-08-26",
+"de_det|uss_wingfield","ff_det_1944","ff_det_1944","USS","Wingfield","Reserve","___","1947-08-26","1950-09-15",
+"de_det|uss_wingfield","ff_det_1944","ff_det_1944","USS","Wingfield","Reserve","Sold","1950-09-15","1950-09-15",
+"de_det|uss_wingfield","ff_senegalais_1943","ff_senegalais_1943|1950","","Sakalave","Reserve","Bought","1950-09-15","1950-09-15",
+"de_det|uss_wingfield","ff_senegalais_1943","ff_senegalais_1943|1950","","Sakalave","Active","___","1950-09-15","1960-01-01",
+"de_det|uss_wingfield","ff_senegalais_1943","ff_senegalais_1943|1950","","Sakalave","Active","Scrapped","1960-01-01","1960-01-01",
 "de_f|f1","de_f","","","F1","Construction","Laid Down","1934-08-01","1934-08-01",
 "de_f|f1","de_f","","","F1","Construction","___","1934-08-01","1935-03-01",
 "de_f|f1","de_f","","","F1","Construction","Launched","1935-03-01","1935-03-01",
@@ -209160,20 +209419,22 @@
 "ss_otsu_gata_b1|i25","ss_otsu_gata_b1","","","I25","Fitting","Completed","1941-10-01","1941-10-01",
 "ss_otsu_gata_b1|i25","ss_otsu_gata_b1","","","I25","Active","___","1941-10-01","1943-09-03",
 "ss_otsu_gata_b1|i25","ss_otsu_gata_b1","","","I25","Active","Sunk","1943-09-03","1943-09-03",
-"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I26","Construction","Laid Down","1939-07-01","1939-07-01",
-"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I26","Construction","___","1939-07-01","1940-04-10",
-"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I26","Construction","Launched","1940-04-10","1940-04-10",
-"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I26","Fitting","___","1940-04-10","1941-11-01",
-"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I26","Fitting","Completed","1941-11-01","1941-11-01",
-"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I26","Active","___","1941-11-01","1944-10-24",
-"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I26","Active","Sunk","1944-10-24","1944-10-24",
 "ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I27","Construction","Laid Down","1939-07-01","1939-07-01",
-"ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I27","Construction","___","1939-07-01","1940-06-06",
-"ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I27","Construction","Launched","1940-06-06","1940-06-06",
-"ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I27","Fitting","___","1940-06-06","1942-02-01",
-"ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I27","Fitting","Completed","1942-02-01","1942-02-01",
-"ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I27","Active","___","1942-02-01","1944-02-12",
-"ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I27","Active","Sunk","1944-02-12","1944-02-12",
+"ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I27","Construction","___","1939-07-01","1940-04-10",
+"ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I27","Construction","Launched","1940-04-10","1940-04-10",
+"ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I27","Fitting","Renamed","1940-04-10","1941-10-01",
+"ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I26","Fitting","___","1941-10-01","1941-11-01",
+"ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I26","Fitting","Completed","1941-11-01","1941-11-01",
+"ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I26","Active","___","1941-11-01","1944-10-24",
+"ss_otsu_gata_b1|i27","ss_otsu_gata_b1","","","I26","Active","Sunk","1944-10-24","1944-10-24",
+"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I26","Construction","Laid Down","1939-07-01","1939-07-01",
+"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I26","Construction","___","1939-07-01","1940-06-06",
+"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I26","Construction","Launched","1940-06-06","1940-06-06",
+"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I26","Fitting","Renamed","1940-06-06","1941-10-01",
+"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I27","Fitting","___","1941-10-01","1942-02-01",
+"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I27","Fitting","Completed","1942-02-01","1942-02-01",
+"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I27","Active","___","1942-02-01","1944-02-12",
+"ss_otsu_gata_b1|i26","ss_otsu_gata_b1","","","I27","Active","Sunk","1944-02-12","1944-02-12",
 "ss_otsu_gata_b1|i28","ss_otsu_gata_b1","","","I28","Construction","Laid Down","1939-09-01","1939-09-01",
 "ss_otsu_gata_b1|i28","ss_otsu_gata_b1","","","I28","Construction","___","1939-09-01","1940-12-18",
 "ss_otsu_gata_b1|i28","ss_otsu_gata_b1","","","I28","Construction","Launched","1940-12-18","1940-12-18",
