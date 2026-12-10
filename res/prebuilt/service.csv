@@ -78942,10 +78942,10 @@
 "de_te|uss_bassett","apd_charles_lawrence_1944","apd_charles_lawrence_1944","USS","Bassett","Active","___","1950-12-07","1957-11-26",
 "de_te|uss_bassett","apd_charles_lawrence_1944","apd_charles_lawrence_1944","USS","Bassett","Reserve","___","1957-11-26","1968-06-01",
 "de_te|uss_bassett","apd_charles_lawrence_1944","apd_charles_lawrence_1944","USS","Bassett","Reserve","Sold","1968-06-01","1968-06-01",
-"de_te|uss_bassett","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Almirante Tono","Reserve","Bought","1968-06-01","1968-06-01",
-"de_te|uss_bassett","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Almirante Tono","Refit","___","1968-06-01","1968-09-06",
-"de_te|uss_bassett","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Almirante Tono","Active","___","1968-09-06","1977-01-01",
-"de_te|uss_bassett","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Almirante Tono","Active","Scrapped","1977-01-01","1977-01-01",
+"de_te|uss_bassett","apd_almirante_tono_1968","apd_almirante_tono_1968","ARC","Almirante Tono","Reserve","Bought","1968-06-01","1968-06-01",
+"de_te|uss_bassett","apd_almirante_tono_1968","apd_almirante_tono_1968","ARC","Almirante Tono","Refit","___","1968-06-01","1968-09-06",
+"de_te|uss_bassett","apd_almirante_tono_1968","apd_almirante_tono_1968","ARC","Almirante Tono","Active","___","1968-09-06","1977-01-01",
+"de_te|uss_bassett","apd_almirante_tono_1968","apd_almirante_tono_1968","ARC","Almirante Tono","Active","Scrapped","1977-01-01","1977-01-01",
 "de_te|uss_bates","de_te","de_te","USS","Bates","Construction","Laid Down","1943-03-01","1943-03-01","sy_bethlehem_hingham"
 "de_te|uss_bates","de_te","de_te","USS","Bates","Construction","___","1943-03-01","1943-06-06","sy_bethlehem_hingham"
 "de_te|uss_bates","de_te","de_te","USS","Bates","Construction","Launched","1943-06-06","1943-06-06","sy_bethlehem_hingham"
@@ -79087,9 +79087,9 @@
 "de_te|uss_burke","apd_charles_lawrence_1944","apd_charles_lawrence_1944","USS","Burke","Active","___","1945-04-08","1949-06-22",
 "de_te|uss_burke","apd_charles_lawrence_1944","apd_charles_lawrence_1944","USS","Burke","Reserve","___","1949-06-22","1968-08-12",
 "de_te|uss_burke","apd_charles_lawrence_1944","apd_charles_lawrence_1944","USS","Burke","Reserve","Sold","1968-08-12","1968-08-12",
-"de_te|uss_burke","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Almirante Brion","Reserve","Sold","1968-08-12","1968-08-12",
-"de_te|uss_burke","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Almirante Brion","Active","___","1968-08-12","1974-01-01",
-"de_te|uss_burke","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Almirante Brion","Active","Scrapped","1974-01-01","1974-01-01",
+"de_te|uss_burke","apd_almirante_tono_1968","apd_almirante_tono_1968","ARC","Almirante Brion","Reserve","Sold","1968-08-12","1968-08-12",
+"de_te|uss_burke","apd_almirante_tono_1968","apd_almirante_tono_1968","ARC","Almirante Brion","Active","___","1968-08-12","1974-01-01",
+"de_te|uss_burke","apd_almirante_tono_1968","apd_almirante_tono_1968","ARC","Almirante Brion","Active","Scrapped","1974-01-01","1974-01-01",
 "de_te|uss_charles_lawrence","de_te","de_te","USS","Charles Lawrence","Construction","Laid Down","1942-08-01","1942-08-01","sy_bethlehem_hingham"
 "de_te|uss_charles_lawrence","de_te","de_te","USS","Charles Lawrence","Construction","___","1942-08-01","1943-02-16","sy_bethlehem_hingham"
 "de_te|uss_charles_lawrence","de_te","de_te","USS","Charles Lawrence","Construction","Launched","1943-02-16","1943-02-16","sy_bethlehem_hingham"
@@ -80443,194 +80443,891 @@
 "de_te|uss_yokes","apd_charles_lawrence_1944","apd_charles_lawrence_1944","USS","Yokes","Active","___","1944-12-18","1946-08-19",
 "de_te|uss_yokes","apd_charles_lawrence_1944","apd_charles_lawrence_1944","USS","Yokes","Reserve","___","1946-08-19","1964-04-01",
 "de_te|uss_yokes","apd_charles_lawrence_1944","apd_charles_lawrence_1944","USS","Yokes","Reserve","Scrapped","1964-04-01","1964-04-01",
-"de_tev|uss_bray","de_tev","","USS","Bray","Construction","Laid Down","1944-01-01","1944-01-01",
-"de_tev|uss_bray","de_tev","","USS","Bray","Construction","___","1944-01-01","1944-04-15",
-"de_tev|uss_bray","de_tev","","USS","Bray","Construction","Launched","1944-04-15","1944-04-15",
-"de_tev|uss_bray","de_tev","","USS","Bray","Fitting","___","1944-04-15","1944-09-01",
-"de_tev|uss_bray","de_tev","","USS","Bray","Fitting","Completed","1944-09-01","1944-09-01",
-"de_tev|uss_bray","de_tev","","USS","Bray","Active","___","1944-09-01","1945-07-01",
-"de_tev|uss_bray","de_tev","","USS","Bray","Auxiliary","___","1945-07-01","1946-05-10",
-"de_tev|uss_bray","de_tev","","USS","Bray","Reserve","___","1946-05-10","1960-06-01",
-"de_tev|uss_bray","de_tev","","USS","Bray","Reserve","Scrapped","1960-06-01","1960-06-01",
-"de_tev|uss_chaffee","de_tev","","USS","Chaffee","Construction","Laid Down","1943-08-01","1943-08-01",
-"de_tev|uss_chaffee","de_tev","","USS","Chaffee","Construction","___","1943-08-01","1943-11-27",
-"de_tev|uss_chaffee","de_tev","","USS","Chaffee","Construction","Launched","1943-11-27","1943-11-27",
-"de_tev|uss_chaffee","de_tev","","USS","Chaffee","Fitting","___","1943-11-27","1944-05-01",
-"de_tev|uss_chaffee","de_tev","","USS","Chaffee","Fitting","Completed","1944-05-01","1944-05-01",
-"de_tev|uss_chaffee","de_tev","","USS","Chaffee","Active","___","1944-05-01","1946-04-15",
-"de_tev|uss_chaffee","de_tev","","USS","Chaffee","Reserve","___","1946-04-15","1946-08-01",
-"de_tev|uss_chaffee","de_tev","","USS","Chaffee","Reserve","Scrapped","1946-08-01","1946-08-01",
-"de_tev|uss_charles_j_kimmel","de_tev","","USS","Charles J. Kimmel","Construction","Laid Down","1943-12-01","1943-12-01",
-"de_tev|uss_charles_j_kimmel","de_tev","","USS","Charles J. Kimmel","Construction","___","1943-12-01","1944-01-15",
-"de_tev|uss_charles_j_kimmel","de_tev","","USS","Charles J. Kimmel","Construction","Launched","1944-01-15","1944-01-15",
-"de_tev|uss_charles_j_kimmel","de_tev","","USS","Charles J. Kimmel","Fitting","___","1944-01-15","1944-04-01",
-"de_tev|uss_charles_j_kimmel","de_tev","","USS","Charles J. Kimmel","Fitting","Completed","1944-04-01","1944-04-01",
-"de_tev|uss_charles_j_kimmel","de_tev","","USS","Charles J. Kimmel","Active","___","1944-04-01","1947-01-15",
-"de_tev|uss_charles_j_kimmel","de_tev","","USS","Charles J. Kimmel","Reserve","___","1947-01-15","1968-06-01",
-"de_tev|uss_charles_j_kimmel","de_tev","","USS","Charles J. Kimmel","Reserve","Scrapped","1968-06-01","1968-06-01",
-"de_tev|uss_coates","de_tev","","USS","Coates","Construction","Laid Down","1943-11-01","1943-11-01",
-"de_tev|uss_coates","de_tev","","USS","Coates","Construction","___","1943-11-01","1943-12-09",
-"de_tev|uss_coates","de_tev","","USS","Coates","Construction","Launched","1943-12-09","1943-12-09",
-"de_tev|uss_coates","de_tev","","USS","Coates","Fitting","___","1943-12-09","1944-01-01",
-"de_tev|uss_coates","de_tev","","USS","Coates","Fitting","Completed","1944-01-01","1944-01-01",
-"de_tev|uss_coates","de_tev","","USS","Coates","Active","___","1944-01-01","1946-04-16",
-"de_tev|uss_coates","de_tev","","USS","Coates","Reserve","___","1946-04-16","1951-02-07",
-"de_tev|uss_coates","de_tev","","USS","Coates","Active","___","1951-02-07","1970-01-30",
-"de_tev|uss_coates","de_tev","","USS","Coates","Active","Scrapped","1970-01-30","1970-01-30",
-"de_tev|uss_daniel_a_joy","de_tev","","USS","Daniel A. Joy","Construction","Laid Down","1943-12-01","1943-12-01",
-"de_tev|uss_daniel_a_joy","de_tev","","USS","Daniel A. Joy","Construction","___","1943-12-01","1944-01-15",
-"de_tev|uss_daniel_a_joy","de_tev","","USS","Daniel A. Joy","Construction","Launched","1944-01-15","1944-01-15",
-"de_tev|uss_daniel_a_joy","de_tev","","USS","Daniel A. Joy","Fitting","___","1944-01-15","1944-04-01",
-"de_tev|uss_daniel_a_joy","de_tev","","USS","Daniel A. Joy","Fitting","Completed","1944-04-01","1944-04-01",
-"de_tev|uss_daniel_a_joy","de_tev","","USS","Daniel A. Joy","Active","___","1944-04-01","1965-05-01",
-"de_tev|uss_daniel_a_joy","de_tev","","USS","Daniel A. Joy","Active","Scrapped","1965-05-01","1965-05-01",
-"de_tev|uss_day","de_tev","","USS","Day","Construction","Laid Down","1943-07-01","1943-07-01",
-"de_tev|uss_day","de_tev","","USS","Day","Construction","___","1943-07-01","1943-10-14",
-"de_tev|uss_day","de_tev","","USS","Day","Construction","Launched","1943-10-14","1943-10-14",
-"de_tev|uss_day","de_tev","","USS","Day","Fitting","___","1943-10-14","1944-06-01",
-"de_tev|uss_day","de_tev","","USS","Day","Fitting","Completed","1944-06-01","1944-06-01",
-"de_tev|uss_day","de_tev","","USS","Day","Active","___","1944-06-01","1946-05-16",
-"de_tev|uss_day","de_tev","","USS","Day","Reserve","___","1946-05-16","1968-06-01",
-"de_tev|uss_day","de_tev","","USS","Day","Reserve","Scrapped","1968-06-01","1968-06-01",
-"de_tev|uss_delong","de_tev","","USS","DeLong","Construction","Laid Down","1943-10-01","1943-10-01",
-"de_tev|uss_delong","de_tev","","USS","DeLong","Construction","___","1943-10-01","1943-11-23",
-"de_tev|uss_delong","de_tev","","USS","DeLong","Construction","Launched","1943-11-23","1943-11-23",
-"de_tev|uss_delong","de_tev","","USS","DeLong","Fitting","___","1943-11-23","1943-12-01",
-"de_tev|uss_delong","de_tev","","USS","DeLong","Fitting","Completed","1943-12-01","1943-12-01",
-"de_tev|uss_delong","de_tev","","USS","DeLong","Active","___","1943-12-01","1946-05-01",
-"de_tev|uss_delong","de_tev","","USS","DeLong","Reserve","___","1946-05-01","1951-02-07",
-"de_tev|uss_delong","de_tev","","USS","DeLong","Active","___","1951-02-07","1969-08-08",
-"de_tev|uss_delong","de_tev","","USS","DeLong","Active","Scrapped","1969-08-08","1969-08-08",
-"de_tev|uss_eugene_e_elmore","de_tev","","USS","Eugene E. Elmore","Construction","Laid Down","1943-11-01","1943-11-01",
-"de_tev|uss_eugene_e_elmore","de_tev","","USS","Eugene E. Elmore","Construction","___","1943-11-01","1943-12-23",
-"de_tev|uss_eugene_e_elmore","de_tev","","USS","Eugene E. Elmore","Construction","Launched","1943-12-23","1943-12-23",
-"de_tev|uss_eugene_e_elmore","de_tev","","USS","Eugene E. Elmore","Fitting","___","1943-12-23","1944-02-01",
-"de_tev|uss_eugene_e_elmore","de_tev","","USS","Eugene E. Elmore","Fitting","Completed","1944-02-01","1944-02-01",
-"de_tev|uss_eugene_e_elmore","de_tev","","USS","Eugene E. Elmore","Active","___","1944-02-01","1946-05-31",
-"de_tev|uss_eugene_e_elmore","de_tev","","USS","Eugene E. Elmore","Reserve","___","1946-05-31","1968-06-01",
-"de_tev|uss_eugene_e_elmore","de_tev","","USS","Eugene E. Elmore","Reserve","Scrapped","1968-06-01","1968-06-01",
-"de_tev|uss_george_a_johnson","de_tev","","USS","George A. Johnson","Construction","Laid Down","1943-11-01","1943-11-01",
-"de_tev|uss_george_a_johnson","de_tev","","USS","George A. Johnson","Construction","___","1943-11-01","1944-01-12",
-"de_tev|uss_george_a_johnson","de_tev","","USS","George A. Johnson","Construction","Launched","1944-01-12","1944-01-12",
-"de_tev|uss_george_a_johnson","de_tev","","USS","George A. Johnson","Fitting","___","1944-01-12","1944-04-01",
-"de_tev|uss_george_a_johnson","de_tev","","USS","George A. Johnson","Fitting","Completed","1944-04-01","1944-04-01",
-"de_tev|uss_george_a_johnson","de_tev","","USS","George A. Johnson","Active","___","1944-04-01","1946-05-31",
-"de_tev|uss_george_a_johnson","de_tev","","USS","George A. Johnson","Training","___","1946-05-31","1957-09-01",
-"de_tev|uss_george_a_johnson","de_tev","","USS","George A. Johnson","Reserve","___","1957-09-01","1965-11-01",
-"de_tev|uss_george_a_johnson","de_tev","","USS","George A. Johnson","Reserve","Scrapped","1965-11-01","1965-11-01",
-"de_tev|uss_hodges","de_tev","","USS","Hodges","Construction","Laid Down","1943-09-01","1943-09-01",
-"de_tev|uss_hodges","de_tev","","USS","Hodges","Construction","___","1943-09-01","1943-12-09",
-"de_tev|uss_hodges","de_tev","","USS","Hodges","Construction","Launched","1943-12-09","1943-12-09",
-"de_tev|uss_hodges","de_tev","","USS","Hodges","Fitting","___","1943-12-09","1944-05-01",
-"de_tev|uss_hodges","de_tev","","USS","Hodges","Fitting","Completed","1944-05-01","1944-05-01",
-"de_tev|uss_hodges","de_tev","","USS","Hodges","Active","___","1944-05-01","1946-06-22",
-"de_tev|uss_hodges","de_tev","","USS","Hodges","Reserve","___","1946-06-22","1972-12-01",
-"de_tev|uss_hodges","de_tev","","USS","Hodges","Reserve","Scrapped","1972-12-01","1972-12-01",
-"de_tev|uss_holt","de_tev","","USS","Holt","Construction","Laid Down","1943-11-01","1943-11-01",
-"de_tev|uss_holt","de_tev","","USS","Holt","Construction","___","1943-11-01","1944-02-15",
-"de_tev|uss_holt","de_tev","","USS","Holt","Construction","Launched","1944-02-15","1944-02-15",
-"de_tev|uss_holt","de_tev","","USS","Holt","Fitting","___","1944-02-15","1944-06-01",
-"de_tev|uss_holt","de_tev","","USS","Holt","Fitting","Completed","1944-06-01","1944-06-01",
-"de_tev|uss_holt","de_tev","","USS","Holt","Active","___","1944-06-01","1946-07-02",
-"de_tev|uss_holt","de_tev","","USS","Holt","Reserve","___","1946-07-02","1963-06-01",
-"de_tev|uss_holt","de_tev","","USS","Holt","Reserve","Sold","1963-06-01","1963-06-01",
-"de_tev|uss_holt","ff_chungnam","","ROKS","Chungnam","Reserve","Bought","1963-06-19","1963-06-19",
-"de_tev|uss_holt","ff_chungnam","","ROKS","Chungnam","Active","___","1963-06-19","1984-01-01",
-"de_tev|uss_holt","ff_chungnam","","ROKS","Chungnam","Active","Scrapped","1984-01-01","1984-01-01",
-"de_tev|uss_jobb","de_tev","","USS","Jobb","Construction","Laid Down","1943-12-01","1943-12-01",
-"de_tev|uss_jobb","de_tev","","USS","Jobb","Construction","___","1943-12-01","1944-03-04",
-"de_tev|uss_jobb","de_tev","","USS","Jobb","Construction","Launched","1944-03-04","1944-03-04",
-"de_tev|uss_jobb","de_tev","","USS","Jobb","Fitting","___","1944-03-04","1944-07-01",
-"de_tev|uss_jobb","de_tev","","USS","Jobb","Fitting","Completed","1944-07-01","1944-07-01",
-"de_tev|uss_jobb","de_tev","","USS","Jobb","Active","___","1944-07-01","1946-05-31",
-"de_tev|uss_jobb","de_tev","","USS","Jobb","Reserve","___","1946-05-31","1969-11-01",
-"de_tev|uss_jobb","de_tev","","USS","Jobb","Reserve","Scrapped","1969-11-01","1969-11-01",
-"de_tev|uss_leslie_l_b_knox","de_tev","","USS","Leslie L. B. Knox","Construction","Laid Down","1943-11-01","1943-11-01",
-"de_tev|uss_leslie_l_b_knox","de_tev","","USS","Leslie L. B. Knox","Construction","___","1943-11-01","1944-01-08",
-"de_tev|uss_leslie_l_b_knox","de_tev","","USS","Leslie L. B. Knox","Construction","Launched","1944-01-08","1944-01-08",
-"de_tev|uss_leslie_l_b_knox","de_tev","","USS","Leslie L. B. Knox","Fitting","___","1944-01-08","1944-03-01",
-"de_tev|uss_leslie_l_b_knox","de_tev","","USS","Leslie L. B. Knox","Fitting","Completed","1944-03-01","1944-03-01",
-"de_tev|uss_leslie_l_b_knox","de_tev","","USS","Leslie L. B. Knox","Active","___","1944-03-01","1946-06-15",
-"de_tev|uss_leslie_l_b_knox","de_tev","","USS","Leslie L. B. Knox","Reserve","___","1946-06-15","1972-01-01",
-"de_tev|uss_leslie_l_b_knox","de_tev","","USS","Leslie L. B. Knox","Reserve","Scrapped","1972-01-01","1972-01-01",
-"de_tev|uss_lough","de_tev","","USS","Lough","Construction","Laid Down","1943-12-01","1943-12-01",
-"de_tev|uss_lough","de_tev","","USS","Lough","Construction","___","1943-12-01","1944-01-22",
-"de_tev|uss_lough","de_tev","","USS","Lough","Construction","Launched","1944-01-22","1944-01-22",
-"de_tev|uss_lough","de_tev","","USS","Lough","Fitting","___","1944-01-22","1944-05-01",
-"de_tev|uss_lough","de_tev","","USS","Lough","Fitting","Completed","1944-05-01","1944-05-01",
-"de_tev|uss_lough","de_tev","","USS","Lough","Active","___","1944-05-01","1946-06-24",
-"de_tev|uss_lough","de_tev","","USS","Lough","Reserve","___","1946-06-24","1969-11-01",
-"de_tev|uss_lough","de_tev","","USS","Lough","Reserve","Scrapped","1969-11-01","1969-11-01",
-"de_tev|uss_mcnulty","de_tev","","USS","McNulty","Construction","Laid Down","1943-11-01","1943-11-01",
-"de_tev|uss_mcnulty","de_tev","","USS","McNulty","Construction","___","1943-11-01","1944-01-08",
-"de_tev|uss_mcnulty","de_tev","","USS","McNulty","Construction","Launched","1944-01-08","1944-01-08",
-"de_tev|uss_mcnulty","de_tev","","USS","McNulty","Fitting","___","1944-01-08","1944-03-01",
-"de_tev|uss_mcnulty","de_tev","","USS","McNulty","Fitting","Completed","1944-03-01","1944-03-01",
-"de_tev|uss_mcnulty","de_tev","","USS","McNulty","Active","___","1944-03-01","1946-07-02",
-"de_tev|uss_mcnulty","de_tev","","USS","McNulty","Reserve","___","1946-07-02","1972-03-01",
-"de_tev|uss_mcnulty","de_tev","","USS","McNulty","Reserve","Scrapped","1972-03-01","1972-03-01",
-"de_tev|uss_metivier","de_tev","","USS","Metivier","Construction","Laid Down","1943-11-01","1943-11-01",
-"de_tev|uss_metivier","de_tev","","USS","Metivier","Construction","___","1943-11-01","1944-01-12",
-"de_tev|uss_metivier","de_tev","","USS","Metivier","Construction","Launched","1944-01-12","1944-01-12",
-"de_tev|uss_metivier","de_tev","","USS","Metivier","Fitting","___","1944-01-12","1944-04-01",
-"de_tev|uss_metivier","de_tev","","USS","Metivier","Fitting","Completed","1944-04-01","1944-04-01",
-"de_tev|uss_metivier","de_tev","","USS","Metivier","Active","___","1944-04-01","1946-06-01",
-"de_tev|uss_metivier","de_tev","","USS","Metivier","Reserve","___","1946-06-01","1968-06-01",
-"de_tev|uss_metivier","de_tev","","USS","Metivier","Reserve","Scrapped","1968-06-01","1968-06-01",
-"de_tev|uss_parle","de_tev","","USS","Parle","Construction","Laid Down","1944-01-01","1944-01-01",
-"de_tev|uss_parle","de_tev","","USS","Parle","Construction","___","1944-01-01","1944-03-25",
-"de_tev|uss_parle","de_tev","","USS","Parle","Construction","Launched","1944-03-25","1944-03-25",
-"de_tev|uss_parle","de_tev","","USS","Parle","Fitting","___","1944-03-25","1944-07-01",
-"de_tev|uss_parle","de_tev","","USS","Parle","Fitting","Completed","1944-07-01","1944-07-01",
-"de_tev|uss_parle","de_tev","","USS","Parle","Active","___","1944-07-01","1946-07-10",
-"de_tev|uss_parle","de_tev","","USS","Parle","Reserve","___","1946-07-10","1951-03-02",
-"de_tev|uss_parle","de_tev","","USS","Parle","Active","___","1951-03-02","1970-07-01",
-"de_tev|uss_parle","de_tev","","USS","Parle","Active","Scrapped","1970-07-01","1970-07-01",
-"de_tev|uss_peiffer","de_tev","","USS","Peiffer","Construction","Laid Down","1943-12-01","1943-12-01",
-"de_tev|uss_peiffer","de_tev","","USS","Peiffer","Construction","___","1943-12-01","1944-01-26",
-"de_tev|uss_peiffer","de_tev","","USS","Peiffer","Construction","Launched","1944-01-26","1944-01-26",
-"de_tev|uss_peiffer","de_tev","","USS","Peiffer","Fitting","___","1944-01-26","1944-06-01",
-"de_tev|uss_peiffer","de_tev","","USS","Peiffer","Fitting","Completed","1944-06-01","1944-06-01",
-"de_tev|uss_peiffer","de_tev","","USS","Peiffer","Active","___","1944-06-01","1946-06-01",
-"de_tev|uss_peiffer","de_tev","","USS","Peiffer","Reserve","___","1946-06-01","1966-12-01",
-"de_tev|uss_peiffer","de_tev","","USS","Peiffer","Reserve","Scrapped","1966-12-01","1966-12-01",
-"de_tev|uss_riley","de_tev","","USS","Riley","Construction","Laid Down","1943-10-01","1943-10-01",
-"de_tev|uss_riley","de_tev","","USS","Riley","Construction","___","1943-10-01","1943-12-29",
-"de_tev|uss_riley","de_tev","","USS","Riley","Construction","Launched","1943-12-29","1943-12-29",
-"de_tev|uss_riley","de_tev","","USS","Riley","Fitting","___","1943-12-29","1944-03-01",
-"de_tev|uss_riley","de_tev","","USS","Riley","Fitting","Completed","1944-03-01","1944-03-01",
-"de_tev|uss_riley","de_tev","","USS","Riley","Active","___","1944-03-01","1947-01-15",
-"de_tev|uss_riley","de_tev","","USS","Riley","Reserve","___","1947-01-15","1968-07-01",
-"de_tev|uss_riley","de_tev","","USS","Riley","Reserve","Sold","1968-07-01","1968-07-01",
-"de_tev|uss_riley","ff_tai_yuan","","ROCS","Tai Yuan","Reserve","Bought","1968-07-10","1968-07-10",
-"de_tev|uss_riley","ff_tai_yuan","","ROCS","Tai Yuan","Active","___","1968-07-10","1997-01-01",
-"de_tev|uss_riley","ff_tai_yuan","","ROCS","Tai Yuan","Active","Scrapped","1997-01-01","1997-01-01",
-"de_tev|uss_rudderow","de_tev","","USS","Rudderow","Construction","Laid Down","1943-07-01","1943-07-01",
-"de_tev|uss_rudderow","de_tev","","USS","Rudderow","Construction","___","1943-07-01","1943-10-14",
-"de_tev|uss_rudderow","de_tev","","USS","Rudderow","Construction","Launched","1943-10-14","1943-10-14",
-"de_tev|uss_rudderow","de_tev","","USS","Rudderow","Fitting","___","1943-10-14","1944-05-01",
-"de_tev|uss_rudderow","de_tev","","USS","Rudderow","Fitting","Completed","1944-05-01","1944-05-01",
-"de_tev|uss_rudderow","de_tev","","USS","Rudderow","Active","___","1944-05-01","1947-01-15",
-"de_tev|uss_rudderow","de_tev","","USS","Rudderow","Reserve","___","1947-01-15","1969-11-01",
-"de_tev|uss_rudderow","de_tev","","USS","Rudderow","Reserve","Scrapped","1969-11-01","1969-11-01",
-"de_tev|uss_thomas_f_nickel","de_tev","","USS","Thomas F. Nickel","Construction","Laid Down","1943-12-01","1943-12-01",
-"de_tev|uss_thomas_f_nickel","de_tev","","USS","Thomas F. Nickel","Construction","___","1943-12-01","1944-01-22",
-"de_tev|uss_thomas_f_nickel","de_tev","","USS","Thomas F. Nickel","Construction","Launched","1944-01-22","1944-01-22",
-"de_tev|uss_thomas_f_nickel","de_tev","","USS","Thomas F. Nickel","Fitting","___","1944-01-22","1944-06-01",
-"de_tev|uss_thomas_f_nickel","de_tev","","USS","Thomas F. Nickel","Fitting","Completed","1944-06-01","1944-06-01",
-"de_tev|uss_thomas_f_nickel","de_tev","","USS","Thomas F. Nickel","Active","___","1944-06-01","1946-05-31",
-"de_tev|uss_thomas_f_nickel","de_tev","","USS","Thomas F. Nickel","Reserve","___","1946-05-31","1948-07-08",
-"de_tev|uss_thomas_f_nickel","de_tev","","USS","Thomas F. Nickel","Training","___","1948-07-08","1958-02-26",
-"de_tev|uss_thomas_f_nickel","de_tev","","USS","Thomas F. Nickel","Reserve","___","1958-02-26","1972-12-01",
-"de_tev|uss_thomas_f_nickel","de_tev","","USS","Thomas F. Nickel","Reserve","Scrapped","1972-12-01","1972-12-01",
-"de_tev|uss_tinsman","de_tev","","USS","Tinsman","Construction","Laid Down","1943-12-01","1943-12-01",
-"de_tev|uss_tinsman","de_tev","","USS","Tinsman","Construction","___","1943-12-01","1944-01-29",
-"de_tev|uss_tinsman","de_tev","","USS","Tinsman","Construction","Launched","1944-01-29","1944-01-29",
-"de_tev|uss_tinsman","de_tev","","USS","Tinsman","Fitting","___","1944-01-29","1944-06-01",
-"de_tev|uss_tinsman","de_tev","","USS","Tinsman","Fitting","Completed","1944-06-01","1944-06-01",
-"de_tev|uss_tinsman","de_tev","","USS","Tinsman","Active","___","1944-06-01","1946-05-11",
-"de_tev|uss_tinsman","de_tev","","USS","Tinsman","Reserve","___","1946-05-11","1969-11-01",
-"de_tev|uss_tinsman","de_tev","","USS","Tinsman","Reserve","Scrapped","1969-11-01","1969-11-01",
+"de_tev|uss_arthur_l_bristol","de_tev","de_tev","USS","Arthur L. Bristol","Construction","Laid Down","1943-12-01","1943-12-01","nsy_charleston_navy_shipyard"
+"de_tev|uss_arthur_l_bristol","de_tev","de_tev","USS","Arthur L. Bristol","Construction","___","1943-12-01","1944-02-19","nsy_charleston_navy_shipyard"
+"de_tev|uss_arthur_l_bristol","de_tev","de_tev","USS","Arthur L. Bristol","Construction","Launched","1944-02-19","1944-02-19","nsy_charleston_navy_shipyard"
+"de_tev|uss_arthur_l_bristol","de_tev","de_tev","USS","Arthur L. Bristol","Fitting","___","1944-02-19","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_arthur_l_bristol","apd_crosley_1944","apd_crosley_1944","USS","Arthur L. Bristol","Fitting","Converted","1944-07-17","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_arthur_l_bristol","apd_crosley_1944","apd_crosley_1944","USS","Arthur L. Bristol","Fitting","___","1944-07-17","1945-06-25","nsy_charleston_navy_shipyard"
+"de_tev|uss_arthur_l_bristol","apd_crosley_1944","apd_crosley_1944","USS","Arthur L. Bristol","Fitting","Completed","1945-06-25","1945-06-25","nsy_charleston_navy_shipyard"
+"de_tev|uss_arthur_l_bristol","apd_crosley_1944","apd_crosley_1944","USS","Arthur L. Bristol","Active","___","1945-06-25","1946-04-29",
+"de_tev|uss_arthur_l_bristol","apd_crosley_1944","apd_crosley_1944","USS","Arthur L. Bristol","Reserve","___","1946-04-29","1964-06-01",
+"de_tev|uss_arthur_l_bristol","apd_crosley_1944","apd_crosley_1944","USS","Arthur L. Bristol","Reserve","Scrapped","1964-06-01","1964-06-01",
+"de_tev|uss_balduck","de_tev","de_tev","USS","Balduck","Construction","Laid Down","1944-06-17","1944-06-17","sy_defoe_shipbuilding"
+"de_tev|uss_balduck","de_tev","de_tev","USS","Balduck","Construction","___","1944-06-17","1944-10-27","sy_defoe_shipbuilding"
+"de_tev|uss_balduck","de_tev","de_tev","USS","Balduck","Construction","Launched","1944-10-27","1944-10-27","sy_defoe_shipbuilding"
+"de_tev|uss_balduck","de_tev","de_tev","USS","Balduck","Fitting","___","1944-10-27","1944-11-01","sy_defoe_shipbuilding"
+"de_tev|uss_balduck","apd_crosley_1944","apd_crosley_1944","USS","Balduck","Fitting","Converted","1944-11-01","1944-11-01","sy_defoe_shipbuilding"
+"de_tev|uss_balduck","apd_crosley_1944","apd_crosley_1944","USS","Balduck","Fitting","___","1944-11-01","1945-04-21","sy_defoe_shipbuilding"
+"de_tev|uss_balduck","apd_crosley_1944","apd_crosley_1944","USS","Balduck","Fitting","___","1945-04-21","1945-05-07","sy_todd_new_orleans"
+"de_tev|uss_balduck","apd_crosley_1944","apd_crosley_1944","USS","Balduck","Fitting","Completed","1945-05-07","1945-05-07","sy_todd_new_orleans"
+"de_tev|uss_balduck","apd_crosley_1944","apd_crosley_1944","USS","Balduck","Active","___","1945-05-07","1946-05-31",
+"de_tev|uss_balduck","apd_crosley_1944","apd_crosley_1944","USS","Balduck","Reserve","Refit","1946-05-31","1953-11-05",
+"de_tev|uss_balduck","apd_crosley_1944","apd_crosley_1944|1953","USS","Balduck","Active","___","1953-11-05","1958-02-28",
+"de_tev|uss_balduck","apd_crosley_1944","apd_crosley_1944|1953","USS","Balduck","Reserve","___","1958-02-28","1975-07-15",
+"de_tev|uss_balduck","apd_crosley_1944","apd_crosley_1944|1953","USS","Balduck","Reserve","Scrapped","1975-07-15","1975-07-15",
+"de_tev|uss_begor","de_tev","de_tev","USS","Begor","Construction","Laid Down","1944-03-06","1944-03-06","sy_defoe_shipbuilding"
+"de_tev|uss_begor","de_tev","de_tev","USS","Begor","Construction","___","1944-03-06","1944-05-25","sy_defoe_shipbuilding"
+"de_tev|uss_begor","de_tev","de_tev","USS","Begor","Construction","Launched","1944-05-25","1944-05-25","sy_defoe_shipbuilding"
+"de_tev|uss_begor","de_tev","de_tev","USS","Begor","Fitting","___","1944-05-25","1944-07-17","sy_defoe_shipbuilding"
+"de_tev|uss_begor","apd_crosley_1944","apd_crosley_1944","USS","Begor","Fitting","Converted","1944-07-17","1944-07-17","sy_defoe_shipbuilding"
+"de_tev|uss_begor","apd_crosley_1944","apd_crosley_1944","USS","Begor","Fitting","___","1944-07-17","1945-03-01","sy_defoe_shipbuilding"
+"de_tev|uss_begor","apd_crosley_1944","apd_crosley_1944","USS","Begor","Fitting","___","1945-03-01","1945-03-14","sy_todd_new_orleans"
+"de_tev|uss_begor","apd_crosley_1944","apd_crosley_1944","USS","Begor","Fitting","Completed","1945-03-14","1945-03-14","sy_todd_new_orleans"
+"de_tev|uss_begor","apd_crosley_1944","apd_crosley_1944","USS","Begor","Active","Refit","1945-03-14","1950-01-01",
+"de_tev|uss_begor","apd_crosley_1944","apd_crosley_1944|1951","USS","Begor","Active","___","1950-01-01","1959-07-20",
+"de_tev|uss_begor","apd_crosley_1944","apd_crosley_1944|1951","USS","Begor","Reserve","Refit","1959-07-20","1961-11-20",
+"de_tev|uss_begor","apd_crosley_1944","apd_crosley_1944|1960","USS","Begor","Active","___","1961-11-20","1962-07-13",
+"de_tev|uss_begor","apd_crosley_1944","apd_crosley_1944|1960","USS","Begor","Reserve","___","1962-07-13","1975-05-15",
+"de_tev|uss_begor","apd_crosley_1944","apd_crosley_1944|1960","USS","Begor","Reserve","Scrapped","1975-05-15","1975-05-15",
+"de_tev|uss_belet","de_tev","de_tev","USS","Belet","Construction","Laid Down","1944-01-26","1944-01-26","sy_bethlehem_hingham"
+"de_tev|uss_belet","de_tev","de_tev","USS","Belet","Construction","___","1944-01-26","1944-03-03","sy_bethlehem_hingham"
+"de_tev|uss_belet","de_tev","de_tev","USS","Belet","Construction","Launched","1944-03-03","1944-03-03","sy_bethlehem_hingham"
+"de_tev|uss_belet","de_tev","de_tev","USS","Belet","Fitting","___","1944-03-03","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_belet","apd_crosley_1944","apd_crosley_1944","USS","Belet","Fitting","Converted","1944-07-17","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_belet","apd_crosley_1944","apd_crosley_1944","USS","Belet","Fitting","___","1944-07-17","1945-06-15","sy_bethlehem_hingham"
+"de_tev|uss_belet","apd_crosley_1944","apd_crosley_1944","USS","Belet","Fitting","Completed","1945-06-15","1945-06-15","sy_bethlehem_hingham"
+"de_tev|uss_belet","apd_crosley_1944","apd_crosley_1944","USS","Belet","Active","___","1945-06-15","1946-05-22",
+"de_tev|uss_belet","apd_crosley_1944","apd_crosley_1944","USS","Belet","Reserve","___","1946-05-22","1963-12-12",
+"de_tev|uss_belet","apd_crosley_1944","apd_crosley_1944","USS","Belet","Reserve","Sold","1963-12-12","1963-12-12",
+"de_tev|uss_belet","apd_california_1963","apd_california_1963","ARM","California","Reserve","Bought","1963-12-12","1963-12-12",
+"de_tev|uss_belet","apd_california_1963","apd_california_1963","ARM","California","Active","___","1963-12-12","1972-01-16",
+"de_tev|uss_belet","apd_california_1963","apd_california_1963","ARM","California","Active","Sunk","1972-01-16","1972-01-16",
+"de_tev|uss_beverly_w_reid","de_tev","de_tev","USS","Beverly W. Reid","Construction","Laid Down","1944-01-05","1944-01-05","sy_dravo_pittsburgh"
+"de_tev|uss_beverly_w_reid","de_tev","de_tev","USS","Beverly W. Reid","Construction","___","1944-01-05","1944-03-04","sy_dravo_pittsburgh"
+"de_tev|uss_beverly_w_reid","de_tev","de_tev","USS","Beverly W. Reid","Construction","Launched","1944-03-04","1944-03-04","sy_dravo_pittsburgh"
+"de_tev|uss_beverly_w_reid","de_tev","de_tev","USS","Beverly W. Reid","Fitting","___","1944-03-04","1944-07-17","sy_consolidated_orange"
+"de_tev|uss_beverly_w_reid","apd_crosley_1944","apd_crosley_1944","USS","Beverly W. Reid","Fitting","Converted","1944-07-17","1944-07-17","sy_consolidated_orange"
+"de_tev|uss_beverly_w_reid","apd_crosley_1944","apd_crosley_1944","USS","Beverly W. Reid","Fitting","___","1944-07-17","1945-06-25","sy_consolidated_orange"
+"de_tev|uss_beverly_w_reid","apd_crosley_1944","apd_crosley_1944","USS","Beverly W. Reid","Fitting","Completed","1945-06-25","1945-06-25","sy_consolidated_orange"
+"de_tev|uss_beverly_w_reid","apd_crosley_1944","apd_crosley_1944","USS","Beverly W. Reid","Active","___","1945-06-25","1947-05-05",
+"de_tev|uss_beverly_w_reid","apd_crosley_1944","apd_crosley_1944","USS","Beverly W. Reid","Reserve","Refit","1947-05-05","1967-03-18",
+"de_tev|uss_beverly_w_reid","apd_crosley_1944","apd_crosley_1944|1967","USS","Beverly W. Reid","Active","___","1967-03-18","1969-11-14",
+"de_tev|uss_beverly_w_reid","apd_crosley_1944","apd_crosley_1944|1967","USS","Beverly W. Reid","Reserve","___","1969-11-14","1974-09-15",
+"de_tev|uss_beverly_w_reid","apd_crosley_1944","apd_crosley_1944|1967","USS","Beverly W. Reid","Reserve","Scrapped","1974-09-15","1974-09-15",
+"de_tev|uss_bray","de_tev","de_tev","USS","Bray","Construction","Laid Down","1944-01-01","1944-01-01","sy_defoe_shipbuilding"
+"de_tev|uss_bray","de_tev","de_tev","USS","Bray","Construction","___","1944-01-01","1944-04-15","sy_defoe_shipbuilding"
+"de_tev|uss_bray","de_tev","de_tev","USS","Bray","Construction","Launched","1944-04-15","1944-04-15","sy_defoe_shipbuilding"
+"de_tev|uss_bray","de_tev","de_tev","USS","Bray","Fitting","___","1944-04-15","1944-08-15","sy_defoe_shipbuilding"
+"de_tev|uss_bray","de_tev","de_tev","USS","Bray","Fitting","___","1944-08-15","1944-09-04","sy_todd_new_orleans"
+"de_tev|uss_bray","de_tev","de_tev","USS","Bray","Fitting","Completed","1944-09-04","1944-09-04","sy_todd_new_orleans"
+"de_tev|uss_bray","de_tev","de_tev","USS","Bray","Active","___","1944-09-04","1945-07-15",
+"de_tev|uss_bray","apd_crosley_1944","apd_crosley_1944","USS","Bray","Active","Converted","1945-07-15","1945-07-15","nsy_charleston_navy_shipyard"
+"de_tev|uss_bray","apd_crosley_1944","apd_crosley_1944","USS","Bray","Refit","___","1945-07-15","1945-09-18","nsy_charleston_navy_shipyard"
+"de_tev|uss_bray","apd_crosley_1944","apd_crosley_1944","USS","Bray","Active","___","1945-09-18","1946-05-10",
+"de_tev|uss_bray","apd_crosley_1944","apd_crosley_1944","USS","Bray","Reserve","___","1946-05-10","1960-06-01",
+"de_tev|uss_bray","apd_crosley_1944","apd_crosley_1944","USS","Bray","Reserve","Scrapped","1960-06-01","1960-06-01",
+"de_tev|uss_brock","de_tev","de_tev","USS","Brock","Construction","Laid Down","1943-10-27","1943-10-27","nsy_charleston_navy_shipyard"
+"de_tev|uss_brock","de_tev","de_tev","USS","Brock","Construction","___","1943-10-27","1944-01-20","nsy_charleston_navy_shipyard"
+"de_tev|uss_brock","de_tev","de_tev","USS","Brock","Construction","Launched","1944-01-20","1944-01-20","nsy_charleston_navy_shipyard"
+"de_tev|uss_brock","de_tev","de_tev","USS","Brock","Fitting","___","1944-01-20","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_brock","apd_crosley_1944","apd_crosley_1944","USS","Brock","Fitting","Converted","1944-07-17","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_brock","apd_crosley_1944","apd_crosley_1944","USS","Brock","Fitting","___","1944-07-17","1945-02-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_brock","apd_crosley_1944","apd_crosley_1944","USS","Brock","Fitting","Completed","1945-02-09","1945-02-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_brock","apd_crosley_1944","apd_crosley_1944","USS","Brock","Active","___","1945-02-09","1947-05-05",
+"de_tev|uss_brock","apd_crosley_1944","apd_crosley_1944","USS","Brock","Reserve","___","1947-05-05","1960-06-01",
+"de_tev|uss_brock","apd_crosley_1944","apd_crosley_1944","USS","Brock","Reserve","Sold","1960-06-01","1960-06-01",
+"de_tev|uss_burdo","de_tev","de_tev","USS","Burdo","Construction","Laid Down","1944-07-24","1944-07-24","sy_defoe_shipbuilding"
+"de_tev|uss_burdo","de_tev","de_tev","USS","Burdo","Construction","___","1944-07-24","1944-11-25","sy_defoe_shipbuilding"
+"de_tev|uss_burdo","de_tev","de_tev","USS","Burdo","Construction","Launched","1944-11-25","1944-11-25","sy_defoe_shipbuilding"
+"de_tev|uss_burdo","de_tev","de_tev","USS","Burdo","Fitting","___","1944-11-25","1944-12-01","sy_defoe_shipbuilding"
+"de_tev|uss_burdo","apd_crosley_1944","apd_crosley_1944","USS","Burdo","Fitting","Converted","1944-12-01","1944-12-01","sy_defoe_shipbuilding"
+"de_tev|uss_burdo","apd_crosley_1944","apd_crosley_1944","USS","Burdo","Fitting","___","1944-12-01","1945-05-15","sy_defoe_shipbuilding"
+"de_tev|uss_burdo","apd_crosley_1944","apd_crosley_1944","USS","Burdo","Fitting","___","1945-05-15","1945-06-02","sy_todd_new_orleans"
+"de_tev|uss_burdo","apd_crosley_1944","apd_crosley_1944","USS","Burdo","Fitting","Completed","1945-06-02","1945-06-02","sy_todd_new_orleans"
+"de_tev|uss_burdo","apd_crosley_1944","apd_crosley_1944","USS","Burdo","Active","Refit","1945-06-02","1951-01-01",
+"de_tev|uss_burdo","apd_crosley_1944","apd_crosley_1944|1951_alt","USS","Burdo","Active","Refit","1951-01-01","1955-01-01",
+"de_tev|uss_burdo","apd_crosley_1944","apd_crosley_1944|1951","USS","Burdo","Active","___","1955-01-01","1958-02-28",
+"de_tev|uss_burdo","apd_crosley_1944","apd_crosley_1944|1951","USS","Burdo","Reserve","___","1958-02-28","1966-04-01",
+"de_tev|uss_burdo","apd_crosley_1944","apd_crosley_1944|1951","USS","Burdo","Reserve","Scrapped","1966-04-01","1966-04-01",
+"de_tev|uss_carpellotti","de_tev","de_tev","USS","Carpellotti","Construction","Laid Down","1944-10-31","1944-10-31","sy_defoe_shipbuilding"
+"de_tev|uss_carpellotti","de_tev","de_tev","USS","Carpellotti","Construction","___","1944-10-31","1944-11-01","sy_defoe_shipbuilding"
+"de_tev|uss_carpellotti","apd_crosley_1944","apd_crosley_1944","USS","Carpellotti","Construction","Converted","1944-11-01","1944-11-01","sy_defoe_shipbuilding"
+"de_tev|uss_carpellotti","apd_crosley_1944","apd_crosley_1944","USS","Carpellotti","Construction","___","1944-11-01","1945-03-10","sy_defoe_shipbuilding"
+"de_tev|uss_carpellotti","apd_crosley_1944","apd_crosley_1944","USS","Carpellotti","Construction","Launched","1945-03-10","1945-03-10","sy_defoe_shipbuilding"
+"de_tev|uss_carpellotti","apd_crosley_1944","apd_crosley_1944","USS","Carpellotti","Fitting","___","1945-03-10","1945-07-15","sy_defoe_shipbuilding"
+"de_tev|uss_carpellotti","apd_crosley_1944","apd_crosley_1944","USS","Carpellotti","Fitting","___","1945-07-15","1945-07-30","sy_todd_new_orleans"
+"de_tev|uss_carpellotti","apd_crosley_1944","apd_crosley_1944","USS","Carpellotti","Fitting","Completed","1945-07-30","1945-07-30","sy_todd_new_orleans"
+"de_tev|uss_carpellotti","apd_crosley_1944","apd_crosley_1944","USS","Carpellotti","Active","Refit","1945-07-30","1947-01-01",
+"de_tev|uss_carpellotti","apd_crosley_1944","apd_crosley_1944|1951_alt","USS","Carpellotti","Active","Refit","1947-01-01","1953-01-01",
+"de_tev|uss_carpellotti","apd_crosley_1944","apd_crosley_1944|1951","USS","Carpellotti","Active","___","1953-01-01","1958-04-21",
+"de_tev|uss_carpellotti","apd_crosley_1944","apd_crosley_1944|1951","USS","Carpellotti","Reserve","___","1958-04-21","1959-12-01",
+"de_tev|uss_carpellotti","apd_crosley_1944","apd_crosley_1944|1951","USS","Carpellotti","Reserve","Scrapped","1959-12-01","1959-12-01",
+"de_tev|uss_chaffee","de_tev","de_tev","USS","Chaffee","Construction","Laid Down","1943-08-26","1943-08-26","nsy_charleston_navy_shipyard"
+"de_tev|uss_chaffee","de_tev","de_tev","USS","Chaffee","Construction","___","1943-08-26","1943-11-27","nsy_charleston_navy_shipyard"
+"de_tev|uss_chaffee","de_tev","de_tev","USS","Chaffee","Construction","Launched","1943-11-27","1943-11-27","nsy_charleston_navy_shipyard"
+"de_tev|uss_chaffee","de_tev","de_tev","USS","Chaffee","Fitting","___","1943-11-27","1944-05-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_chaffee","de_tev","de_tev","USS","Chaffee","Fitting","Completed","1944-05-09","1944-05-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_chaffee","de_tev","de_tev","USS","Chaffee","Active","___","1944-05-09","1946-04-15",
+"de_tev|uss_chaffee","de_tev","de_tev","USS","Chaffee","Reserve","___","1946-04-15","1946-08-01",
+"de_tev|uss_chaffee","de_tev","de_tev","USS","Chaffee","Reserve","Scrapped","1946-08-01","1946-08-01",
+"de_tev|uss_charles_j_kimmel","de_tev","de_tev","USS","Charles J. Kimmel","Construction","Laid Down","1943-12-01","1943-12-01","sy_bethlehem_hingham"
+"de_tev|uss_charles_j_kimmel","de_tev","de_tev","USS","Charles J. Kimmel","Construction","___","1943-12-01","1944-01-15","sy_bethlehem_hingham"
+"de_tev|uss_charles_j_kimmel","de_tev","de_tev","USS","Charles J. Kimmel","Construction","Launched","1944-01-15","1944-01-15","sy_bethlehem_hingham"
+"de_tev|uss_charles_j_kimmel","de_tev","de_tev","USS","Charles J. Kimmel","Fitting","___","1944-01-15","1944-04-20","sy_bethlehem_hingham"
+"de_tev|uss_charles_j_kimmel","de_tev","de_tev","USS","Charles J. Kimmel","Fitting","Completed","1944-04-20","1944-04-20","sy_bethlehem_hingham"
+"de_tev|uss_charles_j_kimmel","de_tev","de_tev","USS","Charles J. Kimmel","Active","___","1944-04-20","1947-01-15",
+"de_tev|uss_charles_j_kimmel","de_tev","de_tev","USS","Charles J. Kimmel","Reserve","___","1947-01-15","1968-06-01",
+"de_tev|uss_charles_j_kimmel","de_tev","de_tev","USS","Charles J. Kimmel","Reserve","Scrapped","1968-06-01","1968-06-01",
+"de_tev|uss_cavallaro","de_tev","de_tev","USS","Cavallaro","Construction","Laid Down","1944-03-26","1944-03-26","sy_defoe_shipbuilding"
+"de_tev|uss_cavallaro","de_tev","de_tev","USS","Cavallaro","Construction","___","1944-03-26","1944-06-15","sy_defoe_shipbuilding"
+"de_tev|uss_cavallaro","de_tev","de_tev","USS","Cavallaro","Construction","Launched","1944-06-15","1944-06-15","sy_defoe_shipbuilding"
+"de_tev|uss_cavallaro","de_tev","de_tev","USS","Cavallaro","Fitting","___","1944-06-15","1944-07-17","sy_defoe_shipbuilding"
+"de_tev|uss_cavallaro","apd_crosley_1944","apd_crosley_1944","USS","Cavallaro","Fitting","Converted","1944-07-17","1944-07-17","sy_defoe_shipbuilding"
+"de_tev|uss_cavallaro","apd_crosley_1944","apd_crosley_1944","USS","Cavallaro","Fitting","___","1944-07-17","1945-03-01","sy_defoe_shipbuilding"
+"de_tev|uss_cavallaro","apd_crosley_1944","apd_crosley_1944","USS","Cavallaro","Fitting","___","1945-03-01","1945-03-13","sy_todd_new_orleans"
+"de_tev|uss_cavallaro","apd_crosley_1944","apd_crosley_1944","USS","Cavallaro","Fitting","Completed","1945-03-13","1945-03-13","sy_todd_new_orleans"
+"de_tev|uss_cavallaro","apd_crosley_1944","apd_crosley_1944","USS","Cavallaro","Active","___","1945-03-13","1946-05-17",
+"de_tev|uss_cavallaro","apd_crosley_1944","apd_crosley_1944","USS","Cavallaro","Reserve","Refit","1946-05-17","1953-09-04",
+"de_tev|uss_cavallaro","apd_crosley_1944","apd_crosley_1944|1951","USS","Cavallaro","Active","___","1953-09-04","1959-10-15",
+"de_tev|uss_cavallaro","apd_crosley_1944","apd_crosley_1944|1951","USS","Cavallaro","Active","Sold","1959-10-15","1959-10-15",
+"de_tev|uss_cavallaro","apd_kyung_nam_1959","apd_kyung_nam_1959","ROKS","Kyung-Nam","Active","Bought","1959-10-15","1959-10-15",
+"de_tev|uss_cavallaro","apd_kyung_nam_1959","apd_kyung_nam_1959","ROKS","Kyung-Nam","Active","Refit","1959-10-15","1979-01-01",
+"de_tev|uss_cavallaro","apd_kyung_nam_1959","apd_kyung_nam_1959|1979","ROKS","Kyung-Nam","Active","___","1979-01-01","1990-01-01",
+"de_tev|uss_cavallaro","ff_kyung_nam_1990","ff_kyung_nam_1990","ROKS","Kyung-Nam","Active","Converted","1990-01-01","1990-01-01",
+"de_tev|uss_cavallaro","ff_kyung_nam_1990","ff_kyung_nam_1990","ROKS","Kyung-Nam","Active","___","1990-01-01","2000-12-29",
+"de_tev|uss_cavallaro","ff_kyung_nam_1990","unarmed","ROKS","Kyung-Nam","Target","___","2000-12-29","2003-01-01",
+"de_tev|uss_cavallaro","ff_kyung_nam_1990","unarmed","ROKS","Kyung-Nam","Target","Sunk","2003-01-01","2003-01-01",
+"de_tev|uss_coates","de_tev","de_tev","USS","Coates","Construction","Laid Down","1943-11-08","1943-11-08","sy_bethlehem_fore_river"
+"de_tev|uss_coates","de_tev","de_tev","USS","Coates","Construction","___","1943-11-08","1943-12-12","sy_bethlehem_fore_river"
+"de_tev|uss_coates","de_tev","de_tev","USS","Coates","Construction","Launched","1943-12-12","1943-12-12","sy_bethlehem_fore_river"
+"de_tev|uss_coates","de_tev","de_tev|1944","USS","Coates","Fitting","___","1943-12-12","1944-01-24","sy_bethlehem_fore_river"
+"de_tev|uss_coates","de_tev","de_tev|1944","USS","Coates","Fitting","Completed","1944-01-24","1944-01-24","sy_bethlehem_fore_river"
+"de_tev|uss_coates","de_tev","de_tev|1944","USS","Coates","Active","___","1944-01-24","1944-04-08",
+"de_tev|uss_coates","de_tev","de_tev|1944","USS","Coates","Training","___","1944-04-08","1945-09-15",
+"de_tev|uss_coates","de_tev","de_tev|1944","USS","Coates","Active","___","1945-09-15","1946-04-16",
+"de_tev|uss_coates","de_tev","de_tev|1944","USS","Coates","Reserve","___","1946-04-16","1951-02-07",
+"de_tev|uss_coates","ff_tev_1944","ff_tev_1944|1951","USS","Coates","Active","Modernized","1951-02-07","1951-02-07",
+"de_tev|uss_coates","ff_tev_1944","ff_tev_1944|1951","USS","Coates","Active","___","1951-02-07","1952-05-01",
+"de_tev|uss_coates","ff_tev_1944","ff_tev_1944|1955","USS","Coates","Training","Refit","1952-05-01","1955-01-01",
+"de_tev|uss_coates","ff_tev_1944","ff_tev_1944|1955","USS","Coates","Training","Refit","1955-01-01","1957-01-01",
+"de_tev|uss_coates","ff_tev_1944","ff_tev_1944|1957","USS","Coates","Training","Refit","1957-01-01","1960-01-01",
+"de_tev|uss_coates","ff_tev_1944","ff_tev_1944|1960","USS","Coates","Training","Refit","1960-01-01","1965-01-01",
+"de_tev|uss_coates","ff_tev_1944","ff_tev_1944|1965","USS","Coates","Training","___","1965-01-01","1970-01-30",
+"de_tev|uss_coates","ff_tev_1944","unarmed","USS","Coates","Target","___","1970-01-30","1971-09-19",
+"de_tev|uss_coates","ff_tev_1944","unarmed","USS","Coates","Target","Sunk","1971-09-19","1971-09-19",
+"de_tev|uss_cook","de_tev","de_tev","USS","Cook","Construction","Laid Down","1944-05-07","1944-05-07","sy_defoe_shipbuilding"
+"de_tev|uss_cook","de_tev","de_tev","USS","Cook","Construction","___","1944-05-07","1944-08-26","sy_defoe_shipbuilding"
+"de_tev|uss_cook","de_tev","de_tev","USS","Cook","Construction","Launched","1944-08-26","1944-08-26","sy_defoe_shipbuilding"
+"de_tev|uss_cook","de_tev","de_tev","USS","Cook","Fitting","___","1944-08-26","1944-09-01","sy_defoe_shipbuilding"
+"de_tev|uss_cook","apd_crosley_1944","apd_crosley_1944","USS","Cook","Fitting","Converted","1944-09-01","1944-09-01","sy_defoe_shipbuilding"
+"de_tev|uss_cook","apd_crosley_1944","apd_crosley_1944","USS","Cook","Fitting","___","1944-09-01","1945-04-10","sy_defoe_shipbuilding"
+"de_tev|uss_cook","apd_crosley_1944","apd_crosley_1944","USS","Cook","Fitting","___","1945-04-10","1945-04-25","sy_todd_new_orleans"
+"de_tev|uss_cook","apd_crosley_1944","apd_crosley_1944","USS","Cook","Fitting","Completed","1945-04-25","1945-04-25","sy_todd_new_orleans"
+"de_tev|uss_cook","apd_crosley_1944","apd_crosley_1944","USS","Cook","Active","___","1945-04-25","1946-05-31",
+"de_tev|uss_cook","apd_crosley_1944","apd_crosley_1944","USS","Cook","Reserve","Refit","1946-05-31","1953-10-06",
+"de_tev|uss_cook","apd_crosley_1944","apd_crosley_1944|1951","USS","Cook","Active","Refit","1953-10-06","1969-11-15",
+"de_tev|uss_cook","apd_crosley_1944","apd_crosley_1944|1957","USS","Cook","Active","___","1969-11-15","1969-11-15",
+"de_tev|uss_cook","apd_crosley_1944","apd_crosley_1944|1957","USS","Cook","Active","Scrapped","1969-11-15","1969-11-15",
+"de_tev|uss_cread","de_tev","de_tev","USS","Cread","Construction","Laid Down","1943-10-06","1943-10-06","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_cread","de_tev","de_tev","USS","Cread","Construction","___","1943-10-06","1944-02-02","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_cread","de_tev","de_tev","USS","Cread","Construction","Launched","1944-02-02","1944-02-02","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_cread","de_tev","de_tev","USS","Cread","Fitting","___","1944-02-02","1944-04-01","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_cread","apd_crosley_1944","apd_crosley_1944","USS","Cread","Fitting","Converted","1944-04-01","1944-04-01","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_cread","apd_crosley_1944","apd_crosley_1944","USS","Cread","Fitting","___","1944-04-01","1944-07-29","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_cread","apd_crosley_1944","apd_crosley_1944","USS","Cread","Fitting","Completed","1944-07-29","1944-07-29","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_cread","apd_crosley_1944","apd_crosley_1944","USS","Cread","Active","___","1944-07-29","1946-03-15",
+"de_tev|uss_cread","apd_crosley_1944","apd_crosley_1944","USS","Cread","Reserve","___","1946-03-15","1960-06-01",
+"de_tev|uss_cread","apd_crosley_1944","apd_crosley_1944","USS","Cread","Reserve","Scrapped","1960-06-01","1960-06-01",
+"de_tev|uss_crosley","de_tev","de_tev","USS","Crosley","Construction","Laid Down","1943-10-16","1943-10-16","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_crosley","de_tev","de_tev","USS","Crosley","Construction","___","1943-10-16","1944-02-12","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_crosley","de_tev","de_tev","USS","Crosley","Construction","Launched","1944-02-12","1944-02-12","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_crosley","de_tev","de_tev","USS","Crosley","Fitting","___","1944-02-12","1944-04-01","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_crosley","apd_crosley_1944","apd_crosley_1944","USS","Crosley","Fitting","Converted","1944-04-01","1944-04-01","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_crosley","apd_crosley_1944","apd_crosley_1944","USS","Crosley","Fitting","___","1944-04-01","1944-10-22","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_crosley","apd_crosley_1944","apd_crosley_1944","USS","Crosley","Fitting","Completed","1944-10-22","1944-10-22","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_crosley","apd_crosley_1944","apd_crosley_1944","USS","Crosley","Active","___","1944-10-22","1946-11-15",
+"de_tev|uss_crosley","apd_crosley_1944","apd_crosley_1944","USS","Crosley","Reserve","___","1946-11-15","1960-06-01",
+"de_tev|uss_crosley","apd_crosley_1944","apd_crosley_1944","USS","Crosley","Reserve","Scrapped","1960-06-01","1960-06-01",
+"de_tev|uss_daniel_a_joy","de_tev","de_tev","USS","Daniel A. Joy","Construction","Laid Down","1943-12-01","1943-12-01","sy_bethlehem_hingham"
+"de_tev|uss_daniel_a_joy","de_tev","de_tev","USS","Daniel A. Joy","Construction","___","1943-12-01","1944-01-15","sy_bethlehem_hingham"
+"de_tev|uss_daniel_a_joy","de_tev","de_tev","USS","Daniel A. Joy","Construction","Launched","1944-01-15","1944-01-15","sy_bethlehem_hingham"
+"de_tev|uss_daniel_a_joy","de_tev","de_tev","USS","Daniel A. Joy","Fitting","___","1944-01-15","1944-04-28","sy_bethlehem_hingham"
+"de_tev|uss_daniel_a_joy","de_tev","de_tev","USS","Daniel A. Joy","Fitting","Completed","1944-04-28","1944-04-28","sy_bethlehem_hingham"
+"de_tev|uss_daniel_a_joy","de_tev","de_tev","USS","Daniel A. Joy","Active","___","1944-04-28","1949-02-07",
+"de_tev|uss_daniel_a_joy","de_tev","de_tev","USS","Daniel A. Joy","Reserve","___","1949-02-07","1949-12-11",
+"de_tev|uss_daniel_a_joy","de_tev","de_tev","USS","Daniel A. Joy","Active","___","1949-12-11","1950-05-05",
+"de_tev|uss_daniel_a_joy","de_tev","de_tev","USS","Daniel A. Joy","Training","___","1950-05-05","1965-05-01",
+"de_tev|uss_daniel_a_joy","de_tev","de_tev","USS","Daniel A. Joy","Reserve","___","1965-05-01","1966-03-01",
+"de_tev|uss_daniel_a_joy","de_tev","de_tev","USS","Daniel A. Joy","Reserve","Scrapped","1966-03-01","1966-03-01",
+"de_tev|uss_day","de_tev","de_tev","USS","Day","Construction","Laid Down","1943-07-15","1943-07-15","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_day","de_tev","de_tev","USS","Day","Construction","___","1943-07-15","1943-10-14","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_day","de_tev","de_tev","USS","Day","Construction","Launched","1943-10-14","1943-10-14","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_day","de_tev","de_tev","USS","Day","Fitting","___","1943-10-14","1944-06-10","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_day","de_tev","de_tev","USS","Day","Fitting","Completed","1944-06-10","1944-06-10","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_day","de_tev","de_tev","USS","Day","Active","___","1944-06-10","1946-05-16",
+"de_tev|uss_day","de_tev","de_tev","USS","Day","Reserve","___","1946-05-16","1968-06-30",
+"de_tev|uss_day","de_tev","de_tev","USS","Day","Target","___","1968-06-30","1969-03-01",
+"de_tev|uss_day","de_tev","de_tev","USS","Day","Target","Sunk","1969-03-01","1969-03-01",
+"de_tev|uss_delong","de_tev","de_tev","USS","DeLong","Construction","Laid Down","1943-10-29","1943-10-29","sy_bethlehem_fore_river"
+"de_tev|uss_delong","de_tev","de_tev","USS","DeLong","Construction","___","1943-10-29","1943-11-23","sy_bethlehem_fore_river"
+"de_tev|uss_delong","de_tev","de_tev","USS","DeLong","Construction","Launched","1943-11-23","1943-11-23","sy_bethlehem_fore_river"
+"de_tev|uss_delong","de_tev","de_tev|1944","USS","DeLong","Fitting","___","1943-11-23","1943-12-31","sy_bethlehem_fore_river"
+"de_tev|uss_delong","de_tev","de_tev|1944","USS","DeLong","Fitting","Completed","1943-12-31","1943-12-31","sy_bethlehem_fore_river"
+"de_tev|uss_delong","de_tev","de_tev|1944","USS","DeLong","Active","___","1943-12-31","1944-03-10",
+"de_tev|uss_delong","de_tev","de_tev|1944","USS","DeLong","Training","___","1944-03-10","1945-08-15",
+"de_tev|uss_delong","de_tev","de_tev|1944","USS","DeLong","Active","___","1945-08-15","1947-04-25",
+"de_tev|uss_delong","de_tev","de_tev|1944","USS","DeLong","Reserve","___","1947-04-25","1951-02-07",
+"de_tev|uss_delong","ff_tev_1944","ff_tev_1944|1951","USS","DeLong","Active","Modernized","1951-02-07","1951-02-07",
+"de_tev|uss_delong","ff_tev_1944","ff_tev_1944|1951","USS","DeLong","Active","___","1951-02-07","1951-04-04",
+"de_tev|uss_delong","ff_tev_1944","ff_tev_1944|1951","USS","DeLong","Training","___","1951-04-04","1952-07-11",
+"de_tev|uss_delong","ff_tev_1944","ff_tev_1944|1951","USS","DeLong","Active","___","1952-07-11","1953-01-05",
+"de_tev|uss_delong","ff_tev_1944","ff_tev_1944|1951","USS","DeLong","Training","Refit","1953-01-05","1955-01-01",
+"de_tev|uss_delong","ff_tev_1944","ff_tev_1944|1955","USS","DeLong","Training","Refit","1955-01-01","1957-01-01",
+"de_tev|uss_delong","ff_tev_1944","ff_tev_1944|1957","USS","DeLong","Training","___","1957-01-01","1962-08-01",
+"de_tev|uss_delong","ff_tev_1944","ff_tev_1944|1957","USS","DeLong","Reserve","___","1962-08-01","1969-08-08",
+"de_tev|uss_delong","ff_tev_1944","unarmed","USS","DeLong","Target","___","1969-08-08","1970-02-19",
+"de_tev|uss_delong","ff_tev_1944","unarmed","USS","DeLong","Target","Sunk","1970-02-19","1970-02-19",
+"de_tev|uss_diachenko","de_tev","de_tev","USS","Diachenko","Construction","Laid Down","1944-07-18","1944-07-18","sy_bethlehem_fore_river"
+"de_tev|uss_diachenko","de_tev","de_tev","USS","Diachenko","Construction","___","1944-07-18","1944-08-15","sy_bethlehem_fore_river"
+"de_tev|uss_diachenko","de_tev","de_tev","USS","Diachenko","Construction","Launched","1944-08-15","1944-08-15","sy_bethlehem_fore_river"
+"de_tev|uss_diachenko","de_tev","de_tev","USS","Diachenko","Fitting","___","1944-08-15","1944-09-01","sy_bethlehem_fore_river"
+"de_tev|uss_diachenko","apd_crosley_1944","apd_crosley_1944","USS","Diachenko","Fitting","Converted","1944-09-01","1944-09-01","sy_bethlehem_fore_river"
+"de_tev|uss_diachenko","apd_crosley_1944","apd_crosley_1944","USS","Diachenko","Fitting","___","1944-09-01","1944-12-08","sy_bethlehem_fore_river"
+"de_tev|uss_diachenko","apd_crosley_1944","apd_crosley_1944","USS","Diachenko","Fitting","Completed","1944-12-08","1944-12-08","sy_bethlehem_fore_river"
+"de_tev|uss_diachenko","apd_crosley_1944","apd_crosley_1944","USS","Diachenko","Active","Refit","1944-12-08","1951-01-01",
+"de_tev|uss_diachenko","apd_crosley_1944","apd_crosley_1944|1951","USS","Diachenko","Active","___","1951-01-01","1959-06-30",
+"de_tev|uss_diachenko","apd_crosley_1944","apd_crosley_1944|1951","USS","Diachenko","Reserve","Refit","1959-06-30","1961-08-01",
+"de_tev|uss_diachenko","apd_crosley_1944","apd_crosley_1944|1960","USS","Diachenko","Active","___","1961-08-01","1969-07-30",
+"de_tev|uss_diachenko","apd_crosley_1944","apd_crosley_1944|1960","USS","Diachenko","Reserve","___","1969-07-30","1971-11-01",
+"de_tev|uss_diachenko","apd_crosley_1944","apd_crosley_1944|1960","USS","Diachenko","Active","___","1971-11-01","1974-09-15",
+"de_tev|uss_diachenko","apd_crosley_1944","apd_crosley_1944|1960","USS","Diachenko","Active","Scrapped","1974-09-15","1974-09-15",
+"de_tev|uss_don_o_woods","de_tev","de_tev","USS","Don O. Woods","Construction","Laid Down","1943-12-01","1943-12-01","sy_dravo_pittsburgh"
+"de_tev|uss_don_o_woods","de_tev","de_tev","USS","Don O. Woods","Construction","___","1943-12-01","1944-02-09","sy_dravo_pittsburgh"
+"de_tev|uss_don_o_woods","de_tev","de_tev","USS","Don O. Woods","Construction","Launched","1944-02-09","1944-02-09","sy_dravo_pittsburgh"
+"de_tev|uss_don_o_woods","de_tev","de_tev","USS","Don O. Woods","Fitting","___","1944-02-09","1944-07-17","sy_consolidated_orange"
+"de_tev|uss_don_o_woods","apd_crosley_1944","apd_crosley_1944","USS","Don O. Woods","Fitting","Converted","1944-07-17","1944-07-17","sy_consolidated_orange"
+"de_tev|uss_don_o_woods","apd_crosley_1944","apd_crosley_1944","USS","Don O. Woods","Fitting","___","1944-07-17","1945-05-28","sy_consolidated_orange"
+"de_tev|uss_don_o_woods","apd_crosley_1944","apd_crosley_1944","USS","Don O. Woods","Fitting","Completed","1945-05-28","1945-05-28","sy_consolidated_orange"
+"de_tev|uss_don_o_woods","apd_crosley_1944","apd_crosley_1944","USS","Don O. Woods","Active","___","1945-05-28","1946-06-18",
+"de_tev|uss_don_o_woods","apd_crosley_1944","apd_crosley_1944","USS","Don O. Woods","Reserve","___","1946-06-18","1963-12-12",
+"de_tev|uss_don_o_woods","apd_crosley_1944","apd_crosley_1944","USS","Don O. Woods","Reserve","Sold","1963-12-12","1963-12-12",
+"de_tev|uss_don_o_woods","apd_california_1963","apd_california_1963","ARM","Usumacinta","Reserve","Bought","1963-12-12","1963-12-12",
+"de_tev|uss_don_o_woods","apd_california_1963","apd_california_1963","ARM","Usumacinta","Active","Refit","1963-12-12","1963-12-12",
+"de_tev|uss_don_o_woods","apd_california_1963","apd_california_1963|1980","ARM","Usumacinta","Active","Renamed","1963-12-12","1994-01-01",
+"de_tev|uss_don_o_woods","apd_california_1963","apd_california_1963|1980","ARM","Miguel Hidalgo","Active","Renamed","1994-01-01","1998-01-01",
+"de_tev|uss_don_o_woods","apd_california_1963","apd_california_1963|1980","ARM","Usumacinta","Active","___","1998-01-01","2001-07-16",
+"de_tev|uss_don_o_woods","apd_california_1963","apd_california_1963|1980","ARM","Usumacinta","Active","Scrapped","2001-07-16","2001-07-16",
+"de_tev|uss_donald_w_wolf","de_tev","de_tev","USS","Donald W. Wolf","Construction","Laid Down","1944-04-17","1944-04-17","sy_defoe_shipbuilding"
+"de_tev|uss_donald_w_wolf","de_tev","de_tev","USS","Donald W. Wolf","Construction","___","1944-04-17","1944-07-22","sy_defoe_shipbuilding"
+"de_tev|uss_donald_w_wolf","de_tev","de_tev","USS","Donald W. Wolf","Construction","Launched","1944-07-22","1944-07-22","sy_defoe_shipbuilding"
+"de_tev|uss_donald_w_wolf","de_tev","de_tev","USS","Donald W. Wolf","Fitting","___","1944-07-22","1944-08-01","sy_defoe_shipbuilding"
+"de_tev|uss_donald_w_wolf","apd_crosley_1944","apd_crosley_1944","USS","Donald W. Wolf","Fitting","Converted","1944-08-01","1944-08-01","sy_defoe_shipbuilding"
+"de_tev|uss_donald_w_wolf","apd_crosley_1944","apd_crosley_1944","USS","Donald W. Wolf","Fitting","___","1944-08-01","1945-04-01","sy_defoe_shipbuilding"
+"de_tev|uss_donald_w_wolf","apd_crosley_1944","apd_crosley_1944","USS","Donald W. Wolf","Fitting","___","1945-04-01","1945-04-14","sy_todd_new_orleans"
+"de_tev|uss_donald_w_wolf","apd_crosley_1944","apd_crosley_1944","USS","Donald W. Wolf","Fitting","Completed","1945-04-14","1945-04-14","sy_todd_new_orleans"
+"de_tev|uss_donald_w_wolf","apd_crosley_1944","apd_crosley_1944","USS","Donald W. Wolf","Active","___","1945-04-14","1946-05-15",
+"de_tev|uss_donald_w_wolf","apd_crosley_1944","apd_crosley_1944","USS","Donald W. Wolf","Reserve","___","1946-05-15","1965-04-03",
+"de_tev|uss_donald_w_wolf","apd_crosley_1944","apd_crosley_1944","USS","Donald W. Wolf","Reserve","Sold","1965-04-03","1965-04-03",
+"de_tev|uss_donald_w_wolf","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Hua Shan","Reserve","Bought","1965-04-03","1965-04-03",
+"de_tev|uss_donald_w_wolf","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Hua Shan","Active","Refit","1965-04-03","1970-01-01",
+"de_tev|uss_donald_w_wolf","apd_tien_shan_1960","apd_tien_shan_1960|1970","ROCS","Hua Shan","Active","___","1970-01-01","1995-01-01",
+"de_tev|uss_donald_w_wolf","apd_tien_shan_1960","apd_tien_shan_1960|1970","ROCS","Hua Shan","Active","Scrapped","1995-01-01","1995-01-01",
+"de_tev|uss_earheart","de_tev","de_tev","USS","Earheart","Construction","Laid Down","1945-03-20","1945-03-20","sy_bethlehem_hingham"
+"de_tev|uss_earheart","de_tev","de_tev","USS","Earheart","Construction","___","1945-03-20","1945-04-01","sy_bethlehem_hingham"
+"de_tev|uss_earheart","apd_crosley_1944","apd_crosley_1944","USS","Earheart","Construction","Converted","1945-04-01","1945-04-01","sy_bethlehem_hingham"
+"de_tev|uss_earheart","apd_crosley_1944","apd_crosley_1944","USS","Earheart","Construction","___","1945-04-01","1945-05-12","sy_bethlehem_hingham"
+"de_tev|uss_earheart","apd_crosley_1944","apd_crosley_1944","USS","Earheart","Construction","Launched","1945-05-12","1945-05-12","sy_bethlehem_hingham"
+"de_tev|uss_earheart","apd_crosley_1944","apd_crosley_1944","USS","Earheart","Fitting","___","1945-05-12","1945-07-26","sy_bethlehem_hingham"
+"de_tev|uss_earheart","apd_crosley_1944","apd_crosley_1944","USS","Earheart","Fitting","Completed","1945-07-26","1945-07-26","sy_bethlehem_hingham"
+"de_tev|uss_earheart","apd_crosley_1944","apd_crosley_1944","USS","Earheart","Active","___","1945-07-26","1946-04-29",
+"de_tev|uss_earheart","apd_crosley_1944","apd_crosley_1944","USS","Earheart","Reserve","___","1946-04-29","1963-12-12",
+"de_tev|uss_earheart","apd_crosley_1944","apd_crosley_1944","USS","Earheart","Reserve","Sold","1963-12-12","1963-12-12",
+"de_tev|uss_earheart","apd_california_1963","apd_california_1963","ARM","Papaloapan","Reserve","Bought","1963-12-12","1963-12-12",
+"de_tev|uss_earheart","apd_california_1963","apd_california_1963","ARM","Papaloapan","Active","___","1963-12-12","1976-01-01",
+"de_tev|uss_earheart","apd_california_1963","apd_california_1963","ARM","Papaloapan","Active","Sunk","1976-01-01","1976-01-01",
+"de_tev|uss_earle_b_hall","de_tev","de_tev","USS","Earle B. Hall","Construction","Laid Down","1944-01-09","1944-01-09","sy_bethlehem_hingham"
+"de_tev|uss_earle_b_hall","de_tev","de_tev","USS","Earle B. Hall","Construction","___","1944-01-09","1944-03-01","sy_bethlehem_hingham"
+"de_tev|uss_earle_b_hall","de_tev","de_tev","USS","Earle B. Hall","Construction","Launched","1944-03-01","1944-03-01","sy_bethlehem_hingham"
+"de_tev|uss_earle_b_hall","de_tev","de_tev","USS","Earle B. Hall","Fitting","___","1944-03-01","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_earle_b_hall","apd_crosley_1944","apd_crosley_1944","USS","Earle B. Hall","Fitting","Converted","1944-07-17","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_earle_b_hall","apd_crosley_1944","apd_crosley_1944","USS","Earle B. Hall","Fitting","___","1944-07-17","1945-05-15","sy_bethlehem_hingham"
+"de_tev|uss_earle_b_hall","apd_crosley_1944","apd_crosley_1944","USS","Earle B. Hall","Fitting","Completed","1945-05-15","1945-05-15","sy_bethlehem_hingham"
+"de_tev|uss_earle_b_hall","apd_crosley_1944","apd_crosley_1944","USS","Earle B. Hall","Active","___","1945-05-15","1946-04-27",
+"de_tev|uss_earle_b_hall","apd_crosley_1944","apd_crosley_1944","USS","Earle B. Hall","Reserve","Refit","1946-04-27","1950-12-07",
+"de_tev|uss_earle_b_hall","apd_crosley_1944","apd_crosley_1944|1951","USS","Earle B. Hall","Active","___","1950-12-07","1957-09-13",
+"de_tev|uss_earle_b_hall","apd_crosley_1944","apd_crosley_1944|1951","USS","Earle B. Hall","Reserve","Refit","1957-09-13","1961-11-29",
+"de_tev|uss_earle_b_hall","apd_crosley_1944","apd_crosley_1944|1960","USS","Earle B. Hall","Active","___","1961-11-29","1965-01-15",
+"de_tev|uss_earle_b_hall","apd_crosley_1944","apd_crosley_1944|1960","USS","Earle B. Hall","Reserve","___","1965-01-15","1965-02-01",
+"de_tev|uss_earle_b_hall","apd_crosley_1944","apd_crosley_1944|1960","USS","Earle B. Hall","Reserve","Scrapped","1965-02-01","1965-02-01",
+"de_tev|uss_eugene_e_elmore","de_tev","de_tev","USS","Eugene E. Elmore","Construction","Laid Down","1943-11-27","1943-11-27","sy_bethlehem_fore_river"
+"de_tev|uss_eugene_e_elmore","de_tev","de_tev","USS","Eugene E. Elmore","Construction","___","1943-11-27","1943-12-23","sy_bethlehem_fore_river"
+"de_tev|uss_eugene_e_elmore","de_tev","de_tev","USS","Eugene E. Elmore","Construction","Launched","1943-12-23","1943-12-23","sy_bethlehem_fore_river"
+"de_tev|uss_eugene_e_elmore","de_tev","de_tev","USS","Eugene E. Elmore","Fitting","___","1943-12-23","1944-02-04","sy_bethlehem_fore_river"
+"de_tev|uss_eugene_e_elmore","de_tev","de_tev","USS","Eugene E. Elmore","Fitting","Completed","1944-02-04","1944-02-04","sy_bethlehem_fore_river"
+"de_tev|uss_eugene_e_elmore","de_tev","de_tev","USS","Eugene E. Elmore","Active","___","1944-02-04","1946-05-31",
+"de_tev|uss_eugene_e_elmore","de_tev","de_tev","USS","Eugene E. Elmore","Reserve","___","1946-05-31","1968-06-01",
+"de_tev|uss_eugene_e_elmore","de_tev","de_tev","USS","Eugene E. Elmore","Reserve","Scrapped","1968-06-01","1968-06-01",
+"de_tev|uss_francovich","de_tev","de_tev","USS","Francovich","Construction","Laid Down","1945-04-19","1945-04-19","sy_bethlehem_hingham"
+"de_tev|uss_francovich","de_tev","de_tev","USS","Francovich","Construction","___","1945-04-19","1945-05-01","sy_bethlehem_hingham"
+"de_tev|uss_francovich","apd_crosley_1944","apd_crosley_1944","USS","Francovich","Construction","Converted","1945-05-01","1945-05-01","sy_bethlehem_hingham"
+"de_tev|uss_francovich","apd_crosley_1944","apd_crosley_1944","USS","Francovich","Construction","___","1945-05-01","1945-06-05","sy_bethlehem_hingham"
+"de_tev|uss_francovich","apd_crosley_1944","apd_crosley_1944","USS","Francovich","Construction","Launched","1945-06-05","1945-06-05","sy_bethlehem_hingham"
+"de_tev|uss_francovich","apd_crosley_1944","apd_crosley_1944","USS","Francovich","Fitting","___","1945-06-05","1945-09-06","sy_bethlehem_hingham"
+"de_tev|uss_francovich","apd_crosley_1944","apd_crosley_1944","USS","Francovich","Fitting","Completed","1945-09-06","1945-09-06","sy_bethlehem_hingham"
+"de_tev|uss_francovich","apd_crosley_1944","apd_crosley_1944","USS","Francovich","Active","___","1945-09-06","1946-04-26",
+"de_tev|uss_francovich","apd_crosley_1944","apd_crosley_1944","USS","Francovich","Reserve","___","1946-04-26","1964-04-01",
+"de_tev|uss_francovich","apd_crosley_1944","apd_crosley_1944","USS","Francovich","Reserve","Scrapped","1964-04-01","1964-04-01",
+"de_tev|uss_george_a_johnson","de_tev","de_tev","USS","George A. Johnson","Construction","Laid Down","1943-11-24","1943-11-24","sy_bethlehem_hingham"
+"de_tev|uss_george_a_johnson","de_tev","de_tev","USS","George A. Johnson","Construction","___","1943-11-24","1944-01-12","sy_bethlehem_hingham"
+"de_tev|uss_george_a_johnson","de_tev","de_tev","USS","George A. Johnson","Construction","Launched","1944-01-12","1944-01-12","sy_bethlehem_hingham"
+"de_tev|uss_george_a_johnson","de_tev","de_tev","USS","George A. Johnson","Fitting","___","1944-01-12","1944-04-15","sy_bethlehem_hingham"
+"de_tev|uss_george_a_johnson","de_tev","de_tev","USS","George A. Johnson","Fitting","Completed","1944-04-15","1944-04-15","sy_bethlehem_hingham"
+"de_tev|uss_george_a_johnson","de_tev","de_tev","USS","George A. Johnson","Active","___","1944-04-15","1946-05-31",
+"de_tev|uss_george_a_johnson","de_tev","de_tev","USS","George A. Johnson","Reserve","___","1946-05-31","1946-08-01",
+"de_tev|uss_george_a_johnson","de_tev","de_tev","USS","George A. Johnson","Training","___","1946-08-01","1951-01-01",
+"de_tev|uss_george_a_johnson","ff_tev_1944","ff_tev_1944|1951","USS","George A. Johnson","Training","Modernized","1951-01-01","1951-01-01",
+"de_tev|uss_george_a_johnson","ff_tev_1944","ff_tev_1944|1951","USS","George A. Johnson","Training","Refit","1951-01-01","1955-01-01",
+"de_tev|uss_george_a_johnson","ff_tev_1944","ff_tev_1944|1955","USS","George A. Johnson","Training","___","1955-01-01","1957-09-01",
+"de_tev|uss_george_a_johnson","ff_tev_1944","ff_tev_1944|1955","USS","George A. Johnson","Reserve","___","1957-09-01","1965-11-01",
+"de_tev|uss_george_a_johnson","ff_tev_1944","ff_tev_1944|1955","USS","George A. Johnson","Reserve","Scrapped","1965-11-01","1965-11-01",
+"de_tev|uss_gosselin","de_tev","de_tev","USS","Gosselin","Construction","Laid Down","1944-02-17","1944-02-17","sy_defoe_shipbuilding"
+"de_tev|uss_gosselin","de_tev","de_tev","USS","Gosselin","Construction","___","1944-02-17","1944-05-04","sy_defoe_shipbuilding"
+"de_tev|uss_gosselin","de_tev","de_tev","USS","Gosselin","Construction","Launched","1944-05-04","1944-05-04","sy_defoe_shipbuilding"
+"de_tev|uss_gosselin","de_tev","de_tev","USS","Gosselin","Fitting","___","1944-05-04","1944-07-17","sy_defoe_shipbuilding"
+"de_tev|uss_gosselin","apd_crosley_1944","apd_crosley_1944","USS","Gosselin","Fitting","Converted","1944-07-17","1944-07-17","sy_defoe_shipbuilding"
+"de_tev|uss_gosselin","apd_crosley_1944","apd_crosley_1944","USS","Gosselin","Fitting","___","1944-07-17","1944-12-15","sy_defoe_shipbuilding"
+"de_tev|uss_gosselin","apd_crosley_1944","apd_crosley_1944","USS","Gosselin","Fitting","___","1944-12-15","1944-12-31","sy_todd_new_orleans"
+"de_tev|uss_gosselin","apd_crosley_1944","apd_crosley_1944","USS","Gosselin","Fitting","Completed","1944-12-31","1944-12-31","sy_todd_new_orleans"
+"de_tev|uss_gosselin","apd_crosley_1944","apd_crosley_1944","USS","Gosselin","Active","___","1944-12-31","1949-07-11",
+"de_tev|uss_gosselin","apd_crosley_1944","apd_crosley_1944","USS","Gosselin","Reserve","___","1949-07-11","1964-04-01",
+"de_tev|uss_gosselin","apd_crosley_1944","apd_crosley_1944","USS","Gosselin","Reserve","Scrapped","1964-04-01","1964-04-01",
+"de_tev|uss_harry_l_corl","de_tev","de_tev","USS","Harry L. Corl","Construction","Laid Down","1944-01-19","1944-01-19","sy_bethlehem_hingham"
+"de_tev|uss_harry_l_corl","de_tev","de_tev","USS","Harry L. Corl","Construction","___","1944-01-19","1944-03-01","sy_bethlehem_hingham"
+"de_tev|uss_harry_l_corl","de_tev","de_tev","USS","Harry L. Corl","Construction","Launched","1944-03-01","1944-03-01","sy_bethlehem_hingham"
+"de_tev|uss_harry_l_corl","de_tev","de_tev","USS","Harry L. Corl","Fitting","___","1944-03-01","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_harry_l_corl","apd_crosley_1944","apd_crosley_1944","USS","Harry L. Corl","Fitting","Converted","1944-07-17","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_harry_l_corl","apd_crosley_1944","apd_crosley_1944","USS","Harry L. Corl","Fitting","___","1944-07-17","1945-06-05","sy_bethlehem_hingham"
+"de_tev|uss_harry_l_corl","apd_crosley_1944","apd_crosley_1944","USS","Harry L. Corl","Fitting","Completed","1945-06-05","1945-06-05","sy_bethlehem_hingham"
+"de_tev|uss_harry_l_corl","apd_crosley_1944","apd_crosley_1944","USS","Harry L. Corl","Active","___","1945-06-05","1946-06-21",
+"de_tev|uss_harry_l_corl","apd_crosley_1944","apd_crosley_1944","USS","Harry L. Corl","Reserve","___","1946-06-21","1966-05-01",
+"de_tev|uss_harry_l_corl","apd_crosley_1944","apd_crosley_1944","USS","Harry L. Corl","Reserve","Sold","1966-05-01","1966-05-01",
+"de_tev|uss_harry_l_corl","apd_kyung_nam_1959","apd_kyung_nam_1959","ROKS","Ah San","Reserve","Bought","1966-05-01","1966-05-01",
+"de_tev|uss_harry_l_corl","apd_kyung_nam_1959","apd_kyung_nam_1959","ROKS","Ah San","Active","Refit","1966-05-01","1979-01-01",
+"de_tev|uss_harry_l_corl","apd_kyung_nam_1959","apd_kyung_nam_1959|1979","ROKS","Ah San","Active","___","1979-01-01","1984-01-01",
+"de_tev|uss_harry_l_corl","apd_kyung_nam_1959","apd_kyung_nam_1959|1979","ROKS","Ah San","Active","Scrapped","1984-01-01","1984-01-01",
+"de_tev|uss_hodges","de_tev","de_tev","USS","Hodges","Construction","Laid Down","1943-09-09","1943-09-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_hodges","de_tev","de_tev","USS","Hodges","Construction","___","1943-09-09","1943-12-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_hodges","de_tev","de_tev","USS","Hodges","Construction","Launched","1943-12-09","1943-12-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_hodges","de_tev","de_tev","USS","Hodges","Fitting","___","1943-12-09","1944-05-27","nsy_charleston_navy_shipyard"
+"de_tev|uss_hodges","de_tev","de_tev","USS","Hodges","Fitting","Completed","1944-05-27","1944-05-27","nsy_charleston_navy_shipyard"
+"de_tev|uss_hodges","de_tev","de_tev","USS","Hodges","Active","___","1944-05-27","1946-06-22",
+"de_tev|uss_hodges","de_tev","de_tev","USS","Hodges","Reserve","___","1946-06-22","1972-12-01",
+"de_tev|uss_hodges","de_tev","de_tev","USS","Hodges","Reserve","Scrapped","1972-12-01","1972-12-01",
+"de_tev|uss_holt","de_tev","de_tev","USS","Holt","Construction","Laid Down","1943-11-28","1943-11-28","sy_defoe_shipbuilding"
+"de_tev|uss_holt","de_tev","de_tev","USS","Holt","Construction","___","1943-11-28","1944-02-15","sy_defoe_shipbuilding"
+"de_tev|uss_holt","de_tev","de_tev","USS","Holt","Construction","Launched","1944-02-15","1944-02-15","sy_defoe_shipbuilding"
+"de_tev|uss_holt","de_tev","de_tev","USS","Holt","Fitting","___","1944-02-15","1944-05-21","sy_defoe_shipbuilding"
+"de_tev|uss_holt","de_tev","de_tev","USS","Holt","Fitting","___","1944-05-21","1944-06-09","sy_todd_new_orleans"
+"de_tev|uss_holt","de_tev","de_tev","USS","Holt","Fitting","Completed","1944-06-09","1944-06-09","sy_todd_new_orleans"
+"de_tev|uss_holt","de_tev","de_tev","USS","Holt","Active","___","1944-06-09","1946-07-02",
+"de_tev|uss_holt","de_tev","de_tev","USS","Holt","Reserve","___","1946-07-02","1963-06-19",
+"de_tev|uss_holt","de_tev","de_tev","USS","Holt","Reserve","Sold","1963-06-19","1963-06-19",
+"de_tev|uss_holt","ff_chung_nam_1963","ff_chung_nam_1963","ROKS","Chung Nam","Reserve","Bought","1963-06-19","1963-06-19",
+"de_tev|uss_holt","ff_chung_nam_1963","ff_chung_nam_1963","ROKS","Chung Nam","Active","___","1963-06-19","1984-01-31",
+"de_tev|uss_holt","ff_chung_nam_1963","ff_chung_nam_1963","ROKS","Chung Nam","Active","Scrapped","1984-01-31","1984-01-31",
+"de_tev|uss_horace_a_bass","de_tev","de_tev","USS","Horace A. Bass","Construction","Laid Down","1944-08-03","1944-08-03","sy_bethlehem_fore_river"
+"de_tev|uss_horace_a_bass","de_tev","de_tev","USS","Horace A. Bass","Construction","___","1944-08-03","1944-09-12","sy_bethlehem_fore_river"
+"de_tev|uss_horace_a_bass","de_tev","de_tev","USS","Horace A. Bass","Construction","Launched","1944-09-12","1944-09-12","sy_bethlehem_fore_river"
+"de_tev|uss_horace_a_bass","de_tev","de_tev","USS","Horace A. Bass","Fitting","___","1944-09-12","1944-10-01","sy_bethlehem_fore_river"
+"de_tev|uss_horace_a_bass","apd_crosley_1944","apd_crosley_1944","USS","Horace A. Bass","Fitting","Converted","1944-10-01","1944-10-01","sy_bethlehem_fore_river"
+"de_tev|uss_horace_a_bass","apd_crosley_1944","apd_crosley_1944","USS","Horace A. Bass","Fitting","___","1944-10-01","1944-12-21","sy_bethlehem_fore_river"
+"de_tev|uss_horace_a_bass","apd_crosley_1944","apd_crosley_1944","USS","Horace A. Bass","Fitting","Completed","1944-12-21","1944-12-21","sy_bethlehem_fore_river"
+"de_tev|uss_horace_a_bass","apd_crosley_1944","apd_crosley_1944","USS","Horace A. Bass","Active","Refit","1944-12-21","1951-01-01",
+"de_tev|uss_horace_a_bass","apd_crosley_1944","apd_crosley_1944|1951","USS","Horace A. Bass","Active","___","1951-01-01","1959-02-09",
+"de_tev|uss_horace_a_bass","apd_crosley_1944","apd_crosley_1944|1951","USS","Horace A. Bass","Reserve","Refit","1959-02-09","1961-08-01",
+"de_tev|uss_horace_a_bass","apd_crosley_1944","apd_crosley_1944|1960","USS","Horace A. Bass","Active","___","1961-08-01","1969-07-30",
+"de_tev|uss_horace_a_bass","apd_crosley_1944","apd_crosley_1944|1960","USS","Horace A. Bass","Reserve","___","1969-07-30","1971-11-01",
+"de_tev|uss_horace_a_bass","apd_crosley_1944","apd_crosley_1944|1960","USS","Horace A. Bass","Active","___","1971-11-01","1974-09-15",
+"de_tev|uss_horace_a_bass","apd_crosley_1944","apd_crosley_1944|1960","USS","Horace A. Bass","Active","Scrapped","1974-09-15","1974-09-15",
+"de_tev|uss_hunter_marshall","de_tev","de_tev","USS","Hunter Marshall","Construction","Laid Down","1945-03-09","1945-03-09","sy_bethlehem_hingham"
+"de_tev|uss_hunter_marshall","de_tev","de_tev","USS","Hunter Marshall","Construction","___","1945-03-09","1945-04-01","sy_bethlehem_hingham"
+"de_tev|uss_hunter_marshall","apd_crosley_1944","apd_crosley_1944","USS","Hunter Marshall","Construction","Converted","1945-04-01","1945-04-01","sy_bethlehem_hingham"
+"de_tev|uss_hunter_marshall","apd_crosley_1944","apd_crosley_1944","USS","Hunter Marshall","Construction","___","1945-04-01","1945-05-05","sy_bethlehem_hingham"
+"de_tev|uss_hunter_marshall","apd_crosley_1944","apd_crosley_1944","USS","Hunter Marshall","Construction","Launched","1945-05-05","1945-05-05","sy_bethlehem_hingham"
+"de_tev|uss_hunter_marshall","apd_crosley_1944","apd_crosley_1944","USS","Hunter Marshall","Fitting","___","1945-05-05","1945-07-17","sy_bethlehem_hingham"
+"de_tev|uss_hunter_marshall","apd_crosley_1944","apd_crosley_1944","USS","Hunter Marshall","Fitting","Completed","1945-07-17","1945-07-17","sy_bethlehem_hingham"
+"de_tev|uss_hunter_marshall","apd_crosley_1944","apd_crosley_1944","USS","Hunter Marshall","Active","___","1945-07-17","1946-05-30",
+"de_tev|uss_hunter_marshall","apd_crosley_1944","apd_crosley_1944","USS","Hunter Marshall","Reserve","___","1946-05-30","1960-06-01",
+"de_tev|uss_hunter_marshall","apd_crosley_1944","apd_crosley_1944","USS","Hunter Marshall","Reserve","Sold","1960-06-01","1960-06-01",
+"de_tev|uss_jobb","de_tev","de_tev","USS","Jobb","Construction","Laid Down","1943-12-01","1943-12-01","sy_defoe_shipbuilding"
+"de_tev|uss_jobb","de_tev","de_tev","USS","Jobb","Construction","___","1943-12-01","1944-03-04","sy_defoe_shipbuilding"
+"de_tev|uss_jobb","de_tev","de_tev","USS","Jobb","Construction","Launched","1944-03-04","1944-03-04","sy_defoe_shipbuilding"
+"de_tev|uss_jobb","de_tev","de_tev","USS","Jobb","Fitting","___","1944-03-04","1944-06-15","sy_defoe_shipbuilding"
+"de_tev|uss_jobb","de_tev","de_tev","USS","Jobb","Fitting","___","1944-06-15","1944-07-04","sy_todd_new_orleans"
+"de_tev|uss_jobb","de_tev","de_tev","USS","Jobb","Fitting","Completed","1944-07-04","1944-07-04","sy_todd_new_orleans"
+"de_tev|uss_jobb","de_tev","de_tev","USS","Jobb","Active","___","1944-07-04","1946-05-31",
+"de_tev|uss_jobb","de_tev","de_tev","USS","Jobb","Reserve","___","1946-05-31","1969-11-01",
+"de_tev|uss_jobb","de_tev","de_tev","USS","Jobb","Reserve","Scrapped","1969-11-01","1969-11-01",
+"de_tev|uss_john_q_roberts","de_tev","de_tev","USS","John Q. Roberts","Construction","Laid Down","1943-11-15","1943-11-15","nsy_charleston_navy_shipyard"
+"de_tev|uss_john_q_roberts","de_tev","de_tev","USS","John Q. Roberts","Construction","___","1943-11-15","1944-02-11","nsy_charleston_navy_shipyard"
+"de_tev|uss_john_q_roberts","de_tev","de_tev","USS","John Q. Roberts","Construction","Launched","1944-02-11","1944-02-11","nsy_charleston_navy_shipyard"
+"de_tev|uss_john_q_roberts","de_tev","de_tev","USS","John Q. Roberts","Fitting","___","1944-02-11","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_john_q_roberts","apd_crosley_1944","apd_crosley_1944","USS","John Q. Roberts","Fitting","Converted","1944-07-17","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_john_q_roberts","apd_crosley_1944","apd_crosley_1944","USS","John Q. Roberts","Fitting","___","1944-07-17","1945-03-08","nsy_charleston_navy_shipyard"
+"de_tev|uss_john_q_roberts","apd_crosley_1944","apd_crosley_1944","USS","John Q. Roberts","Fitting","Completed","1945-03-08","1945-03-08","nsy_charleston_navy_shipyard"
+"de_tev|uss_john_q_roberts","apd_crosley_1944","apd_crosley_1944","USS","John Q. Roberts","Active","___","1945-03-08","1946-03-08",
+"de_tev|uss_john_q_roberts","apd_crosley_1944","apd_crosley_1944","USS","John Q. Roberts","Reserve","___","1946-03-08","1960-06-01",
+"de_tev|uss_john_q_roberts","apd_crosley_1944","apd_crosley_1944","USS","John Q. Roberts","Reserve","Scrapped","1960-06-01","1960-06-01",
+"de_tev|uss_joseph_m_auman","de_tev","de_tev","USS","Joseph M. Auman","Construction","Laid Down","1943-11-08","1943-11-08","sy_dravo_pittsburgh"
+"de_tev|uss_joseph_m_auman","de_tev","de_tev","USS","Joseph M. Auman","Construction","___","1943-11-08","1944-02-05","sy_dravo_pittsburgh"
+"de_tev|uss_joseph_m_auman","de_tev","de_tev","USS","Joseph M. Auman","Construction","Launched","1944-02-05","1944-02-05","sy_dravo_pittsburgh"
+"de_tev|uss_joseph_m_auman","de_tev","de_tev","USS","Joseph M. Auman","Fitting","___","1944-02-05","1944-07-17","sy_consolidated_orange"
+"de_tev|uss_joseph_m_auman","apd_crosley_1944","apd_crosley_1944","USS","Joseph M. Auman","Fitting","Converted","1944-07-17","1944-07-17","sy_consolidated_orange"
+"de_tev|uss_joseph_m_auman","apd_crosley_1944","apd_crosley_1944","USS","Joseph M. Auman","Fitting","___","1944-07-17","1945-04-25","sy_consolidated_orange"
+"de_tev|uss_joseph_m_auman","apd_crosley_1944","apd_crosley_1944","USS","Joseph M. Auman","Fitting","Completed","1945-04-25","1945-04-25","sy_consolidated_orange"
+"de_tev|uss_joseph_m_auman","apd_crosley_1944","apd_crosley_1944","USS","Joseph M. Auman","Active","___","1945-04-25","1946-07-10",
+"de_tev|uss_joseph_m_auman","apd_crosley_1944","apd_crosley_1944","USS","Joseph M. Auman","Reserve","___","1946-07-10","1963-12-12",
+"de_tev|uss_joseph_m_auman","apd_crosley_1944","apd_crosley_1944","USS","Joseph M. Auman","Reserve","Sold","1963-12-12","1963-12-12",
+"de_tev|uss_joseph_m_auman","apd_california_1963","apd_california_1963","ARM","Tehuantupec","Reserve","Bought","1963-12-12","1963-12-12",
+"de_tev|uss_joseph_m_auman","apd_california_1963","apd_california_1963","ARM","Tehuantupec","Active","Refit","1963-12-12","1980-01-01",
+"de_tev|uss_joseph_m_auman","apd_california_1963","apd_california_1963|1980","ARM","Tehuantupec","Active","___","1980-01-01","1989-01-01",
+"de_tev|uss_joseph_m_auman","apd_california_1963","apd_california_1963|1980","ARM","Tehuantupec","Active","Scrapped","1989-01-01","1989-01-01",
+"de_tev|uss_julius_a_raven","de_tev","de_tev","USS","Julius A. Raven","Construction","Laid Down","1944-01-26","1944-01-26","sy_bethlehem_hingham"
+"de_tev|uss_julius_a_raven","de_tev","de_tev","USS","Julius A. Raven","Construction","___","1944-01-26","1944-03-03","sy_bethlehem_hingham"
+"de_tev|uss_julius_a_raven","de_tev","de_tev","USS","Julius A. Raven","Construction","Launched","1944-03-03","1944-03-03","sy_bethlehem_hingham"
+"de_tev|uss_julius_a_raven","de_tev","de_tev","USS","Julius A. Raven","Fitting","___","1944-03-03","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_julius_a_raven","apd_crosley_1944","apd_crosley_1944","USS","Julius A. Raven","Fitting","Converted","1944-07-17","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_julius_a_raven","apd_crosley_1944","apd_crosley_1944","USS","Julius A. Raven","Fitting","___","1944-07-17","1945-06-28","sy_bethlehem_hingham"
+"de_tev|uss_julius_a_raven","apd_crosley_1944","apd_crosley_1944","USS","Julius A. Raven","Fitting","Completed","1945-06-28","1945-06-28","sy_bethlehem_hingham"
+"de_tev|uss_julius_a_raven","apd_crosley_1944","apd_crosley_1944","USS","Julius A. Raven","Active","___","1945-06-28","1946-05-31",
+"de_tev|uss_julius_a_raven","apd_crosley_1944","apd_crosley_1944","USS","Julius A. Raven","Reserve","___","1946-05-31","1966-01-13",
+"de_tev|uss_julius_a_raven","apd_crosley_1944","apd_crosley_1944","USS","Julius A. Raven","Reserve","Sold","1966-01-13","1966-01-13",
+"de_tev|uss_julius_a_raven","apd_kyung_nam_1959","apd_kyung_nam_1959","ROKS","Ung Po","Reserve","Bought","1966-01-13","1966-01-13",
+"de_tev|uss_julius_a_raven","apd_kyung_nam_1959","apd_kyung_nam_1959","ROKS","Ung Po","Active","Refit","1966-01-13","1979-01-01",
+"de_tev|uss_julius_a_raven","apd_kyung_nam_1959","apd_kyung_nam_1959|1979","ROKS","Ung Po","Active","___","1979-01-01","1984-01-01",
+"de_tev|uss_julius_a_raven","apd_kyung_nam_1959","apd_kyung_nam_1959|1979","ROKS","Ung Po","Active","Scrapped","1984-01-01","1984-01-01",
+"de_tev|uss_kinzer","de_tev","de_tev","USS","Kinzer","Construction","Laid Down","1943-09-09","1943-09-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_kinzer","de_tev","de_tev","USS","Kinzer","Construction","___","1943-09-09","1943-12-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_kinzer","de_tev","de_tev","USS","Kinzer","Construction","Launched","1943-12-09","1943-12-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_kinzer","de_tev","de_tev","USS","Kinzer","Fitting","___","1943-12-09","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_kinzer","apd_crosley_1944","apd_crosley_1944","USS","Kinzer","Fitting","Converted","1944-07-17","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_kinzer","apd_crosley_1944","apd_crosley_1944","USS","Kinzer","Fitting","___","1944-07-17","1944-11-01","nsy_charleston_navy_shipyard"
+"de_tev|uss_kinzer","apd_crosley_1944","apd_crosley_1944","USS","Kinzer","Fitting","Completed","1944-11-01","1944-11-01","nsy_charleston_navy_shipyard"
+"de_tev|uss_kinzer","apd_crosley_1944","apd_crosley_1944","USS","Kinzer","Active","___","1944-11-01","1946-12-18",
+"de_tev|uss_kinzer","apd_crosley_1944","apd_crosley_1944","USS","Kinzer","Reserve","___","1946-12-18","1965-04-21",
+"de_tev|uss_kinzer","apd_crosley_1944","apd_crosley_1944","USS","Kinzer","Reserve","Sold","1965-04-21","1965-04-21",
+"de_tev|uss_kinzer","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Yu Shan","Reserve","Bought","1965-04-21","1965-04-21",
+"de_tev|uss_kinzer","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Yu Shan","Active","Refit","1965-04-21","1970-01-01",
+"de_tev|uss_kinzer","apd_tien_shan_1960","apd_tien_shan_1960|1970","ROCS","Yu Shan","Active","___","1970-01-01","1983-01-01",
+"de_tev|uss_kinzer","ffg_tien_shan_1983","","ROCS","Yu Shan","Active","Modernized","1983-01-01","1983-01-01",
+"de_tev|uss_kinzer","ffg_tien_shan_1983","","ROCS","Yu Shan","Active","___","1983-01-01","1991-01-01",
+"de_tev|uss_kinzer","agc_tien_shan_1991","agc_tien_shan_1991","ROCS","Yu Shan","Active","Converted","1991-01-01","1991-01-01",
+"de_tev|uss_kinzer","agc_tien_shan_1991","agc_tien_shan_1991","ROCS","Yu Shan","Active","___","1991-01-01","1999-01-01",
+"de_tev|uss_kinzer","agc_tien_shan_1991","agc_tien_shan_1991","ROCS","Yu Shan","Active","Scrapped","1999-01-01","1999-01-01",
+"de_tev|uss_kirwin","de_tev","de_tev","USS","Kirwin","Construction","Laid Down","1944-02-14","1944-02-14","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_kirwin","de_tev","de_tev","USS","Kirwin","Construction","___","1944-02-14","1944-06-15","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_kirwin","de_tev","de_tev","USS","Kirwin","Construction","Launched","1944-06-15","1944-06-15","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_kirwin","de_tev","de_tev","USS","Kirwin","Fitting","___","1944-06-15","1944-08-01","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_kirwin","apd_crosley_1944","apd_crosley_1944","USS","Kirwin","Fitting","Converted","1944-08-01","1944-08-01","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_kirwin","apd_crosley_1944","apd_crosley_1944","USS","Kirwin","Fitting","___","1944-08-01","1945-11-04","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_kirwin","apd_crosley_1944","apd_crosley_1944","USS","Kirwin","Fitting","Completed","1945-11-04","1945-11-04","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_kirwin","apd_crosley_1944","apd_crosley_1944","USS","Kirwin","Active","___","1945-11-04","1946-04-06",
+"de_tev|uss_kirwin","apd_crosley_1944","apd_crosley_1944","USS","Kirwin","Reserve","Refit","1946-04-06","1965-01-15",
+"de_tev|uss_kirwin","apd_crosley_1944","apd_crosley_1944|1961","USS","Kirwin","Active","___","1965-01-15","1969-01-01",
+"de_tev|uss_kirwin","apd_crosley_1944","apd_crosley_1944|1961","USS","Kirwin","Reserve","___","1969-01-01","1974-09-15",
+"de_tev|uss_kirwin","apd_crosley_1944","apd_crosley_1944|1961","USS","Kirwin","Reserve","Scrapped","1974-09-15","1974-09-15",
+"de_tev|uss_kleinsmith","de_tev","de_tev","USS","Kleinsmith","Construction","Laid Down","1944-08-08","1944-08-08","sy_defoe_shipbuilding"
+"de_tev|uss_kleinsmith","de_tev","de_tev","USS","Kleinsmith","Construction","___","1944-08-08","1944-09-01","sy_defoe_shipbuilding"
+"de_tev|uss_kleinsmith","apd_crosley_1944","apd_crosley_1944","USS","Kleinsmith","Construction","Converted","1944-09-01","1944-09-01","sy_defoe_shipbuilding"
+"de_tev|uss_kleinsmith","apd_crosley_1944","apd_crosley_1944","USS","Kleinsmith","Construction","___","1944-09-01","1945-01-27","sy_defoe_shipbuilding"
+"de_tev|uss_kleinsmith","apd_crosley_1944","apd_crosley_1944","USS","Kleinsmith","Construction","Launched","1945-01-27","1945-01-27","sy_defoe_shipbuilding"
+"de_tev|uss_kleinsmith","apd_crosley_1944","apd_crosley_1944","USS","Kleinsmith","Fitting","___","1945-01-27","1945-06-01","sy_defoe_shipbuilding"
+"de_tev|uss_kleinsmith","apd_crosley_1944","apd_crosley_1944","USS","Kleinsmith","Fitting","___","1945-06-01","1945-06-12","sy_todd_new_orleans"
+"de_tev|uss_kleinsmith","apd_crosley_1944","apd_crosley_1944","USS","Kleinsmith","Fitting","Completed","1945-06-12","1945-06-12","sy_todd_new_orleans"
+"de_tev|uss_kleinsmith","apd_crosley_1944","apd_crosley_1944","USS","Kleinsmith","Active","Refit","1945-06-12","1947-01-01",
+"de_tev|uss_kleinsmith","apd_crosley_1944","apd_crosley_1944|1951_alt","USS","Kleinsmith","Active","Refit","1947-01-01","1951-01-01",
+"de_tev|uss_kleinsmith","apd_crosley_1944","apd_crosley_1944|1951","USS","Kleinsmith","Active","Refit","1951-01-01","1957-01-01",
+"de_tev|uss_kleinsmith","apd_crosley_1944","apd_crosley_1944|1960","USS","Kleinsmith","Active","___","1957-01-01","1960-05-16",
+"de_tev|uss_kleinsmith","apd_crosley_1944","apd_crosley_1944|1960","USS","Kleinsmith","Active","Sold","1960-05-16","1960-05-16",
+"de_tev|uss_kleinsmith","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Tien Shan","Active","Bought","1960-05-16","1960-05-16",
+"de_tev|uss_kleinsmith","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Tien Shan","Active","Refit","1960-05-16","1970-01-01",
+"de_tev|uss_kleinsmith","apd_tien_shan_1960","apd_tien_shan_1960|1970","ROCS","Tien Shan","Active","___","1970-01-01","1983-01-01",
+"de_tev|uss_kleinsmith","ffg_tien_shan_1983","","ROCS","Tien Shan","Active","Converted","1983-01-01","1983-01-01",
+"de_tev|uss_kleinsmith","ffg_tien_shan_1983","","ROCS","Tien Shan","Active","___","1983-01-01","1991-01-01",
+"de_tev|uss_kleinsmith","agc_tien_shan_1991","agc_tien_shan_1991","ROCS","Tien Shan","Active","Converted","1991-01-01","1991-01-01",
+"de_tev|uss_kleinsmith","agc_tien_shan_1991","agc_tien_shan_1991","ROCS","Tien Shan","Active","___","1991-01-01","1998-01-01",
+"de_tev|uss_kleinsmith","agc_tien_shan_1991","agc_tien_shan_1991","ROCS","Tien Shan","Active","Scrapped","1998-01-01","1998-01-01",
+"de_tev|uss_kline","de_tev","de_tev","USS","Kline","Construction","Laid Down","1944-05-27","1944-05-27","sy_bethlehem_fore_river"
+"de_tev|uss_kline","de_tev","de_tev","USS","Kline","Construction","___","1944-05-27","1944-06-27","sy_bethlehem_fore_river"
+"de_tev|uss_kline","de_tev","de_tev","USS","Kline","Construction","Launched","1944-06-27","1944-06-27","sy_bethlehem_fore_river"
+"de_tev|uss_kline","de_tev","de_tev","USS","Kline","Fitting","___","1944-06-27","1944-07-17","sy_bethlehem_fore_river"
+"de_tev|uss_kline","apd_crosley_1944","apd_crosley_1944","USS","Kline","Fitting","Converted","1944-07-17","1944-07-17","sy_bethlehem_fore_river"
+"de_tev|uss_kline","apd_crosley_1944","apd_crosley_1944","USS","Kline","Fitting","___","1944-07-17","1944-10-18","sy_bethlehem_fore_river"
+"de_tev|uss_kline","apd_crosley_1944","apd_crosley_1944","USS","Kline","Fitting","Completed","1944-10-18","1944-10-18","sy_bethlehem_fore_river"
+"de_tev|uss_kline","apd_crosley_1944","apd_crosley_1944","USS","Kline","Active","___","1944-10-18","1947-03-10",
+"de_tev|uss_kline","apd_crosley_1944","apd_crosley_1944","USS","Kline","Reserve","___","1947-03-10","1966-01-22",
+"de_tev|uss_kline","apd_crosley_1944","apd_crosley_1944","USS","Kline","Reserve","Sold","1966-01-22","1966-01-22",
+"de_tev|uss_kline","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Shou Shan","Reserve","Bought","1966-01-22","1966-01-22",
+"de_tev|uss_kline","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Shou Shan","Active","Refit","1966-01-22","1970-01-01",
+"de_tev|uss_kline","apd_tien_shan_1960","apd_tien_shan_1960|1970","ROCS","Shou Shan","Active","___","1970-01-01","1991-01-01",
+"de_tev|uss_kline","agc_tien_shan_1991","agc_tien_shan_1991","ROCS","Shou Shan","Active","Converted","1991-01-01","1991-01-01",
+"de_tev|uss_kline","agc_tien_shan_1991","agc_tien_shan_1991","ROCS","Shou Shan","Active","___","1991-01-01","1997-03-15",
+"de_tev|uss_kline","agc_tien_shan_1991","unarmed","ROCS","Shou Shan","Target","___","1997-03-15","2000-10-18",
+"de_tev|uss_kline","agc_tien_shan_1991","unarmed","ROCS","Shou Shan","Target","Sunk","2000-10-18","2000-10-18",
+"de_tev|uss_knudson","de_tev","de_tev","USS","Knudson","Construction","Laid Down","1943-12-23","1943-12-23","sy_bethlehem_hingham"
+"de_tev|uss_knudson","de_tev","de_tev","USS","Knudson","Construction","___","1943-12-23","1944-02-05","sy_bethlehem_hingham"
+"de_tev|uss_knudson","de_tev","de_tev","USS","Knudson","Construction","Launched","1944-02-05","1944-02-05","sy_bethlehem_hingham"
+"de_tev|uss_knudson","de_tev","de_tev","USS","Knudson","Fitting","___","1944-02-05","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_knudson","apd_crosley_1944","apd_crosley_1944","USS","Knudson","Fitting","Converted","1944-07-17","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_knudson","apd_crosley_1944","apd_crosley_1944","USS","Knudson","Fitting","___","1944-07-17","1944-11-25","sy_bethlehem_hingham"
+"de_tev|uss_knudson","apd_crosley_1944","apd_crosley_1944","USS","Knudson","Fitting","Completed","1944-11-25","1944-11-25","sy_bethlehem_hingham"
+"de_tev|uss_knudson","apd_crosley_1944","apd_crosley_1944","USS","Knudson","Active","___","1944-11-25","1946-11-04",
+"de_tev|uss_knudson","apd_crosley_1944","apd_crosley_1944","USS","Knudson","Reserve","Refit","1946-11-04","1953-08-06",
+"de_tev|uss_knudson","apd_crosley_1944","apd_crosley_1944|1951","USS","Knudson","Active","___","1953-08-06","1958-01-02",
+"de_tev|uss_knudson","apd_crosley_1944","apd_crosley_1944|1951","USS","Knudson","Reserve","___","1958-01-02","1972-07-15",
+"de_tev|uss_knudson","apd_crosley_1944","apd_crosley_1944|1951","USS","Knudson","Reserve","Scrapped","1972-07-15","1972-07-15",
+"de_tev|uss_leslie_l_b_knox","de_tev","de_tev","USS","Leslie L. B. Knox","Construction","Laid Down","1943-11-07","1943-11-07","sy_bethlehem_hingham"
+"de_tev|uss_leslie_l_b_knox","de_tev","de_tev","USS","Leslie L. B. Knox","Construction","___","1943-11-07","1944-01-08","sy_bethlehem_hingham"
+"de_tev|uss_leslie_l_b_knox","de_tev","de_tev","USS","Leslie L. B. Knox","Construction","Launched","1944-01-08","1944-01-08","sy_bethlehem_hingham"
+"de_tev|uss_leslie_l_b_knox","de_tev","de_tev","USS","Leslie L. B. Knox","Fitting","___","1944-01-08","1944-03-22","sy_bethlehem_hingham"
+"de_tev|uss_leslie_l_b_knox","de_tev","de_tev","USS","Leslie L. B. Knox","Fitting","Completed","1944-03-22","1944-03-22","sy_bethlehem_hingham"
+"de_tev|uss_leslie_l_b_knox","de_tev","de_tev","USS","Leslie L. B. Knox","Active","___","1944-03-22","1944-11-01",
+"de_tev|uss_leslie_l_b_knox","ff_tev_1944","ff_tev_1944","USS","Leslie L. B. Knox","Active","Modernized","1944-11-01","1944-11-01","nsy_new_york_navy_yard"
+"de_tev|uss_leslie_l_b_knox","ff_tev_1944","ff_tev_1944","USS","Leslie L. B. Knox","Active","___","1944-11-01","1946-06-15",
+"de_tev|uss_leslie_l_b_knox","ff_tev_1944","ff_tev_1944","USS","Leslie L. B. Knox","Reserve","___","1946-06-15","1972-01-01",
+"de_tev|uss_leslie_l_b_knox","ff_tev_1944","ff_tev_1944","USS","Leslie L. B. Knox","Reserve","Scrapped","1972-01-01","1972-01-01",
+"de_tev|uss_lough","de_tev","de_tev","USS","Lough","Construction","Laid Down","1943-12-08","1943-12-08","sy_bethlehem_hingham"
+"de_tev|uss_lough","de_tev","de_tev","USS","Lough","Construction","___","1943-12-08","1944-01-22","sy_bethlehem_hingham"
+"de_tev|uss_lough","de_tev","de_tev","USS","Lough","Construction","Launched","1944-01-22","1944-01-22","sy_bethlehem_hingham"
+"de_tev|uss_lough","de_tev","de_tev","USS","Lough","Fitting","___","1944-01-22","1944-05-02","sy_bethlehem_hingham"
+"de_tev|uss_lough","de_tev","de_tev","USS","Lough","Fitting","Completed","1944-05-02","1944-05-02","sy_bethlehem_hingham"
+"de_tev|uss_lough","de_tev","de_tev","USS","Lough","Active","___","1944-05-02","1946-06-24",
+"de_tev|uss_lough","de_tev","de_tev","USS","Lough","Reserve","___","1946-06-24","1969-11-01",
+"de_tev|uss_lough","de_tev","de_tev","USS","Lough","Reserve","Scrapped","1969-11-01","1969-11-01",
+"de_tev|uss_mcnulty","de_tev","de_tev","USS","McNulty","Construction","Laid Down","1943-11-17","1943-11-17","sy_bethlehem_hingham"
+"de_tev|uss_mcnulty","de_tev","de_tev","USS","McNulty","Construction","___","1943-11-17","1944-01-08","sy_bethlehem_hingham"
+"de_tev|uss_mcnulty","de_tev","de_tev","USS","McNulty","Construction","Launched","1944-01-08","1944-01-08","sy_bethlehem_hingham"
+"de_tev|uss_mcnulty","de_tev","de_tev","USS","McNulty","Fitting","___","1944-01-08","1944-03-31","sy_bethlehem_hingham"
+"de_tev|uss_mcnulty","de_tev","de_tev","USS","McNulty","Fitting","Completed","1944-03-31","1944-03-31","sy_bethlehem_hingham"
+"de_tev|uss_mcnulty","de_tev","de_tev","USS","McNulty","Active","___","1944-03-31","1946-07-02",
+"de_tev|uss_mcnulty","de_tev","de_tev","USS","McNulty","Reserve","___","1946-07-02","1972-03-01",
+"de_tev|uss_mcnulty","de_tev","unarmed","USS","McNulty","Target","___","1972-03-01","1972-11-16",
+"de_tev|uss_mcnulty","de_tev","unarmed","USS","McNulty","Target","Sunk","1972-11-16","1972-11-16",
+"de_tev|uss_metivier","de_tev","de_tev","USS","Metivier","Construction","Laid Down","1943-11-24","1943-11-24","sy_bethlehem_hingham"
+"de_tev|uss_metivier","de_tev","de_tev","USS","Metivier","Construction","___","1943-11-24","1944-01-12","sy_bethlehem_hingham"
+"de_tev|uss_metivier","de_tev","de_tev","USS","Metivier","Construction","Launched","1944-01-12","1944-01-12","sy_bethlehem_hingham"
+"de_tev|uss_metivier","de_tev","de_tev","USS","Metivier","Fitting","___","1944-01-12","1944-04-07","sy_bethlehem_hingham"
+"de_tev|uss_metivier","de_tev","de_tev","USS","Metivier","Fitting","Completed","1944-04-07","1944-04-07","sy_bethlehem_hingham"
+"de_tev|uss_metivier","de_tev","de_tev","USS","Metivier","Active","___","1944-04-07","1946-06-01",
+"de_tev|uss_metivier","de_tev","de_tev","USS","Metivier","Reserve","___","1946-06-01","1968-06-01",
+"de_tev|uss_metivier","de_tev","de_tev","USS","Metivier","Reserve","Scrapped","1968-06-01","1968-06-01",
+"de_tev|uss_myers","de_tev","de_tev","USS","Myers","Construction","Laid Down","1944-01-15","1944-01-15","sy_bethlehem_hingham"
+"de_tev|uss_myers","de_tev","de_tev","USS","Myers","Construction","___","1944-01-15","1944-02-15","sy_bethlehem_hingham"
+"de_tev|uss_myers","de_tev","de_tev","USS","Myers","Construction","Launched","1944-02-15","1944-02-15","sy_bethlehem_hingham"
+"de_tev|uss_myers","de_tev","de_tev","USS","Myers","Fitting","___","1944-02-15","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_myers","apd_crosley_1944","apd_crosley_1944","USS","Myers","Fitting","Converted","1944-07-17","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_myers","apd_crosley_1944","apd_crosley_1944","USS","Myers","Fitting","___","1944-07-17","1945-03-26","sy_bethlehem_hingham"
+"de_tev|uss_myers","apd_crosley_1944","apd_crosley_1944","USS","Myers","Fitting","Completed","1945-03-26","1945-03-26","sy_bethlehem_hingham"
+"de_tev|uss_myers","apd_crosley_1944","apd_crosley_1944","USS","Myers","Active","___","1945-03-26","1947-01-13",
+"de_tev|uss_myers","apd_crosley_1944","apd_crosley_1944","USS","Myers","Reserve","___","1947-01-13","1960-06-01",
+"de_tev|uss_myers","apd_crosley_1944","apd_crosley_1944","USS","Myers","Reserve","Sold","1960-06-01","1960-06-01",
+"de_tev|uss_parle","de_tev","de_tev","USS","Parle","Construction","Laid Down","1944-01-08","1944-01-08","sy_defoe_shipbuilding"
+"de_tev|uss_parle","de_tev","de_tev","USS","Parle","Construction","___","1944-01-08","1944-03-25","sy_defoe_shipbuilding"
+"de_tev|uss_parle","de_tev","de_tev","USS","Parle","Construction","Launched","1944-03-25","1944-03-25","sy_defoe_shipbuilding"
+"de_tev|uss_parle","de_tev","de_tev","USS","Parle","Fitting","___","1944-03-25","1944-07-15","sy_defoe_shipbuilding"
+"de_tev|uss_parle","de_tev","de_tev","USS","Parle","Fitting","___","1944-07-15","1944-07-29","sy_todd_new_orleans"
+"de_tev|uss_parle","de_tev","de_tev","USS","Parle","Fitting","Completed","1944-07-29","1944-07-29","sy_todd_new_orleans"
+"de_tev|uss_parle","de_tev","de_tev","USS","Parle","Active","___","1944-07-29","1946-07-10",
+"de_tev|uss_parle","de_tev","de_tev","USS","Parle","Reserve","___","1946-07-10","1951-03-02",
+"de_tev|uss_parle","de_tev","ff_tev_1944|1951","USS","Parle","Active","Modernized","1951-03-02","1951-03-02",
+"de_tev|uss_parle","de_tev","ff_tev_1944|1951","USS","Parle","Active","___","1951-03-02","1952-03-02",
+"de_tev|uss_parle","de_tev","ff_tev_1944|1951","USS","Parle","Training","Refit","1952-03-02","1955-01-01",
+"de_tev|uss_parle","de_tev","ff_tev_1944|1955","USS","Parle","Training","Refit","1955-01-01","1957-01-01",
+"de_tev|uss_parle","de_tev","ff_tev_1944|1957","USS","Parle","Training","Refit","1957-01-01","1960-01-01",
+"de_tev|uss_parle","de_tev","ff_tev_1944|1960","USS","Parle","Training","___","1960-01-01","1961-08-01",
+"de_tev|uss_parle","de_tev","ff_tev_1944|1960","USS","Parle","Active","___","1961-08-01","1962-10-21",
+"de_tev|uss_parle","de_tev","ff_tev_1944|1960","USS","Parle","Training","Refit","1962-10-21","1965-01-01",
+"de_tev|uss_parle","de_tev","ff_tev_1944|1965","USS","Parle","Training","___","1965-01-01","1970-07-01",
+"de_tev|uss_parle","de_tev","de_tev","USS","Parle","Target","___","1970-07-01","1970-10-27",
+"de_tev|uss_parle","de_tev","de_tev","USS","Parle","Target","Sunk","1970-10-27","1970-10-27",
+"de_tev|uss_peiffer","de_tev","de_tev","USS","Peiffer","Construction","Laid Down","1943-12-21","1943-12-21","sy_bethlehem_hingham"
+"de_tev|uss_peiffer","de_tev","de_tev","USS","Peiffer","Construction","___","1943-12-21","1944-01-26","sy_bethlehem_hingham"
+"de_tev|uss_peiffer","de_tev","de_tev","USS","Peiffer","Construction","Launched","1944-01-26","1944-01-26","sy_bethlehem_hingham"
+"de_tev|uss_peiffer","de_tev","de_tev","USS","Peiffer","Fitting","___","1944-01-26","1944-06-15","sy_bethlehem_hingham"
+"de_tev|uss_peiffer","de_tev","de_tev","USS","Peiffer","Fitting","Completed","1944-06-15","1944-06-15","sy_bethlehem_hingham"
+"de_tev|uss_peiffer","de_tev","de_tev","USS","Peiffer","Active","___","1944-06-15","1946-06-01",
+"de_tev|uss_peiffer","de_tev","de_tev","USS","Peiffer","Reserve","___","1946-06-01","1966-12-01",
+"de_tev|uss_peiffer","de_tev","de_tev","USS","Peiffer","Reserve","Scrapped","1966-12-01","1966-12-01",
+"de_tev|uss_ray_k_edwards","de_tev","de_tev","USS","Ray K. Edwards","Construction","Laid Down","1943-12-01","1943-12-01","nsy_charleston_navy_shipyard"
+"de_tev|uss_ray_k_edwards","de_tev","de_tev","USS","Ray K. Edwards","Construction","___","1943-12-01","1944-02-19","nsy_charleston_navy_shipyard"
+"de_tev|uss_ray_k_edwards","de_tev","de_tev","USS","Ray K. Edwards","Construction","Launched","1944-02-19","1944-02-19","nsy_charleston_navy_shipyard"
+"de_tev|uss_ray_k_edwards","de_tev","de_tev","USS","Ray K. Edwards","Fitting","___","1944-02-19","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_ray_k_edwards","apd_crosley_1944","apd_crosley_1944","USS","Ray K. Edwards","Fitting","Converted","1944-07-17","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_ray_k_edwards","apd_crosley_1944","apd_crosley_1944","USS","Ray K. Edwards","Fitting","___","1944-07-17","1945-06-11","nsy_charleston_navy_shipyard"
+"de_tev|uss_ray_k_edwards","apd_crosley_1944","apd_crosley_1944","USS","Ray K. Edwards","Fitting","Completed","1945-06-11","1945-06-11","nsy_charleston_navy_shipyard"
+"de_tev|uss_ray_k_edwards","apd_crosley_1944","apd_crosley_1944","USS","Ray K. Edwards","Active","___","1945-06-11","1946-08-30",
+"de_tev|uss_ray_k_edwards","apd_crosley_1944","apd_crosley_1944","USS","Ray K. Edwards","Reserve","___","1946-08-30","1960-06-01",
+"de_tev|uss_ray_k_edwards","apd_crosley_1944","apd_crosley_1944","USS","Ray K. Edwards","Reserve","Scrapped","1960-06-01","1960-06-01",
+"de_tev|uss_raymon_w_herndon","de_tev","de_tev","USS","Raymon W. Herndon","Construction","Laid Down","1944-06-12","1944-06-12","sy_bethlehem_fore_river"
+"de_tev|uss_raymon_w_herndon","de_tev","de_tev","USS","Raymon W. Herndon","Construction","___","1944-06-12","1944-07-15","sy_bethlehem_fore_river"
+"de_tev|uss_raymon_w_herndon","de_tev","de_tev","USS","Raymon W. Herndon","Construction","Launched","1944-07-15","1944-07-15","sy_bethlehem_fore_river"
+"de_tev|uss_raymon_w_herndon","de_tev","de_tev","USS","Raymon W. Herndon","Fitting","___","1944-07-15","1944-07-17","sy_bethlehem_fore_river"
+"de_tev|uss_raymon_w_herndon","apd_crosley_1944","apd_crosley_1944","USS","Raymon W. Herndon","Fitting","Converted","1944-07-17","1944-07-17","sy_bethlehem_fore_river"
+"de_tev|uss_raymon_w_herndon","apd_crosley_1944","apd_crosley_1944","USS","Raymon W. Herndon","Fitting","___","1944-07-17","1944-11-03","sy_bethlehem_fore_river"
+"de_tev|uss_raymon_w_herndon","apd_crosley_1944","apd_crosley_1944","USS","Raymon W. Herndon","Fitting","Completed","1944-11-03","1944-11-03","sy_bethlehem_fore_river"
+"de_tev|uss_raymon_w_herndon","apd_crosley_1944","apd_crosley_1944","USS","Raymon W. Herndon","Active","___","1944-11-03","1946-11-15",
+"de_tev|uss_raymon_w_herndon","apd_crosley_1944","apd_crosley_1944","USS","Raymon W. Herndon","Reserve","___","1946-11-15","1966-10-01",
+"de_tev|uss_raymon_w_herndon","apd_crosley_1944","apd_crosley_1944","USS","Raymon W. Herndon","Reserve","Sold","1966-10-01","1966-10-01",
+"de_tev|uss_raymon_w_herndon","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Heng Shan","Reserve","Bought","1966-10-01","1966-10-01",
+"de_tev|uss_raymon_w_herndon","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Heng Shan","Active","Refit","1966-10-01","1970-01-01",
+"de_tev|uss_raymon_w_herndon","apd_tien_shan_1960","apd_tien_shan_1960|1970","ROCS","Heng Shan","Active","___","1970-01-01","1976-01-01",
+"de_tev|uss_raymon_w_herndon","apd_tien_shan_1960","apd_tien_shan_1960|1970","ROCS","Heng Shan","Active","Scrapped","1976-01-01","1976-01-01",
+"de_tev|uss_rednour","de_tev","de_tev","USS","Rednour","Construction","Laid Down","1943-12-30","1943-12-30","sy_bethlehem_hingham"
+"de_tev|uss_rednour","de_tev","de_tev","USS","Rednour","Construction","___","1943-12-30","1944-02-12","sy_bethlehem_hingham"
+"de_tev|uss_rednour","de_tev","de_tev","USS","Rednour","Construction","Launched","1944-02-12","1944-02-12","sy_bethlehem_hingham"
+"de_tev|uss_rednour","de_tev","de_tev","USS","Rednour","Fitting","___","1944-02-12","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_rednour","apd_crosley_1944","apd_crosley_1944","USS","Rednour","Fitting","Converted","1944-07-17","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_rednour","apd_crosley_1944","apd_crosley_1944","USS","Rednour","Fitting","___","1944-07-17","1944-12-30","sy_bethlehem_hingham"
+"de_tev|uss_rednour","apd_crosley_1944","apd_crosley_1944","USS","Rednour","Fitting","Completed","1944-12-30","1944-12-30","sy_bethlehem_hingham"
+"de_tev|uss_rednour","apd_crosley_1944","apd_crosley_1944","USS","Rednour","Active","___","1944-12-30","1946-07-24",
+"de_tev|uss_rednour","apd_crosley_1944","apd_crosley_1944","USS","Rednour","Reserve","___","1946-07-24","1969-12-01",
+"de_tev|uss_rednour","apd_crosley_1944","apd_crosley_1944","USS","Rednour","Reserve","Sold","1969-12-01","1969-12-01",
+"de_tev|uss_rednour","apd_california_1963","apd_california_1963","ARM","Chihuahua","Reserve","Bought","1969-12-01","1969-12-01",
+"de_tev|uss_rednour","apd_california_1963","apd_california_1963","ARM","Chihuahua","Active","Refit","1969-12-01","1980-01-01",
+"de_tev|uss_rednour","apd_california_1963","apd_california_1963|1980","ARM","Chihuahua","Active","___","1980-01-01","2001-07-16",
+"de_tev|uss_rednour","apd_california_1963","apd_california_1963|1980","ARM","Chihuahua","Active","Scrapped","2001-07-16","2001-07-16",
+"de_tev|uss_register","de_tev","de_tev","USS","Register","Construction","Laid Down","1943-10-27","1943-10-27","nsy_charleston_navy_shipyard"
+"de_tev|uss_register","de_tev","de_tev","USS","Register","Construction","___","1943-10-27","1944-01-20","nsy_charleston_navy_shipyard"
+"de_tev|uss_register","de_tev","de_tev","USS","Register","Construction","Launched","1944-01-20","1944-01-20","nsy_charleston_navy_shipyard"
+"de_tev|uss_register","de_tev","de_tev","USS","Register","Fitting","___","1944-01-20","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_register","apd_crosley_1944","apd_crosley_1944","USS","Register","Fitting","Converted","1944-07-17","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_register","apd_crosley_1944","apd_crosley_1944","USS","Register","Fitting","___","1944-07-17","1945-01-11","nsy_charleston_navy_shipyard"
+"de_tev|uss_register","apd_crosley_1944","apd_crosley_1944","USS","Register","Fitting","Completed","1945-01-11","1945-01-11","nsy_charleston_navy_shipyard"
+"de_tev|uss_register","apd_crosley_1944","apd_crosley_1944","USS","Register","Active","___","1945-01-11","1946-03-31",
+"de_tev|uss_register","apd_crosley_1944","apd_crosley_1944","USS","Register","Reserve","___","1946-03-31","1966-10-01",
+"de_tev|uss_register","apd_crosley_1944","apd_crosley_1944","USS","Register","Reserve","Sold","1966-10-01","1966-10-01",
+"de_tev|uss_register","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Tai Shan","Reserve","Bought","1966-10-01","1966-10-01",
+"de_tev|uss_register","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Tai Shan","Active","Refit","1966-10-01","1970-01-01",
+"de_tev|uss_register","apd_tien_shan_1960","apd_tien_shan_1960|1970","ROCS","Tai Shan","Active","___","1970-01-01","1991-01-01",
+"de_tev|uss_register","apd_tien_shan_1960","apd_tien_shan_1960|1970","ROCS","Tai Shan","Active","Scrapped","1991-01-01","1991-01-01",
+"de_tev|uss_riley","de_tev","de_tev","USS","Riley","Construction","Laid Down","1943-10-20","1943-10-20","sy_bethlehem_hingham"
+"de_tev|uss_riley","de_tev","de_tev","USS","Riley","Construction","___","1943-10-20","1943-12-29","sy_bethlehem_hingham"
+"de_tev|uss_riley","de_tev","de_tev","USS","Riley","Construction","Launched","1943-12-29","1943-12-29","sy_bethlehem_hingham"
+"de_tev|uss_riley","de_tev","de_tev","USS","Riley","Fitting","___","1943-12-29","1944-03-13","sy_bethlehem_hingham"
+"de_tev|uss_riley","de_tev","de_tev","USS","Riley","Fitting","Completed","1944-03-13","1944-03-13","sy_bethlehem_hingham"
+"de_tev|uss_riley","de_tev","de_tev","USS","Riley","Active","___","1944-03-13","1947-01-15",
+"de_tev|uss_riley","de_tev","de_tev","USS","Riley","Reserve","___","1947-01-15","1968-07-10",
+"de_tev|uss_riley","de_tev","de_tev","USS","Riley","Reserve","Sold","1968-07-10","1968-07-10",
+"de_tev|uss_riley","ff_tai_yuan_1968","ff_tai_yuan_1968","ROCS","Tai Yuan","Reserve","Bought","1968-07-10","1968-07-10",
+"de_tev|uss_riley","ff_tai_yuan_1968","ff_tai_yuan_1968","ROCS","Tai Yuan","Active","___","1968-07-10","1997-01-01",
+"de_tev|uss_riley","ff_tai_yuan_1968","ff_tai_yuan_1968","ROCS","Tai Yuan","Active","Scrapped","1997-01-01","1997-01-01",
+"de_tev|uss_ringness","de_tev","de_tev","USS","Ringness","Construction","Laid Down","1943-12-23","1943-12-23","sy_bethlehem_hingham"
+"de_tev|uss_ringness","de_tev","de_tev","USS","Ringness","Construction","___","1943-12-23","1944-02-05","sy_bethlehem_hingham"
+"de_tev|uss_ringness","de_tev","de_tev","USS","Ringness","Construction","Launched","1944-02-05","1944-02-05","sy_bethlehem_hingham"
+"de_tev|uss_ringness","de_tev","de_tev","USS","Ringness","Fitting","___","1944-02-05","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_ringness","apd_crosley_1944","apd_crosley_1944","USS","Ringness","Fitting","Converted","1944-07-17","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_ringness","apd_crosley_1944","apd_crosley_1944","USS","Ringness","Fitting","___","1944-07-17","1944-10-25","sy_bethlehem_hingham"
+"de_tev|uss_ringness","apd_crosley_1944","apd_crosley_1944","USS","Ringness","Fitting","Completed","1944-10-25","1944-10-25","sy_bethlehem_hingham"
+"de_tev|uss_ringness","apd_crosley_1944","apd_crosley_1944","USS","Ringness","Active","___","1944-10-25","1946-06-05",
+"de_tev|uss_ringness","apd_crosley_1944","apd_crosley_1944","USS","Ringness","Reserve","___","1946-06-05","1974-09-15",
+"de_tev|uss_ringness","apd_crosley_1944","apd_crosley_1944","USS","Ringness","Reserve","Scrapped","1974-09-15","1974-09-15",
+"de_tev|uss_rogers_blood","de_tev","de_tev","USS","Rogers Blood","Construction","Laid Down","1945-04-12","1945-04-12","sy_bethlehem_hingham"
+"de_tev|uss_rogers_blood","de_tev","de_tev","USS","Rogers Blood","Construction","___","1945-04-12","1945-05-01","sy_bethlehem_hingham"
+"de_tev|uss_rogers_blood","apd_crosley_1944","apd_crosley_1944","USS","Rogers Blood","Construction","Converted","1945-05-01","1945-05-01","sy_bethlehem_hingham"
+"de_tev|uss_rogers_blood","apd_crosley_1944","apd_crosley_1944","USS","Rogers Blood","Construction","___","1945-05-01","1945-06-02","sy_bethlehem_hingham"
+"de_tev|uss_rogers_blood","apd_crosley_1944","apd_crosley_1944","USS","Rogers Blood","Construction","Launched","1945-06-02","1945-06-02","sy_bethlehem_hingham"
+"de_tev|uss_rogers_blood","apd_crosley_1944","apd_crosley_1944","USS","Rogers Blood","Fitting","___","1945-06-02","1945-08-22","sy_bethlehem_hingham"
+"de_tev|uss_rogers_blood","apd_crosley_1944","apd_crosley_1944","USS","Rogers Blood","Fitting","Completed","1945-08-22","1945-08-22","sy_bethlehem_hingham"
+"de_tev|uss_rogers_blood","apd_crosley_1944","apd_crosley_1944","USS","Rogers Blood","Active","___","1945-08-22","1946-03-19",
+"de_tev|uss_rogers_blood","apd_crosley_1944","apd_crosley_1944","USS","Rogers Blood","Reserve","___","1946-03-19","1960-06-01",
+"de_tev|uss_rogers_blood","apd_crosley_1944","apd_crosley_1944","USS","Rogers Blood","Reserve","Scrapped","1960-06-01","1960-06-01",
+"de_tev|uss_ruchamkin","de_tev","de_tev","USS","Ruchamkin","Construction","Laid Down","1944-02-14","1944-02-14","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_ruchamkin","de_tev","de_tev","USS","Ruchamkin","Construction","___","1944-02-14","1944-06-15","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_ruchamkin","de_tev","de_tev","USS","Ruchamkin","Construction","Launched","1944-06-15","1944-06-15","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_ruchamkin","de_tev","de_tev","USS","Ruchamkin","Fitting","___","1944-06-15","1944-07-17","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_ruchamkin","apd_crosley_1944","apd_crosley_1944","USS","Ruchamkin","Fitting","Converted","1944-07-17","1944-07-17","sy_dravo_wilmington"
+"de_tev|uss_ruchamkin","apd_crosley_1944","apd_crosley_1944","USS","Ruchamkin","Fitting","___","1944-07-17","1945-09-16","sy_dravo_wilmington"
+"de_tev|uss_ruchamkin","apd_crosley_1944","apd_crosley_1944","USS","Ruchamkin","Fitting","Completed","1945-09-16","1945-09-16","sy_dravo_wilmington"
+"de_tev|uss_ruchamkin","apd_crosley_1944","apd_crosley_1944","USS","Ruchamkin","Active","___","1945-09-16","1946-02-27",
+"de_tev|uss_ruchamkin","apd_crosley_1944","apd_crosley_1944","USS","Ruchamkin","Reserve","Refit","1946-02-27","1951-03-09",
+"de_tev|uss_ruchamkin","apd_crosley_1944","apd_crosley_1944|1951","USS","Ruchamkin","Active","___","1951-03-09","1957-08-13",
+"de_tev|uss_ruchamkin","apd_crosley_1944","apd_crosley_1944|1951","USS","Ruchamkin","Reserve","Refit","1957-08-13","1961-11-18",
+"de_tev|uss_ruchamkin","apd_crosley_1944","apd_crosley_1944|1961","USS","Ruchamkin","Active","___","1961-11-18","1969-11-24",
+"de_tev|uss_ruchamkin","apd_crosley_1944","apd_crosley_1944|1961","USS","Ruchamkin","Active","Sold","1969-11-24","1969-11-24",
+"de_tev|uss_ruchamkin","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Cordoba","Active","Bought","1969-11-24","1969-11-24",
+"de_tev|uss_ruchamkin","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Cordoba","Active","___","1969-11-24","1980-01-01",
+"de_tev|uss_ruchamkin","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Cordoba","Reserve","___","1980-01-01","1983-01-01",
+"de_tev|uss_ruchamkin","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Cordoba","Reserve","Museum","1983-01-01","1983-01-01","m_jaime_duque_park"
+"de_tev|uss_ruchamkin","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Cordoba","Museum","___","1983-01-01","","m_jaime_duque_park"
+"de_tev|uss_rudderow","de_tev","de_tev","USS","Rudderow","Construction","Laid Down","1943-07-15","1943-07-15","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_rudderow","de_tev","de_tev","USS","Rudderow","Construction","___","1943-07-15","1943-10-14","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_rudderow","de_tev","de_tev","USS","Rudderow","Construction","Launched","1943-10-14","1943-10-14","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_rudderow","de_tev","de_tev","USS","Rudderow","Fitting","___","1943-10-14","1944-05-14","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_rudderow","de_tev","de_tev","USS","Rudderow","Fitting","Completed","1944-05-14","1944-05-14","nsy_philadelphia_naval_shipyard"
+"de_tev|uss_rudderow","de_tev","de_tev","USS","Rudderow","Active","___","1944-05-14","1947-01-15",
+"de_tev|uss_rudderow","de_tev","de_tev","USS","Rudderow","Reserve","___","1947-01-15","1969-11-01",
+"de_tev|uss_rudderow","de_tev","de_tev","USS","Rudderow","Reserve","Scrapped","1969-11-01","1969-11-01",
+"de_tev|uss_scribner","de_tev","de_tev","USS","Scribner","Construction","Laid Down","1944-06-29","1944-06-29","sy_bethlehem_fore_river"
+"de_tev|uss_scribner","de_tev","de_tev","USS","Scribner","Construction","___","1944-06-29","1944-08-01","sy_bethlehem_fore_river"
+"de_tev|uss_scribner","de_tev","de_tev","USS","Scribner","Construction","Launched","1944-08-01","1944-08-01","sy_bethlehem_fore_river"
+"de_tev|uss_scribner","de_tev","de_tev","USS","Scribner","Fitting","___","1944-08-01","1944-09-01","sy_bethlehem_fore_river"
+"de_tev|uss_scribner","apd_crosley_1944","apd_crosley_1944","USS","Scribner","Fitting","Converted","1944-09-01","1944-09-01","sy_bethlehem_fore_river"
+"de_tev|uss_scribner","apd_crosley_1944","apd_crosley_1944","USS","Scribner","Fitting","___","1944-09-01","1944-12-20","sy_bethlehem_fore_river"
+"de_tev|uss_scribner","apd_crosley_1944","apd_crosley_1944","USS","Scribner","Fitting","Completed","1944-12-20","1944-12-20","sy_bethlehem_fore_river"
+"de_tev|uss_scribner","apd_crosley_1944","apd_crosley_1944","USS","Scribner","Active","___","1944-12-20","1946-11-15",
+"de_tev|uss_scribner","apd_crosley_1944","apd_crosley_1944","USS","Scribner","Reserve","___","1946-11-15","1966-08-01",
+"de_tev|uss_scribner","apd_crosley_1944","apd_crosley_1944","USS","Scribner","Reserve","Scrapped","1966-08-01","1966-08-01",
+"de_tev|uss_thomas_f_nickel","de_tev","de_tev","USS","Thomas F. Nickel","Construction","Laid Down","1943-12-15","1943-12-15","sy_bethlehem_hingham"
+"de_tev|uss_thomas_f_nickel","de_tev","de_tev","USS","Thomas F. Nickel","Construction","___","1943-12-15","1944-01-22","sy_bethlehem_hingham"
+"de_tev|uss_thomas_f_nickel","de_tev","de_tev","USS","Thomas F. Nickel","Construction","Launched","1944-01-22","1944-01-22","sy_bethlehem_hingham"
+"de_tev|uss_thomas_f_nickel","de_tev","de_tev","USS","Thomas F. Nickel","Fitting","___","1944-01-22","1944-06-09","sy_bethlehem_hingham"
+"de_tev|uss_thomas_f_nickel","de_tev","de_tev","USS","Thomas F. Nickel","Fitting","Completed","1944-06-09","1944-06-09","sy_bethlehem_hingham"
+"de_tev|uss_thomas_f_nickel","de_tev","de_tev","USS","Thomas F. Nickel","Active","___","1944-06-09","1946-05-31",
+"de_tev|uss_thomas_f_nickel","de_tev","de_tev","USS","Thomas F. Nickel","Reserve","Refit","1946-05-31","1948-07-08",
+"de_tev|uss_thomas_f_nickel","ff_tev_1944","ff_tev_1944|1951","USS","Thomas F. Nickel","Training","Refit","1948-07-08","1955-01-01",
+"de_tev|uss_thomas_f_nickel","ff_tev_1944","ff_tev_1944|1955-2","USS","Thomas F. Nickel","Training","___","1955-01-01","1958-02-26",
+"de_tev|uss_thomas_f_nickel","ff_tev_1944","ff_tev_1944|1955-2","USS","Thomas F. Nickel","Reserve","___","1958-02-26","1972-12-01",
+"de_tev|uss_thomas_f_nickel","ff_tev_1944","ff_tev_1944|1955-2","USS","Thomas F. Nickel","Reserve","Scrapped","1972-12-01","1972-12-01",
+"de_tev|uss_tinsman","de_tev","de_tev","USS","Tinsman","Construction","Laid Down","1943-12-21","1943-12-21","sy_bethlehem_hingham"
+"de_tev|uss_tinsman","de_tev","de_tev","USS","Tinsman","Construction","___","1943-12-21","1944-01-29","sy_bethlehem_hingham"
+"de_tev|uss_tinsman","de_tev","de_tev","USS","Tinsman","Construction","Launched","1944-01-29","1944-01-29","sy_bethlehem_hingham"
+"de_tev|uss_tinsman","de_tev","de_tev","USS","Tinsman","Fitting","___","1944-01-29","1944-06-26","sy_bethlehem_hingham"
+"de_tev|uss_tinsman","de_tev","de_tev","USS","Tinsman","Fitting","Completed","1944-06-26","1944-06-26","sy_bethlehem_hingham"
+"de_tev|uss_tinsman","de_tev","de_tev","USS","Tinsman","Active","___","1944-06-26","1946-05-11",
+"de_tev|uss_tinsman","de_tev","de_tev","USS","Tinsman","Reserve","___","1946-05-11","1969-11-01",
+"de_tev|uss_tinsman","de_tev","de_tev","USS","Tinsman","Reserve","Scrapped","1969-11-01","1969-11-01",
+"de_tev|uss_trollberg","de_tev","de_tev","USS","Tollberg","Construction","Laid Down","1943-12-30","1943-12-30","sy_bethlehem_hingham"
+"de_tev|uss_trollberg","de_tev","de_tev","USS","Tollberg","Construction","___","1943-12-30","1944-02-12","sy_bethlehem_hingham"
+"de_tev|uss_trollberg","de_tev","de_tev","USS","Tollberg","Construction","Launched","1944-02-12","1944-02-12","sy_bethlehem_hingham"
+"de_tev|uss_trollberg","de_tev","de_tev","USS","Tollberg","Fitting","___","1944-02-12","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_trollberg","apd_crosley_1944","apd_crosley_1944","USS","Tollberg","Fitting","Converted","1944-07-17","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_trollberg","apd_crosley_1944","apd_crosley_1944","USS","Tollberg","Fitting","___","1944-07-17","1945-01-31","sy_bethlehem_hingham"
+"de_tev|uss_trollberg","apd_crosley_1944","apd_crosley_1944","USS","Tollberg","Fitting","Completed","1945-01-31","1945-01-31","sy_bethlehem_hingham"
+"de_tev|uss_trollberg","apd_crosley_1944","apd_crosley_1944","USS","Tollberg","Active","___","1945-01-31","1946-12-20",
+"de_tev|uss_trollberg","apd_crosley_1944","apd_crosley_1944","USS","Tollberg","Reserve","___","1946-12-20","1965-08-14",
+"de_tev|uss_trollberg","apd_crosley_1944","apd_crosley_1944","USS","Tollberg","Reserve","Sold","1965-08-14","1965-08-14",
+"de_tev|uss_trollberg","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Almirante Padilla","Reserve","Bought","1965-08-14","1965-08-14",
+"de_tev|uss_trollberg","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Almirante Padilla","Active","___","1965-08-14","1973-01-01",
+"de_tev|uss_trollberg","apd_almirante_padilla_1965","apd_almirante_padilla_1965","ARC","Almirante Padilla","Active","Scrapped","1973-01-01","1973-01-01",
+"de_tev|uss_truxtun","de_tev","de_tev","USS","Truxtun","Construction","Laid Down","1943-12-13","1943-12-13","nsy_charleston_navy_shipyard"
+"de_tev|uss_truxtun","de_tev","de_tev","USS","Truxtun","Construction","___","1943-12-13","1944-03-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_truxtun","de_tev","de_tev","USS","Truxtun","Construction","Launched","1944-03-09","1944-03-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_truxtun","de_tev","de_tev","USS","Truxtun","Fitting","___","1944-03-09","1944-07-15","nsy_charleston_navy_shipyard"
+"de_tev|uss_truxtun","apd_crosley_1944","apd_crosley_1944","USS","Truxtun","Fitting","Converted","1944-07-15","1944-07-15","nsy_charleston_navy_shipyard"
+"de_tev|uss_truxtun","apd_crosley_1944","apd_crosley_1944","USS","Truxtun","Fitting","___","1944-07-15","1945-07-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_truxtun","apd_crosley_1944","apd_crosley_1944","USS","Truxtun","Fitting","Completed","1945-07-09","1945-07-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_truxtun","apd_crosley_1944","apd_crosley_1944","USS","Truxtun","Active","___","1945-07-09","1946-03-15",
+"de_tev|uss_truxtun","apd_crosley_1944","apd_crosley_1944","USS","Truxtun","Reserve","Renamed","1946-03-15","1963-06-24",
+"de_tev|uss_truxtun","apd_crosley_1944","apd_crosley_1944","USS","APD-98","Reserve","___","1963-06-24","1965-11-22",
+"de_tev|uss_truxtun","apd_crosley_1944","apd_crosley_1944","USS","APD-98","Reserve","Sold","1965-11-22","1965-11-22",
+"de_tev|uss_truxtun","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Fu Shan","Reserve","Bought","1965-11-22","1965-11-22",
+"de_tev|uss_truxtun","apd_tien_shan_1960","apd_tien_shan_1960","ROCS","Fu Shan","Active","___","1965-11-22","1970-01-01",
+"de_tev|uss_truxtun","apd_tien_shan_1960","apd_tien_shan_1960|1970","ROCS","Fu Shan","Active","___","1970-01-01","1983-01-01",
+"de_tev|uss_truxtun","ffg_tien_shan_1983","","ROCS","Fu Shan","Active","Modernized","1983-01-01","1983-01-01",
+"de_tev|uss_truxtun","ffg_tien_shan_1983","","ROCS","Fu Shan","Active","___","1983-01-01","1988-01-01",
+"de_tev|uss_truxtun","apd_tien_shan_1960","apd_tien_shan_1960|1970","ROCS","Fu Shan","Active","Converted","1988-01-01","1988-01-01",
+"de_tev|uss_truxtun","apd_tien_shan_1960","apd_tien_shan_1960|1970","ROCS","Fu Shan","Active","___","1988-01-01","1991-01-01",
+"de_tev|uss_truxtun","agc_tien_shan_1991","agc_tien_shan_1991","ROCS","Fu Shan","Active","Converted","1991-01-01","1991-01-01",
+"de_tev|uss_truxtun","agc_tien_shan_1991","agc_tien_shan_1991","ROCS","Fu Shan","Active","___","1991-01-01","1996-01-01",
+"de_tev|uss_truxtun","agc_tien_shan_1991","agc_tien_shan_1991","ROCS","Fu Shan","Active","Scrapped","1996-01-01","1996-01-01",
+"de_tev|uss_upham","de_tev","de_tev","USS","Upham","Construction","Laid Down","1943-12-13","1943-12-13","nsy_charleston_navy_shipyard"
+"de_tev|uss_upham","de_tev","de_tev","USS","Upham","Construction","___","1943-12-13","1944-03-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_upham","de_tev","de_tev","USS","Upham","Construction","Launched","1944-03-09","1944-03-09","nsy_charleston_navy_shipyard"
+"de_tev|uss_upham","de_tev","de_tev","USS","Upham","Fitting","___","1944-03-09","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_upham","apd_crosley_1944","apd_crosley_1944","USS","Upham","Fitting","Converted","1944-07-17","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_upham","apd_crosley_1944","apd_crosley_1944","USS","Upham","Fitting","___","1944-07-17","1945-07-23","nsy_charleston_navy_shipyard"
+"de_tev|uss_upham","apd_crosley_1944","apd_crosley_1944","USS","Upham","Fitting","Completed","1945-07-23","1945-07-23","nsy_charleston_navy_shipyard"
+"de_tev|uss_upham","apd_crosley_1944","apd_crosley_1944","USS","Upham","Active","___","1945-07-23","1946-04-25",
+"de_tev|uss_upham","apd_crosley_1944","apd_crosley_1944","USS","Upham","Reserve","___","1946-04-25","1980-06-01",
+"de_tev|uss_upham","apd_crosley_1944","apd_crosley_1944","USS","Upham","Reserve","Sold","1980-06-01","1980-06-01",
+"de_tev|uss_vogelgesang","de_tev","de_tev","USS","Vogelgesang","Construction","Laid Down","1943-12-01","1943-12-01","nsy_charleston_navy_shipyard"
+"de_tev|uss_vogelgesang","de_tev","de_tev","USS","Vogelgesang","Construction","___","1943-12-01","1944-03-12","nsy_charleston_navy_shipyard"
+"de_tev|uss_vogelgesang","de_tev","de_tev","USS","Vogelgesang","Construction","Cancelled","1944-03-12","1944-03-12","nsy_charleston_navy_shipyard"
+"de_tev|uss_vogelgesang","de_tev","de_tev","USS","Vogelgesang","Construction","Scrapped","1944-03-12","1944-03-12","nsy_charleston_navy_shipyard"
+"de_tev|uss_walsh","de_tev","de_tev","USS","Walsh","Construction","Laid Down","1945-02-27","1945-02-27","sy_bethlehem_hingham"
+"de_tev|uss_walsh","de_tev","de_tev","USS","Walsh","Construction","___","1945-02-27","1945-03-01","sy_bethlehem_hingham"
+"de_tev|uss_walsh","apd_crosley_1944","apd_crosley_1944","USS","Walsh","Construction","Converted","1945-03-01","1945-03-01","sy_bethlehem_hingham"
+"de_tev|uss_walsh","apd_crosley_1944","apd_crosley_1944","USS","Walsh","Construction","___","1945-03-01","1945-04-27","sy_bethlehem_hingham"
+"de_tev|uss_walsh","apd_crosley_1944","apd_crosley_1944","USS","Walsh","Construction","Launched","1945-04-27","1945-04-27","sy_bethlehem_hingham"
+"de_tev|uss_walsh","apd_crosley_1944","apd_crosley_1944","USS","Walsh","Fitting","___","1945-04-27","1945-07-11","sy_bethlehem_hingham"
+"de_tev|uss_walsh","apd_crosley_1944","apd_crosley_1944","USS","Walsh","Fitting","Completed","1945-07-11","1945-07-11","sy_bethlehem_hingham"
+"de_tev|uss_walsh","apd_crosley_1944","apd_crosley_1944","USS","Walsh","Active","___","1945-07-11","1946-04-26",
+"de_tev|uss_walsh","apd_crosley_1944","apd_crosley_1944","USS","Walsh","Reserve","___","1946-04-26","1966-05-01",
+"de_tev|uss_walsh","apd_crosley_1944","apd_crosley_1944","USS","Walsh","Reserve","Scrapped","1966-05-01","1966-05-01",
+"de_tev|uss_walter_b_cobb","de_tev","de_tev","USS","Walter B. Cobb","Construction","Laid Down","1944-01-15","1944-01-15","sy_bethlehem_hingham"
+"de_tev|uss_walter_b_cobb","de_tev","de_tev","USS","Walter B. Cobb","Construction","___","1944-01-15","1944-02-23","sy_bethlehem_hingham"
+"de_tev|uss_walter_b_cobb","de_tev","de_tev","USS","Walter B. Cobb","Construction","Launched","1944-02-23","1944-02-23","sy_bethlehem_hingham"
+"de_tev|uss_walter_b_cobb","de_tev","de_tev","USS","Walter B. Cobb","Fitting","___","1944-02-23","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_walter_b_cobb","apd_crosley_1944","apd_crosley_1944","USS","Walter B. Cobb","Fitting","Converted","1944-07-17","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_walter_b_cobb","apd_crosley_1944","apd_crosley_1944","USS","Walter B. Cobb","Fitting","___","1944-07-17","1945-04-25","sy_bethlehem_hingham"
+"de_tev|uss_walter_b_cobb","apd_crosley_1944","apd_crosley_1944","USS","Walter B. Cobb","Fitting","Completed","1945-04-25","1945-04-25","sy_bethlehem_hingham"
+"de_tev|uss_walter_b_cobb","apd_crosley_1944","apd_crosley_1944","USS","Walter B. Cobb","Active","___","1945-04-25","1946-03-29",
+"de_tev|uss_walter_b_cobb","apd_crosley_1944","apd_crosley_1944","USS","Walter B. Cobb","Reserve","___","1946-03-29","1966-04-21",
+"de_tev|uss_walter_b_cobb","apd_crosley_1944","apd_crosley_1944","USS","Walter B. Cobb","Reserve","Sunk","1966-04-21","1966-04-21",
+"de_tev|uss_walter_s_gorka","de_tev","de_tev","USS","Walter S. Gorka","Construction","Laid Down","1945-04-03","1945-04-03","sy_bethlehem_hingham"
+"de_tev|uss_walter_s_gorka","de_tev","de_tev","USS","Walter S. Gorka","Construction","___","1945-04-03","1945-05-01","sy_bethlehem_hingham"
+"de_tev|uss_walter_s_gorka","apd_crosley_1944","apd_crosley_1944","USS","Walter S. Gorka","Construction","Converted","1945-05-01","1945-05-01","sy_bethlehem_hingham"
+"de_tev|uss_walter_s_gorka","apd_crosley_1944","apd_crosley_1944","USS","Walter S. Gorka","Construction","___","1945-05-01","1945-05-26","sy_bethlehem_hingham"
+"de_tev|uss_walter_s_gorka","apd_crosley_1944","apd_crosley_1944","USS","Walter S. Gorka","Construction","Launched","1945-05-26","1945-05-26","sy_bethlehem_hingham"
+"de_tev|uss_walter_s_gorka","apd_crosley_1944","apd_crosley_1944","USS","Walter S. Gorka","Fitting","___","1945-05-26","1945-08-07","sy_bethlehem_hingham"
+"de_tev|uss_walter_s_gorka","apd_crosley_1944","apd_crosley_1944","USS","Walter S. Gorka","Fitting","Completed","1945-08-07","1945-08-07","sy_bethlehem_hingham"
+"de_tev|uss_walter_s_gorka","apd_crosley_1944","apd_crosley_1944","USS","Walter S. Gorka","Active","___","1945-08-07","1947-01-01",
+"de_tev|uss_walter_s_gorka","apd_crosley_1944","apd_crosley_1944","USS","Walter S. Gorka","Reserve","___","1947-01-01","1960-06-01",
+"de_tev|uss_walter_s_gorka","apd_crosley_1944","apd_crosley_1944","USS","Walter S. Gorka","Reserve","Sold","1960-06-01","1960-06-01",
+"de_tev|uss_walter_x_young","de_tev","de_tev","USS","Walter X. Young","Construction","Laid Down","1944-05-27","1944-05-27","sy_defoe_shipbuilding"
+"de_tev|uss_walter_x_young","de_tev","de_tev","USS","Walter X. Young","Construction","___","1944-05-27","1944-07-15","sy_defoe_shipbuilding"
+"de_tev|uss_walter_x_young","apd_crosley_1944","apd_crosley_1944","USS","Walter X. Young","Construction","Converted","1944-07-15","1944-07-15","sy_defoe_shipbuilding"
+"de_tev|uss_walter_x_young","apd_crosley_1944","apd_crosley_1944","USS","Walter X. Young","Construction","___","1944-07-15","1944-09-30","sy_defoe_shipbuilding"
+"de_tev|uss_walter_x_young","apd_crosley_1944","apd_crosley_1944","USS","Walter X. Young","Construction","Launched","1944-09-30","1944-09-30","sy_defoe_shipbuilding"
+"de_tev|uss_walter_x_young","apd_crosley_1944","apd_crosley_1944","USS","Walter X. Young","Fitting","___","1944-09-30","1945-04-15","sy_defoe_shipbuilding"
+"de_tev|uss_walter_x_young","apd_crosley_1944","apd_crosley_1944","USS","Walter X. Young","Fitting","___","1945-04-15","1945-05-01","sy_todd_new_orleans"
+"de_tev|uss_walter_x_young","apd_crosley_1944","apd_crosley_1944","USS","Walter X. Young","Fitting","Completed","1945-05-01","1945-05-01","sy_todd_new_orleans"
+"de_tev|uss_walter_x_young","apd_crosley_1944","apd_crosley_1944","USS","Walter X. Young","Active","___","1945-05-01","1946-07-02",
+"de_tev|uss_walter_x_young","apd_crosley_1944","apd_crosley_1944","USS","Walter X. Young","Reserve","___","1946-07-02","1962-05-01",
+"de_tev|uss_walter_x_young","apd_crosley_1944","unarmed","USS","Walter X. Young","Target","___","1962-05-01","1967-04-11",
+"de_tev|uss_walter_x_young","apd_crosley_1944","unarmed","USS","Walter X. Young","Target","Sunk","1967-04-11","1967-04-11",
+"de_tev|uss_wantuck","de_tev","de_tev","USS","Wantuck","Construction","Laid Down","1944-08-17","1944-08-17","sy_bethlehem_fore_river"
+"de_tev|uss_wantuck","de_tev","de_tev","USS","Wantuck","Construction","___","1944-08-17","1944-09-25","sy_bethlehem_fore_river"
+"de_tev|uss_wantuck","de_tev","de_tev","USS","Wantuck","Construction","Launched","1944-09-25","1944-09-25","sy_bethlehem_fore_river"
+"de_tev|uss_wantuck","de_tev","de_tev","USS","Wantuck","Fitting","___","1944-09-25","1944-10-01","sy_bethlehem_fore_river"
+"de_tev|uss_wantuck","apd_crosley_1944","apd_crosley_1944","USS","Wantuck","Fitting","Converted","1944-10-01","1944-10-01","sy_bethlehem_fore_river"
+"de_tev|uss_wantuck","apd_crosley_1944","apd_crosley_1944","USS","Wantuck","Fitting","___","1944-10-01","1944-12-30","sy_bethlehem_fore_river"
+"de_tev|uss_wantuck","apd_crosley_1944","apd_crosley_1944","USS","Wantuck","Fitting","Completed","1944-12-30","1944-12-30","sy_bethlehem_fore_river"
+"de_tev|uss_wantuck","apd_crosley_1944","apd_crosley_1944","USS","Wantuck","Active","Refit","1944-12-30","1950-01-01",
+"de_tev|uss_wantuck","apd_crosley_1944","apd_crosley_1944|1951","USS","Wantuck","Active","___","1950-01-01","1957-11-15",
+"de_tev|uss_wantuck","apd_crosley_1944","apd_crosley_1944|1951","USS","Wantuck","Reserve","___","1957-11-15","1958-03-04",
+"de_tev|uss_wantuck","apd_crosley_1944","apd_crosley_1944|1951","USS","Wantuck","Reserve","Scrapped","1958-03-04","1958-03-04",
+"de_tev|uss_weiss","de_tev","de_tev","USS","Weiss","Construction","Laid Down","1944-10-14","1944-10-14","sy_defoe_shipbuilding"
+"de_tev|uss_weiss","de_tev","de_tev","USS","Weiss","Construction","___","1944-10-14","1944-11-01","sy_defoe_shipbuilding"
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944","USS","Weiss","Construction","Converted","1944-11-01","1944-11-01","sy_defoe_shipbuilding"
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944","USS","Weiss","Construction","___","1944-11-01","1945-02-17","sy_defoe_shipbuilding"
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944","USS","Weiss","Construction","Launched","1945-02-17","1945-02-17","sy_defoe_shipbuilding"
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944","USS","Weiss","Fitting","___","1945-02-17","1945-06-21","sy_defoe_shipbuilding"
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944","USS","Weiss","Fitting","___","1945-06-21","1945-07-07","sy_todd_new_orleans"
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944","USS","Weiss","Fitting","Completed","1945-07-07","1945-07-07","sy_todd_new_orleans"
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944","USS","Weiss","Active","Refit","1945-07-07","1946-01-01",
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944|1951_alt","USS","Weiss","Active","___","1946-01-01","1949-05-02",
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944|1951_alt","USS","Weiss","Reserve","Refit","1949-05-02","1950-10-14",
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944|1951","USS","Weiss","Active","___","1950-10-14","1958-03-02",
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944|1951","USS","Weiss","Reserve","Refit","1958-03-02","1961-11-20",
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944|1961","USS","Weiss","Active","___","1961-11-20","1970-01-01",
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944|1961","USS","Weiss","Reserve","___","1970-01-01","1974-09-15",
+"de_tev|uss_weiss","apd_crosley_1944","apd_crosley_1944|1961","USS","Weiss","Reserve","Scrapped","1974-09-15","1974-09-15",
+"de_tev|uss_william_j_pattison","de_tev","de_tev","USS","William J. Pattison","Construction","Laid Down","1944-01-04","1944-01-04","sy_bethlehem_hingham"
+"de_tev|uss_william_j_pattison","de_tev","de_tev","USS","William J. Pattison","Construction","___","1944-01-04","1944-02-15","sy_bethlehem_hingham"
+"de_tev|uss_william_j_pattison","de_tev","de_tev","USS","William J. Pattison","Construction","Launched","1944-02-15","1944-02-15","sy_bethlehem_hingham"
+"de_tev|uss_william_j_pattison","de_tev","de_tev","USS","William J. Pattison","Fitting","___","1944-02-15","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_william_j_pattison","apd_crosley_1944","apd_crosley_1944","USS","William J. Pattison","Fitting","Converted","1944-07-17","1944-07-17","sy_bethlehem_hingham"
+"de_tev|uss_william_j_pattison","apd_crosley_1944","apd_crosley_1944","USS","William J. Pattison","Fitting","___","1944-07-17","1945-02-27","sy_bethlehem_hingham"
+"de_tev|uss_william_j_pattison","apd_crosley_1944","apd_crosley_1944","USS","William J. Pattison","Fitting","Completed","1945-02-27","1945-02-27","sy_bethlehem_hingham"
+"de_tev|uss_william_j_pattison","apd_crosley_1944","apd_crosley_1944","USS","William J. Pattison","Active","___","1945-02-27","1946-03-01",
+"de_tev|uss_william_j_pattison","apd_crosley_1944","apd_crosley_1944","USS","William J. Pattison","Reserve","___","1946-03-01","1960-06-01",
+"de_tev|uss_william_j_pattison","apd_crosley_1944","apd_crosley_1944","USS","William J. Pattison","Reserve","Scrapped","1960-06-01","1960-06-01",
+"de_tev|uss_william_m_hobby","de_tev","de_tev","USS","William M. Hobby","Construction","Laid Down","1943-11-15","1943-11-15","nsy_charleston_navy_shipyard"
+"de_tev|uss_william_m_hobby","de_tev","de_tev","USS","William M. Hobby","Construction","___","1943-11-15","1944-02-02","nsy_charleston_navy_shipyard"
+"de_tev|uss_william_m_hobby","de_tev","de_tev","USS","William M. Hobby","Construction","Launched","1944-02-02","1944-02-02","nsy_charleston_navy_shipyard"
+"de_tev|uss_william_m_hobby","de_tev","de_tev","USS","William M. Hobby","Fitting","___","1944-02-02","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_william_m_hobby","apd_crosley_1944","apd_crosley_1944","USS","William M. Hobby","Fitting","Converted","1944-07-17","1944-07-17","nsy_charleston_navy_shipyard"
+"de_tev|uss_william_m_hobby","apd_crosley_1944","apd_crosley_1944","USS","William M. Hobby","Fitting","___","1944-07-17","1945-04-04","nsy_charleston_navy_shipyard"
+"de_tev|uss_william_m_hobby","apd_crosley_1944","apd_crosley_1944","USS","William M. Hobby","Fitting","Completed","1945-04-04","1945-04-04","nsy_charleston_navy_shipyard"
+"de_tev|uss_william_m_hobby","apd_crosley_1944","apd_crosley_1944","USS","William M. Hobby","Active","___","1945-04-04","1946-04-06",
+"de_tev|uss_william_m_hobby","apd_crosley_1944","apd_crosley_1944","USS","William M. Hobby","Reserve","___","1946-04-06","1967-07-23",
+"de_tev|uss_william_m_hobby","apd_crosley_1944","apd_crosley_1944","USS","William M. Hobby","Reserve","Sold","1967-07-23","1967-07-23",
+"de_tev|uss_william_m_hobby","apd_kyung_nam_1959","apd_kyung_nam_1959","ROKS","Jeju","Reserve","Bought","1967-07-23","1967-07-23",
+"de_tev|uss_william_m_hobby","apd_kyung_nam_1959","apd_kyung_nam_1959","ROKS","Jeju","Active","Refit","1967-07-23","1979-01-01",
+"de_tev|uss_william_m_hobby","apd_kyung_nam_1959","apd_kyung_nam_1959|1979","ROKS","Jeju","Active","___","1979-01-01","1989-01-01",
+"de_tev|uss_william_m_hobby","apd_kyung_nam_1959","apd_kyung_nam_1959|1979","ROKS","Jeju","Active","Scrapped","1989-01-01","1989-01-01",
 "de_wgt|uss_abercrombie","de_wgt","","USS","Abercrombie","Construction","Laid Down","1943-11-01","1943-11-01",
 "de_wgt|uss_abercrombie","de_wgt","","USS","Abercrombie","Construction","___","1943-11-01","1944-01-14",
 "de_wgt|uss_abercrombie","de_wgt","","USS","Abercrombie","Construction","Launched","1944-01-14","1944-01-14",
