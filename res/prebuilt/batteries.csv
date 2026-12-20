@@ -68,6 +68,7 @@ BatteryID,BatteryCaliber,GunMountID,LauncherMountID,BowArc,NearBowArc,OnBowArc,B
 533-tt-hull_x4,533,,533-tt-hull,1,1,1,0,1,1,1,0,1,1,1,0,4
 533-tt-hull_x3-aft,533,,533-tt-hull,0,0,0,0,1,1,1,0,1,1,1,0,3
 533-tt-hull_x2-side,533,,533-tt-hull,0,0,0,0,1,1,1,0,0,0,0,0,2
+533-tt-hull_x2-aft,533,,533-tt-hull,0,0,0,0,0,0,0,0,2,2,2,0,2
 533-tt-dual-uk_x4,533,,533-tt-dual-uk,0,0,0,2,2,2,2,2,0,0,0,0,4
 533-tt-dual-uk_x2,533,,533-tt-dual-uk,0,0,0,1,1,1,1,1,0,0,0,0,2
 533-tt-dual-jpn_x4,533,,533-tt-dual-jpn,0,0,0,2,2,2,2,2,0,0,0,0,4
@@ -318,6 +319,7 @@ BatteryID,BatteryCaliber,GunMountID,LauncherMountID,BowArc,NearBowArc,OnBowArc,B
 324-mk108_x4-bbxx,323.9,,324-mk108,2,2,2,4,4,4,4,3,2,2,2,0,4
 324-mk108_x2-bx,323.9,,324-mk108,1,1,1,2,2,2,2,2,1,1,1,0,2
 324-mk108_x2-bb,323.9,,324-mk108,2,2,2,2,2,2,2,1,0,0,0,0,2
+324-mk108_x1-b-3,323.9,,324-mk108,1,1,1,1,1,1,1,0,0,0,0,0,1
 324-mk108_x1-b-2,323.9,,324-mk108,1,1,1,1,1,1,0,0,0,0,0,0,1
 324-mk108_x1-b,323.9,,324-mk108,1,1,1,1,1,1,1,1,0,0,0,0,1
 320-c-m1870-81_x4,320,320-c-m1870-81,,1,1,1,1,2,2,2,1,1,1,1,0,4
@@ -1570,6 +1572,7 @@ BatteryID,BatteryCaliber,GunMountID,LauncherMountID,BowArc,NearBowArc,OnBowArc,B
 127-ag-mk30-mod0_x2-ay-fram,127,127-ag-mk30-mod0,,1,1,1,1,2,2,2,2,1,1,1,2,2
 127-ag-mk30-mod0_x2-ay,127,127-ag-mk30-mod0,,1,1,1,2,2,2,2,2,1,1,1,2,2
 127-ag-mk30-mod0_x2-ax,127,127-ag-mk30-mod0,,1,1,1,2,2,2,2,2,1,1,1,2,2
+127-ag-mk30-mod0_x2_ar,127,127-ag-mk30-mod0,,1,1,1,2,2,2,2,0,0,0,0,2,2
 127-ag-mk30-mod0_ry,127,127-ag-mk30-mod0,,0,0,0,2,2,2,2,2,1,1,1,2,2
 127-ag-mk30-mod0_ab,127,127-ag-mk30-mod0,,2,2,2,2,2,2,2,2,0,0,0,2,2
 127-ag-mk30-mod0_x1-x,127,127-ag-mk30-mod0,,0,0,1,1,1,1,1,1,1,1,1,1,1
@@ -2442,6 +2445,7 @@ BatteryID,BatteryCaliber,GunMountID,LauncherMountID,BowArc,NearBowArc,OnBowArc,B
 76-gs-pi_x1-a,76,76-gs-pi,,1,1,1,1,1,1,1,0.5,0,0,0,0,1
 76-gs-mk33_x3-aby,76,76-gs-mk33,,2,2,2,3,3,3,3,3,1,1,1,3,3
 76-gs-mk33_x2-bx,76,76-gs-mk33,,1,1,1,2,2,2,2,2,1,1,1,2,2
+76-gs-mk33_x1-a,76,76-gs-mk33,,1,1,1,1,1,1,1,1,0,0,0,1,1
 76-gs-mk2_aps,76,76-gs-mk2,,,2,,,,,2,,,0,,,3
 76-gs-mk11_x3-aby,76,76-gs-mk11,,2,2,2,3,3,3,3,2,1,1,1,3,3
 76-gs-mk11_x1-fore,76,76-gs-mk11,,,1,,,,,1,,,0,,,1
@@ -2504,9 +2508,12 @@ BatteryID,BatteryCaliber,GunMountID,LauncherMountID,BowArc,NearBowArc,OnBowArc,B
 76-cp-p1914-aa_x1-aft,76,76-cp-p1914-aa,,0,0,0,1,1,1,1,1,1,1,1,1,1
 76-cp-mk34_x3-aby,76,76-cp-mk34,,2,2,2,3,3,3,3,3,1,1,1,3,3
 76-cp-mk34_x2-centerline,76,76-cp-mk34,,0,0,0,2,2,2,1,0,0,0,0,2,2
+76-cp-mk34_x2-ay-2,76,76-cp-mk34,,1,1,1,2,2,2,2,2,1,1,1,2,2
 76-cp-mk34_x2-ay,76,76-cp-mk34,,1,1,1,1,2,2,2,2,1,1,1,2,2
 76-cp-mk34_x2-allen-m-sumner,76,76-cp-mk34,,,1,1,1,1,,1,1,1,2,,1,2
 76-cp-mk34_x2-aft,76,76-cp-mk34,,0,0,0,1,1,1,1,,,2,,2,2
+76-cp-mk34_x1-y,76,76-cp-mk34,,0,0,0,0,1,1,1,1,1,1,1,1,1
+76-cp-mk34_x1-a,76,76-cp-mk34,,1,1,1,1,1,1,1,1,0,0,0,1,1
 76-cp-mk27_x20-midway,76,76-cp-mk27,,,4,,,,,9.5,,,3,,,20
 76-cp-mk27_x18-midway,76,76-cp-mk27,,,2,,,,,9,,,3,,,18
 76-cp-mk27_x15-essex,76,76-cp-mk27,,,5.5,,,,,6.5,,,5,,,15
@@ -4514,6 +4521,7 @@ BatteryID,BatteryCaliber,GunMountID,LauncherMountID,BowArc,NearBowArc,OnBowArc,B
 25-cp-cad-m1939_x1-mid,25,25-cp-cad-m1939,,0,0,0,1,1,1,1,1,0,0,0,1,1
 25-cp-cad-m1939_x1,25,25-cp-cad-m1939,,0,0,0,1,1,1,1,1,1,1,1,1,1
 25-cp-2m-3m_x2-aft,25,25-cp-2m-3m,,0,0,0,1,1,1,1,1,1,1,2,1.5,2
+25-cp-2m-3m_x1-aft,25,25-cp-2m-3m,,0,0,0,1,1,1,1,1,1,1,1,1,1
 25-ag-type96-triple_x24,25,25-ag-type96-triple,,,5,,,,,12,,,10,,,24
 25-ag-type96-triple_x16,25,25-ag-type96-triple,,,4,,,,,8,,,7,,,16
 25-ag-type96-triple_x8,25,25-ag-type96-triple,,,3,,,,,4,,,2,,,8
