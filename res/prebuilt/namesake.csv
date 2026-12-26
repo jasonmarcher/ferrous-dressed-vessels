@@ -13,6 +13,8 @@ _Lingual,Gemstone,Turquoise,https://en.wikipedia.org/wiki/Turquoise
 _Lingual,Geography,Ocean,https://en.wiktionary.org/wiki/Ocean
 _Lingual,Heraldic Symbol,Chevron,https://en.wikipedia.org/wiki/Chevron_(insignia)
 _Lingual,Heraldic Symbol,Crescent,
+_Lingual,Mineral,Lodestone,https://en.wikipedia.org/wiki/Lodestone
+_Lingual,Mineral,Magnet,https://en.wikipedia.org/wiki/Magnet
 _Lingual,Named Object,Aslat,
 _Lingual,Named Object,Flag of the United States,https://en.wikipedia.org/wiki/Flag_of_the_United_States
 _Lingual,Named Object,Royal Oak,https://en.wikipedia.org/wiki/Royal_Oak
@@ -64,6 +66,7 @@ _Lingual,Poetic Phrase,Field of a Thousand Generations,https://en.wikipedia.org/
 _Lingual,Poetic Phrase,Girl of my Heart,https://en.wikipedia.org/wiki/Manx_language
 _Lingual,Poetic Phrase,Swift and Sure,
 _Lingual,Poetic Phrase,Thousand Years,https://en.wikipedia.org/wiki/Chitose
+_Lingual,Poetic Phrase,Conqueror of All Enemies,
 _Lingual,Portmanteau,Zubian,https://en.wikipedia.org/wiki/HMS_Zubian
 _Lingual,Song,It's a Long Way to Tipperary,https://en.wikipedia.org/wiki/It%27s_a_Long_Way_to_Tipperary
 _Lingual,Song,La Marseillaise,https://en.wikipedia.org/wiki/La_Marseillaise
@@ -447,6 +450,9 @@ _Lingual,,Wrestler,
 _Lingual,,Yeoman,https://en.wikipedia.org/wiki/Yeoman_(disambiguation)
 _Lingual,,Zealous,
 _Lingual,,Zest,
+_Lingual,,Buttress,https://en.wikipedia.org/wiki/Buttress
+_Lingual,,Deperm,https://en.wiktionary.org/wiki/deperm
+_Lingual,,Execute,
 Animal,Arachnid,Spider,https://en.wikipedia.org/wiki/Spider
 Animal,Bird,Albatross,https://en.wikipedia.org/wiki/Albatross
 Animal,Bird,American Robin,https://en.wikipedia.org/wiki/American_robin
@@ -893,6 +899,8 @@ Geographical,Island,"Tenedos, Turkey",https://en.wikipedia.org/wiki/Tenedos
 Geographical,Island,"Tobago, Trinidad and Tobago",https://en.wikipedia.org/wiki/Trinidad
 Geographical,Island,"Trinidad, Trinidad and Tobago",https://en.wikipedia.org/wiki/Trinidad
 Geographical,Island,"Valcour Island, New York, US",https://en.wikipedia.org/wiki/Valcour_Island
+Geographical,Island,"Liberty Island, New York, US",https://en.wikipedia.org/wiki/Liberty_Island
+Geographical,Island,"Woody Island, China",https://en.wikipedia.org/wiki/Woody_Island_(South_China_Sea)
 Geographical,Lake,"Lake Carnegie, New Jersey, US",https://en.wikipedia.org/wiki/Lake_Carnegie_(New_Jersey)
 Geographical,Lake,"Lake Superior, North America",https://en.wikipedia.org/wiki/Lake_Superior
 Geographical,Lake,"Lake Tahoe, California, US",https://en.wikipedia.org/wiki/Lake_Tahoe
@@ -1122,6 +1130,7 @@ Geographical,River,"Yura River, Japan",https://en.wikipedia.org/wiki/Yura_River_
 Geographical,River,"Zambezi, Mozambique",https://en.wikipedia.org/wiki/Zambezi#/media/File:Zambezi.svg
 Geographical,Sandbar,"Amanohashidate, Kyoto Prefecture, Japan",https://en.wikipedia.org/wiki/Amanohashidate
 Geographical,Sandbar,"Zand, Belgium",
+Geographical,Sea,Caribbean Sea,https://en.wikipedia.org/wiki/Caribbean_Sea
 Geographical,Sound,"Albemarle Sound, North Carolina, US",https://en.wikipedia.org/wiki/Albemarle_Sound
 Geographical,Sound,"Altamaha Sound, Georgia, US",https://en.wikipedia.org/wiki/Altamaha_River
 Geographical,Sound,"Barnes Sound, Florida, US",https://en.wikipedia.org/wiki/Barnes_Sound
@@ -1253,6 +1262,7 @@ Historical,Land Battle,"Siege of Petropavlovsk, Crimean War",https://en.wikipedi
 Historical,Land Battle,"Siege of Tobruk, World War II",https://en.wikipedia.org/wiki/Siege_of_Tobruk
 Historical,Land Battle,"Siege of Vicksburg, American Civil War",https://en.wikipedia.org/wiki/Siege_of_Vicksburg
 Historical,Land Battle,"Siege of Yorktown, American Revolutionary War",https://en.wikipedia.org/wiki/Siege_of_Yorktown
+Historical,Land Battle,"Battle of Ngọc Hồi-Đống Đa, Qing invasion of Đại Việt",https://en.wikipedia.org/wiki/Battle_of_Ng%E1%BB%8Dc_H%E1%BB%93i-%C4%90%E1%BB%91ng_%C4%90a
 Historical,Military Campaign,"Admiralty Islands Campaign, World War II",https://en.wikipedia.org/wiki/Admiralty_Islands_campaign
 Historical,Military Campaign,"Battle of Sicily, World War II",https://en.wikipedia.org/wiki/Allied_invasion_of_Sicily
 Historical,Military Campaign,"Bougainville Campaign, World War II",https://en.wikipedia.org/wiki/Bougainville_campaign
@@ -1262,7 +1272,6 @@ Historical,Military Campaign,"Guadalcanal Campaign, World War II",https://en.wik
 Historical,Military Campaign,"Solomon Islands Campaign, World War II",https://en.wikipedia.org/wiki/Solomon_Islands_campaign
 Historical,Military Campaign,"Spanish Armada, Anglo-Spanish War (1585–1604)",https://en.wikipedia.org/wiki/Spanish_Armada
 Historical,Monument,Colossus of Rhodes,https://en.wikipedia.org/wiki/Colossus_of_Rhodes
-Historical,Naval Academy,"Naval Academy Etajima, Hiroshima Prefecture, Japan",https://en.wikipedia.org/wiki/Naval_Academy_Etajima
 Historical,Naval Battle,Action at Barfleur. War of the Grand Alliance,https://en.wikipedia.org/wiki/Action_at_Barfleur
 Historical,Naval Battle,"Battle of Badung Strait, World War II",https://en.wikipedia.org/wiki/Battle_of_Badung_Strait
 Historical,Naval Battle,"Battle of Camperdown, War of the First Coalition",https://en.wikipedia.org/wiki/Battle_of_Camperdown
@@ -1305,6 +1314,15 @@ Historical,Naval Battle,"Battle of Vigo Bay, War of the Spanish Succession",http
 Historical,Naval Battle,"Naval Battle of Casablanca, World War II",https://en.wikipedia.org/wiki/Naval_Battle_of_Casablanca
 Historical,Naval Battle,"Second Battle of Cape Finisterre, War of the Austrian Succession",https://en.wikipedia.org/wiki/War_of_the_Austrian_Succession
 Historical,Naval Battle,"St. James' Day Battle, Second Anglo-Dutch War",https://en.wikipedia.org/wiki/St._James%27_Day_Battle
+Historical,Naval Battle,"Battle of Dangpo, Imjin War",https://en.wikipedia.org/wiki/Battle_of_Dangpo_(1592)
+Historical,Naval Battle,"Battle of Vạn Kiếp, Second Mongol Invasion of Đại Việt",https://en.wikipedia.org/wiki/Mongol_invasions_of_Vietnam
+Historical,Naval Battle,"Battle of Byeokpajin, Chongyu War",
+Historical,Naval Battle,"Battle of Hansan Island, Imjin War",https://en.wikipedia.org/wiki/Battle_of_Hansan_Island
+Historical,Naval Battle,"Battle of Noryang, Chongyu War",https://en.wikipedia.org/wiki/Battle_of_Noryang
+Historical,Naval Battle,"Battle of Yulpo, Imjin War",
+Historical,Naval Battle,"Battle of Myeongnyang, Chongyu War",https://en.wikipedia.org/wiki/Battle_of_Myeongnyang
+Historical,Naval Battle,"Battle of Okpo, Imjin War",https://en.wikipedia.org/wiki/Battle_of_Okpo
+Historical,Naval Battle,"Battle of Sacheon, Imjin War",https://en.wikipedia.org/wiki/Battle_of_Sacheon_(1592)
 Historical,Naval Invasion,"Battle of Anzio, World War II",https://en.wikipedia.org/wiki/Battle_of_Anzio
 Historical,Naval Invasion,"Battle of Attu, World War II",https://en.wikipedia.org/wiki/Battle_of_Attu
 Historical,Naval Invasion,"Battle of Cape Gloucester, World War II",https://en.wikipedia.org/wiki/Battle_of_Cape_Gloucester
@@ -1835,6 +1853,7 @@ Individual,Admiral,William Wynter,https://en.wikipedia.org/wiki/William_Wynter
 Individual,Admiral,Willis Augustus Lee Jr.,https://en.wikipedia.org/wiki/Willis_Augustus_Lee
 Individual,Admiral,Winfield Scott Schley,https://en.wikipedia.org/wiki/Winfield_Scott_Schley
 Individual,Admiral,Yves-Joseph de Kerguelen-Tremarec,https://en.wikipedia.org/wiki/Yves-Joseph_de_Kerguelen-Tr%C3%A9marec
+Individual,Admiral,Tomás Francisco de Paula Marín Zabalza,
 Individual,Aristocrat,"Anne Hyde, Duchess of York and Albany",https://en.wikipedia.org/wiki/Anne_Hyde
 Individual,Aristocrat,"Armand Jean du Plessis, 1st Duke of Richelieu",https://en.wikipedia.org/wiki/Cardinal_Richelieu
 Individual,Aristocrat,"George Venables-Vernon, 5th Baron Vernon","https://en.wikipedia.org/wiki/George_Venables-Vernon,_5th_Baron_Vernon"
@@ -2139,6 +2158,8 @@ Individual,Elected Leader,Sun Yat-sen,https://en.wikipedia.org/wiki/Sun_Yat-sen
 Individual,Elected Leader,Themistocles,https://en.wikipedia.org/wiki/Themistocles
 Individual,Elected Leader,Theodore Roosevelt,https://en.wikipedia.org/wiki/Theodore_Roosevelt
 Individual,Elected Leader,Vicente Ramón Guerrero Saldaña,https://en.wikipedia.org/wiki/Vicente_Guerrero
+Individual,Elected Leader,Miguel Malvar y Carpio,https://en.wikipedia.org/wiki/Miguel_Malvar
+Individual,Elected Leader,Andrew Jackson,https://en.wikipedia.org/wiki/Andrew_Jackson
 Individual,Elected Representative,Benjamin Ryan Tillman,https://en.wikipedia.org/wiki/Benjamin_Tillman
 Individual,Elected Representative,Carl Milton Levin,https://en.wikipedia.org/wiki/Carl_Levin
 Individual,Elected Representative,Carl Vinson,https://en.wikipedia.org/wiki/Carl_Vinson
@@ -2363,6 +2384,8 @@ Individual,Monarch,Vortigern,https://en.wikipedia.org/wiki/Vortigern
 Individual,Monarch,"Wilhelm I, German Emperor",https://en.wikipedia.org/wiki/Wilhelm_I
 Individual,Monarch,"Wilhelm II, German Emperor",https://en.wikipedia.org/wiki/Wilhelm_II
 Individual,Monarch,"Zahir ud-Din Muhammad, Emperor of the Mughal Empire",https://en.wikipedia.org/wiki/Babur
+Individual,Monarch,Marikudo,
+Individual,Monarch,Muhammad Dipatuan Kudarat,https://en.wikipedia.org/wiki/Muhammad_Kudarat
 Individual,Naval Officer,Abner Read,https://en.wikipedia.org/wiki/Abner_Read
 Individual,Naval Officer,Abraham Ferdinand van Zijll,
 Individual,Naval Officer,Albert Dillon Sturtevant,https://en.wikipedia.org/wiki/Albert_D._Sturtevant
@@ -2847,6 +2870,14 @@ Individual,Naval Officer,William W. Kennison,https://en.wikipedia.org/wiki/Willi
 Individual,Naval Officer,William Ward Burrows II,https://en.wikipedia.org/wiki/William_Ward_Burrows_II
 Individual,Naval Officer,Willis Winter Bradley Jr.,https://en.wikipedia.org/wiki/Willis_W._Bradley
 Individual,Naval Officer,Worth Bagley,https://en.wikipedia.org/wiki/Worth_Bagley
+Individual,Naval Officer,John Farrell McGourty,
+Individual,Naval Officer,Archibald Howard Scally,
+Individual,Naval Officer,Roy A. Bothwell,
+Individual,Naval Officer,James Marsden Earp,
+Individual,Naval Officer,John Thomas Carr,
+Individual,Naval Officer,Jose Virgilio Uribe Robles,
+Individual,Naval Officer,Lu Weiyuan,
+Individual,Naval Officer,Blas Godínez Brito,
 Individual,Nurse,Lenah H. Sutcliffe Higbee,https://en.wikipedia.org/wiki/Lenah_Higbee
 Individual,Official,"Abel Parker Upshur, Secretary of the Navy",https://en.wikipedia.org/wiki/Abel_P._Upshur
 Individual,Official,"Adolph Edward Borie, Secretary of the Navy",https://en.wikipedia.org/wiki/Adolph_E._Borie
@@ -3919,6 +3950,45 @@ Political,City,"York, England, UK",https://en.wikipedia.org/wiki/York
 Political,City,"York, Pennsylvania, US","https://en.wikipedia.org/wiki/York,_Pennsylvania"
 Political,City,"Youngstown, Ohio, US","https://en.wikipedia.org/wiki/Youngstown,_Ohio"
 Political,City,"Ziyang, Sichuan, China",https://en.wikipedia.org/wiki/Ziyang
+Political,City,"Kilbirnie, Scotland, UK",https://en.wikipedia.org/wiki/Kilbirnie
+Political,City,"East Kilbride, Scotland, UK",https://en.wikipedia.org/wiki/East_Kilbride
+Political,City,"Kilchattan Bay, Scotland, UK",https://en.wikipedia.org/wiki/Kilchattan_Bay
+Political,City,"Kilchrenan, Scotland, UK",https://en.wikipedia.org/wiki/Kilchrenan
+Political,City,"Kildary, Scotland, UK",https://en.wikipedia.org/wiki/Kildary
+Political,City,"Kildwick, England, UK",https://en.wikipedia.org/wiki/Kildwick
+Political,City,"Kilham, England, UK","https://en.wikipedia.org/wiki/Kilham,_East_Riding_of_Yorkshire"
+Political,City,"Kilkenzie, Scotland, UK",https://en.wikipedia.org/wiki/Kilchenzie
+Political,City,"Kilkhampton, England, UK",https://en.wikipedia.org/wiki/Kilkhampton
+Political,City,"Kilmacolm, Scotland, UK",https://en.wikipedia.org/wiki/Kilmacolm
+Political,City,"Kilmarnock, Scotland, UK",https://en.wikipedia.org/wiki/Kilmarnock
+Political,City,"Kilmartin, Scotland, UK",https://en.wikipedia.org/wiki/Kilmartin
+Political,City,"Kilmelford, Scotland, UK",https://en.wikipedia.org/wiki/Kilmelford
+Political,City,"Kilmington, England, UK","https://en.wikipedia.org/wiki/Kilmington,_Devon"
+Political,City,"Kilmore, North Ireland, UK","https://en.wikipedia.org/wiki/Kilmore,_County_Down"
+Political,City,"Marfa, Texas, US","https://en.wikipedia.org/wiki/Marfa,_Texas"
+Political,City,"Skowhegan, Maine, US","https://en.wikipedia.org/wiki/Skowhegan,_Maine"
+Political,City,"Worland, Wyoming, US","https://en.wikipedia.org/wiki/Worland,_Wyoming"
+Political,City,"Eunice, Louisiana, US","https://en.wikipedia.org/wiki/Eunice,_Louisiana"
+Political,City,"Esmeraldas, Ecuador","https://en.wikipedia.org/wiki/Esmeraldas,_Ecuador"
+Political,City,"Somersworth, New Hampshire, US","https://en.wikipedia.org/wiki/Somersworth,_New_Hampshire"
+Political,City,"Fairview, New Jersey, US","https://en.wikipedia.org/wiki/Fairview,_New_Jersey"
+Political,City,"Rockville, Maryland, US","https://en.wikipedia.org/wiki/Rockville,_Maryland"
+Political,City,"Brattleboro, Vermont, US","https://en.wikipedia.org/wiki/Brattleboro,_Vermont"
+Political,City,"Amherst, Massachusetts, US","https://en.wikipedia.org/wiki/Amherst,_Massachusetts"
+Political,City,"Rexburg, Idaho, US","https://en.wikipedia.org/wiki/Rexburg,_Idaho"
+Political,City,"Whitehall, New York, US","https://en.wikipedia.org/wiki/Whitehall,_New_York"
+Political,City,"Marysville, California, US","https://en.wikipedia.org/wiki/Marysville,_California"
+Political,City,"Dania Beach, Florida, US","https://en.wikipedia.org/wiki/Dania_Beach,_Florida"
+Political,City,"Pascagoula, Mississippi, US","https://en.wikipedia.org/wiki/Pascagoula,_Mississippi"
+Political,City,"Havre, Montana, US","https://en.wikipedia.org/wiki/Havre,_Montana"
+Political,City,"Ely, Minnesota, US","https://en.wikipedia.org/wiki/Ely,_Minnesota"
+Political,City,"Banning, California, US","https://en.wikipedia.org/wiki/Banning,_California"
+Political,City,"Siboney, Cuba","https://en.wikipedia.org/wiki/Siboney,_Cuba"
+Political,City,"Farmington, New Mexico, US","https://en.wikipedia.org/wiki/Farmington,_New_Mexico"
+Political,City,"Portage, Wisconsin, US","https://en.wikipedia.org/wiki/Portage,_Wisconsin"
+Political,City,"Groton, Connecticut, US","https://en.wikipedia.org/wiki/Groton,_Connecticut"
+Political,City,"Batesburg-Leesville, South Carolina, US","https://en.wikipedia.org/wiki/Batesburg-Leesville,_South_Carolina"
+Political,City,"Gettysburg, Pennsylvania, US","https://en.wikipedia.org/wiki/Gettysburg,_Pennsylvania"
 Political,Colony,"Bermuda, UK",https://en.wikipedia.org/wiki/Bermuda
 Political,Colony,British Ceylon,https://en.wikipedia.org/wiki/British_Ceylon
 Political,Colony,British Mauritius,https://en.wikipedia.org/wiki/British_Mauritius
@@ -3973,6 +4043,10 @@ Political,County,"Taikang, Henan, China",https://en.wikipedia.org/wiki/Taikang_C
 Political,County,"Taizhao County, Xikang, China",
 Political,County,"Ye County, Henan, China",https://en.wikipedia.org/wiki/Ye_County
 Political,County,"Yunyang, Chongqing, China",https://en.wikipedia.org/wiki/Yunyang_County
+Political,County,"Yongtai, Fujian, China",https://en.wikipedia.org/wiki/Yongtai_County
+Political,County,"Shanhaiguan, Hebei, China","https://en.wikipedia.org/wiki/Shanhaiguan,_Qinhuangdao"
+Political,County,"Somerset, New Jersey, US","https://en.wikipedia.org/wiki/Somerset,_New_Jersey"
+Political,County,"Lamar, Texas, US","https://en.wikipedia.org/wiki/Lamar_County,_Texas"
 Political,Demonym,Highlander,https://en.wikipedia.org/wiki/Scottish_Highlands
 Political,Demonym,Manxman,https://en.wikipedia.org/wiki/Manxman
 Political,Demonym,Trojan,https://en.wikipedia.org/wiki/Troy
@@ -4161,6 +4235,12 @@ Political,Province,"Wyoming, US",https://en.wikipedia.org/wiki/Wyoming
 Political,Province,"Yamashiro Province, Japan",https://en.wikipedia.org/wiki/Yamashiro_Province
 Political,Province,"Yamato Province, Japan",https://en.wikipedia.org/wiki/Yamato_Province
 Political,Province,"Yueyang, Hunan, China",https://en.wikipedia.org/wiki/Yueyang
+Political,Province,"Manabi, Ecuador",https://en.wikipedia.org/wiki/Manab%C3%AD_Province
+Political,Province,"Cebu, Philippines",https://en.wikipedia.org/wiki/Cebu
+Political,Province,"Negros Occidental, Philippines",https://en.wikipedia.org/wiki/Negros_Occidental
+Political,Province,"Leyte, Philippines",https://en.wikipedia.org/wiki/Leyte
+Political,Province,"Pangasinan, Philippines",https://en.wikipedia.org/wiki/Pangasinan
+Political,Province,"Iloilo, Philippines",https://en.wikipedia.org/wiki/Iloilo
 Political,State,Algeria,https://en.wikipedia.org/wiki/Algeria
 Political,State,Aroostook Band of Micmacs,https://en.wikipedia.org/wiki/Mi%27kmaq_Nation
 Political,State,Canada,https://en.wikipedia.org/wiki/Canada
@@ -4203,8 +4283,10 @@ Structure,Castle,"White Tower, England, UK",https://en.wikipedia.org/wiki/White_
 Structure,Fort,"Valley Forge, US",https://en.wikipedia.org/wiki/Valley_Forge
 Structure,Heritage Site,Stonehenge,https://en.wikipedia.org/wiki/Stonehenge
 Structure,Heritage Site,The Crystal Palace,https://en.wikipedia.org/wiki/The_Crystal_Palace
+Structure,Naval Base,"Naval Academy Etajima, Hiroshima Prefecture, Japan",https://en.wikipedia.org/wiki/Naval_Academy_Etajima
 Structure,Naval Base,"Su-Ao Naval Base, Taiwan",https://en.wikipedia.org/wiki/ROCS_Su_Ao
 Structure,Naval Base,"Tso Ying Naval Base, Taiwan",https://en.wikipedia.org/wiki/ROCS_Tso_Ying
+Structure,Naval Base,"Marine Corps Recruit Depot Parris Island, South Carolina, US",https://en.wikipedia.org/wiki/Marine_Corps_Recruit_Depot_Parris_Island
 Structure,Residence,"Chequers Court, England, UK",https://en.wikipedia.org/wiki/Chequers
 Structure,School,"Third Higher School, Kyoto, Japan",https://en.wikipedia.org/wiki/Third_Higher_School
 Structure,Shipyard,"Woolston Shipyard, England, UK",https://en.wikipedia.org/wiki/Centenary_Quay
