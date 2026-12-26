@@ -3544,26 +3544,6 @@ ams_yms_1_1942|yms_96,YMS-96,
 ams_yms_1_1942|yms_97,YMS-97,
 ams_yms_1_1942|yms_98,YMS-98,
 ams_yms_1_1942|yms_99,YMS-99,
-apd_yokes|uss_bassett,Almirante Tono,
-apd_yokes|uss_blessman,Chung Shan,
-apd_yokes|uss_burke,Almirante Brion,
-apd_yokes|uss_cavallaro,Gyeongnam,
-apd_yokes|uss_donald_w_wolf,Hua Shan,
-apd_yokes|uss_harry_l_corl,Asan,
-apd_yokes|uss_hayter,Jeonnam,
-apd_yokes|uss_hobby,Jeju,
-apd_yokes|uss_jack_c_robinson,Orella,
-apd_yokes|uss_julius_a_raven,Ungpo,
-apd_yokes|uss_kephart,Gyeongbuk,
-apd_yokes|uss_kinzer,Yu Shan,
-apd_yokes|uss_kline,Ao Shan,
-apd_yokes|uss_odum,Serrano,
-apd_yokes|uss_raymond_w_herndon,Heng Shan,
-apd_yokes|uss_register,Tai Shan,
-apd_yokes|uss_ruchamkin,Cordoba,
-apd_yokes|uss_schmitt,Lung Shan,
-apd_yokes|uss_tollberg,Almirante Padilla,
-apd_yokes|uss_truxton,Chang Shan,
 ar_katahdin|uss_katahdin,Katahdin,
 ar_manassas|css_manassas,Manassas,
 as_anchusa|hms_anchusa,Anchusa,
@@ -6919,7 +6899,7 @@ dd_fletcher|uss_dortch,Espora,Tomas Domingo de los Dolores Espora
 dd_fletcher|uss_dyson,Dyson,Charles Wilson Dyson
 dd_fletcher|uss_dyson,Z5,
 dd_fletcher|uss_eaton,Eaton,William Eaton
-dd_fletcher|uss_erben,Chungmu,"Tongyeong, South Gyeongsang Province, South Korea"
+dd_fletcher|uss_erben,Chungmu,"Tongyeong, South Gyeongsang, South Korea"
 dd_fletcher|uss_erben,Erben,Henry Erben
 dd_fletcher|uss_evans,Evans,Robley Dunglison Evans
 dd_fletcher|uss_fletcher,Fletcher,Frank Friday Fletcher
@@ -7307,7 +7287,7 @@ dd_gearing|uss_meredith,Sevastepe,"Battle of Savastepe, Greco-Turkish War of 191
 dd_gearing|uss_myles_c_fox,Myles C. Fox,Myles Crosby Fox
 dd_gearing|uss_new,New,John Dury New
 dd_gearing|uss_new,Taejon,"Daejeon, Daejeon, South Korea"
-dd_gearing|uss_newman_k_perry,Gueonggi,"Gueonggi, South Korea"
+dd_gearing|uss_newman_k_perry,Gyeonggi,"Gyeonggi, South Korea"
 dd_gearing|uss_newman_k_perry,Newman K. Perry,Newman Kershaw Perry
 dd_gearing|uss_noa,Blas de Lezo,Blas de Lezo y Olavarrieta
 dd_gearing|uss_noa,Noa,David Bernard Loveman Noa
@@ -7883,7 +7863,7 @@ dd_laforey_1912|hms_viola,Legion,Legion
 dd_laforey_1912|hms_viola,Viola,Viola
 dd_laforey_1938|hms_laforey,Laforey,"Sir Francis Laforey, 2nd Baronet"
 dd_laforey_1938|hms_lance,Lance,Lance
-dd_laforey_1938|hms_larne,Gurkha,Nepali
+dd_laforey_1938|hms_larne,Gurkha,Nepalis
 dd_laforey_1938|hms_larne,Larne,"Larne, Northern Ireland, UK"
 dd_laforey_1938|hms_legion,Legion,Legion
 dd_laforey_1938|hms_lightning,Lightning,Lightning
@@ -8810,7 +8790,7 @@ dd_saracen|hms_nubian,Nubian,Nubians
 dd_saracen|hms_saracen,Saracen,Arabs
 dd_saracen|hms_viking,Viking,Viking
 dd_saracen|hms_zubian,Zubian,Zubian
-dd_saracen|hms_zulu,Zulu,Zulus
+dd_saracen|hms_zulu,Zulu,Zulu
 dd_schastlivy|bystry,Frunze,
 dd_schastlivy|bystry,R02,Hull Number
 dd_schastlivy|bystryy,Bystry,
@@ -9095,16 +9075,16 @@ dd_tribal|hms_ashanti,Ashanti,Asante
 dd_tribal|hms_bedouin,Bedouin,Bedouin
 dd_tribal|hms_cossack,Cossack,Cossacks
 dd_tribal|hms_eskimo,Eskimo,Inuit
-dd_tribal|hms_gurkha,Gurkha,Nepali
+dd_tribal|hms_gurkha,Gurkha,Nepalis
 dd_tribal|hms_maori,Maori,Maori
 dd_tribal|hms_mashona,Mashona,Shona
 dd_tribal|hms_matabele,Matabele,Southern Ndebele
 dd_tribal|hms_mohawk,Mohawk,Mohawk
-dd_tribal|hms_nubian,Nubian,Nubian
+dd_tribal|hms_nubian,Nubian,Nubians
 dd_tribal|hms_punjabi,Punjabi,Punjabi
 dd_tribal|hms_sikh,Sikh,Sikh
 dd_tribal|hms_somali,Somali,Somali
-dd_tribal|hms_tartar,Tartar,Tatar
+dd_tribal|hms_tartar,Tartar,Tatars
 dd_tribal|hms_zulu,Zulu,Zulu
 dd_triglav|sms_dukla,Dukla,
 dd_triglav|sms_dukla,Matelot Leblanc,
@@ -10145,6 +10125,41 @@ ddk_minegumo|jds_natsugumo,Natsugumo,Summer Cloud
 ddk_yamagumo|jds_asagumo,Asagumo,Morning Cloud
 ddk_yamagumo|jds_makigumo,Makigumo,Cirrus Clouds
 ddk_yamagumo|jds_yamagumo,Yamagumo,Mountain Cloud
+de_affleck_1942|hms_bullen,Bullen,Charles Bullen
+de_affleck_1942|hms_byron,Byron,John Byron
+de_affleck_1942|hms_conn,Conn,John Conn
+de_affleck_1942|hms_cosby,Cosby,Phillips Cosby
+de_affleck_1942|hms_cotton,Cotton,"Charles Cotton, 5th Baronet"
+de_affleck_1942|hms_cranstoun,Cranstoun,"James Cranstoun, 8th Lord Cranstoun"
+de_affleck_1942|hms_cubitt,Cubitt,Joseph Cubitt
+de_affleck_1942|hms_curzon,Curzon,Henry Curzon
+de_affleck_1942|hms_dakins,Dakins,George Dakins
+de_affleck_1942|hms_deane,Deane,Joseph Deane
+de_affleck_1942|hms_ekins,Ekins,Charles Ekins
+de_affleck_1942|hms_essington,Essington,William Essington
+de_affleck_1942|hms_fitzroy,Fitzroy,Robert FitzRoy
+de_affleck_1942|hms_hargood,Hargood,William Hargood
+de_affleck_1942|hms_holmes,Holmes,Robert Holmes
+de_affleck_1942|hms_hotham,Hotham,William Hotham
+de_affleck_1942|hms_narborough,Narborough,John Narborough
+de_affleck_1942|hms_redmill,Redmill,Robert Redmill
+de_affleck_1942|hms_retalick,Retalick,Richard Retalick
+de_affleck_1942|hms_riou,Riou,Edward Riou
+de_affleck_1942|hms_rowley,Rowley,"Joshua Rowley, 1st Baronet"
+de_affleck_1942|hms_rupert,Rupert,"Prince Rupert of the Rhine, Duke of Cumberland"
+de_affleck_1942|hms_russell,Halsted,Lawrence William Halsted
+de_affleck_1942|hms_russell,Russell,"Edward Russell, 1st Earl of Orford"
+de_affleck_1942|hms_rutherford,Rutherford,William Gordon Rutherfurd
+de_affleck_1942|hms_seymour,Seymour,Hugh Seymour
+de_affleck_1942|hms_spragge,Spragge,Edward Spragge
+de_affleck_1942|hms_stayner,Stayner,Richard Stayner
+de_affleck_1942|hms_stockham,Stockham,John Stockham
+de_affleck_1942|hms_thornborough,Thornborough,Edward Thornbrough
+de_affleck_1942|hms_torrington,Torrington,"George Byng, 1st Viscount Torrington"
+de_affleck_1942|hms_trollope,Trollope,Henry Trollope
+de_affleck_1942|hms_tyler,Tyler,Charles Tyler
+de_affleck_1942|hms_waldegrave,Waldegrave,"William Waldegrave, 1st Baron Radstock"
+de_affleck_1942|hms_whitaker,Whitaker,Edward Whitaker
 de_alcione_1938|airone,Airone,
 de_alcione_1938|alcione,Alcione,
 de_alcione_1938|aretusa,Aretusa,
@@ -10280,118 +10295,134 @@ de_climene_1936|castore,Castore,
 de_climene_1936|centauro,Centauro,
 de_climene_1936|cigno,Cigno,
 de_climene_1936|climene,Climene,
-de_det|de109,DE109,
-de_det|de110,DE110,
-de_det|de111,DE111,
-de_det|uss_acree,Acree,
-de_det|uss_alger,Alger,
-de_det|uss_alger,Babitonga,
-de_det|uss_amick,Amick,
+de_det|uss_acree,Acree,John White Acree
+de_det|uss_alger,Alger,Philip Rounseville Alger
+de_det|uss_alger,Babitonga,"Babitonga Bay, Santa Catarina, Brazil"
+de_det|uss_amick,Amick,Eugene Amick
 de_det|uss_amick,Asahi,Sunrise
-de_det|uss_atherton,Atherton,
-de_det|uss_atherton,Hatsuhi,
-de_det|uss_baker,Baker,
-de_det|uss_bangust,Bangust,
-de_det|uss_bangust,Castilla,
-de_det|uss_baron,Baron,
-de_det|uss_booth,Booth,
-de_det|uss_bostwick,Bostwick,
-de_det|uss_bostwick,Tai Tsang,
-de_det|uss_breeman,Breeman,
-de_det|uss_breeman,Tai Hu,
-de_det|uss_bright,Bright,
-de_det|uss_bronstein,Bronstein,
-de_det|uss_burrows,Burrows,
-de_det|uss_burrows,Van Amstel,
-de_det|uss_cannon,Baependi,
-de_det|uss_cannon,Cannon,
-de_det|uss_carroll,Carroll,
-de_det|uss_carter,Carter,
-de_det|uss_carter,Tai Chao,
-de_det|uss_cates,Cates,
-de_det|uss_christopher,Benavente,
-de_det|uss_christopher,Christopher,
-de_det|uss_clarence_l_evans,Clarence L. Evans,
-de_det|uss_coffman,Coffman,
-de_det|uss_cooner,Cooner,
-de_det|uss_corbesier,Corbesier,
-de_det|uss_cronin,Cronin,
-de_det|uss_crosley,Crosley,
-de_det|uss_curtis_w_w_howard,Curtis W. W. Howard,
-de_det|uss_earl_k_olsen,Earl K. Olsen,
-de_det|uss_ebert,Ebert,
-de_det|uss_ebert,Ierax,
-de_det|uss_eisner,De Zeeuw,
-de_det|uss_eisner,Eisner,
-de_det|uss_eldridge,Eldridge,
-de_det|uss_eldridge,Leon,
-de_det|uss_gandy,Altair,
-de_det|uss_gandy,Gandy,
-de_det|uss_garfield_thomas,Garfield Thomas,
-de_det|uss_garfield_thomas,Panthir,
-de_det|uss_gaynier,Gaynier,
-de_det|uss_george_m_campbell,George M. Campbell,
-de_det|uss_gustafson,Gustafson,
-de_det|uss_gustafson,Van Ewijck,
-de_det|uss_hemminger,Hemminger,
-de_det|uss_herzog,Beberibe,
-de_det|uss_herzog,Herzog,
-de_det|uss_hilbert,Hilbert,
-de_det|uss_john_j_van_buren,John J. van Buren,
-de_det|uss_kyne,Kyne,
-de_det|uss_lamons,Lamons,
-de_det|uss_levy,Levy,
-de_det|uss_marts,Bocaina,
-de_det|uss_marts,Marts,
-de_det|uss_mcann,Bauru,
-de_det|uss_mcann,McAnn,
-de_det|uss_mcclelland,McClelland,
-de_det|uss_mcconnell,McConnell,
-de_det|uss_micka,Micka,
-de_det|uss_milton_lewis,Milton Lewis,
-de_det|uss_muir,Gyeonggi,
-de_det|uss_muir,Muir,
-de_det|uss_neal_a_scott,Neal A. Scott,
-de_det|uss_o`neill,Dubois,
-de_det|uss_o`neill,O`Neill,
-de_det|uss_osterhaus,Osterhaus,
-de_det|uss_oswald,Oswald,
-de_det|uss_parks,Parks,
-de_det|uss_paul_g_baker,Paul G. Baker,
-de_det|uss_pennewill,Bertioga,
-de_det|uss_pennewill,Pennewill,
-de_det|uss_reybold,Bracui,
-de_det|uss_reybold,Reybold,
-de_det|uss_riddle,Riddle,
-de_det|uss_rinehart,De Bitter,
-de_det|uss_rinehart,Rinehart,
-de_det|uss_roberts,Roberts,
-de_det|uss_roche,Roche,
-de_det|uss_russell_m_cox,Russell M. Cox,
-de_det|uss_samuel_s_miles,Samuel S. Miles,
-de_det|uss_slater,Aetos,
-de_det|uss_slater,Slater,
-de_det|uss_snyder,Snyder,
-de_det|uss_stern,Stern,
-de_det|uss_stern,Van Zijll,
-de_det|uss_straub,Straub,
-de_det|uss_sutton,Gangwon,
-de_det|uss_sutton,Sutton,
-de_det|uss_swearer,Swearer,
-de_det|uss_thomas,Tai Ho,
-de_det|uss_thomas,Thomas,
-de_det|uss_thornhill,Aldebaran,
-de_det|uss_thornhill,Thornhill,
-de_det|uss_tills,Tills,
-de_det|uss_trumpeter,Trumpeter,Trumpeter
-de_det|uss_waterman,Aguirre,
-de_det|uss_waterman,Waterman,
-de_det|uss_weaver,Rodriguez,
-de_det|uss_weaver,Weaver,
-de_det|uss_wesson,Andromeda,Andromeda
-de_det|uss_wesson,Wesson,
-de_det|uss_willard_keith,Willard Keith,
-de_det|uss_wingfield,Wingfield,
+de_det|uss_amick,Datu Sikatuna,Datu Sikatuna
+de_det|uss_atherton,Atherton,John McDougal Atherton
+de_det|uss_atherton,Hatsuhi,First Day of the Year
+de_det|uss_atherton,Rajah Humabon,Humabon
+de_det|uss_baker,Baker,John Drayton Baker
+de_det|uss_baker,Malgache,Malagasy
+de_det|uss_bangust,Bangust,Joseph Bangust
+de_det|uss_bangust,Castilla,Ramon Castilla y Marquesado
+de_det|uss_baron,Baron,Richard Swan Baron
+de_det|uss_baron,Uruguay,Uruguay
+de_det|uss_booth,Booth,Robert Sinclair Booth
+de_det|uss_booth,Datu Kalantiaw,Kalantiaw
+de_det|uss_bostwick,Bostwick,Lucius Allyn Bostwick
+de_det|uss_bostwick,Taicang,"Taicang County, Jiangsu, China"
+de_det|uss_breeman,Breeman,George Breeman
+de_det|uss_breeman,Taihu,"Taihu County, Anhui, China"
+de_det|uss_bright,Bright,Graham Paul Bright
+de_det|uss_bright,Touareg,Tuareg
+de_det|uss_bronstein,Artigas,Jose Gervasio Artigas Arnal
+de_det|uss_bronstein,Bronstein,Ben Richard Bronstein
+de_det|uss_burrows,Burrows,William Ward Burrows II
+de_det|uss_burrows,Van Amstel,Jan van Amstel
+de_det|uss_cannon,Baependi,"Baependi, Minas Gerais, Brazil"
+de_det|uss_cannon,Cannon,George Ham Cannon
+de_det|uss_carroll,Carroll,"Herbert F. Carroll, Jr."
+de_det|uss_carter,Carter,Jack Carter
+de_det|uss_carter,Taizhao,"Taizhao County, Xikang, China"
+de_det|uss_cates,Cates,William Finnic Cates
+de_det|uss_cates,Soudanais,Sudanese
+de_det|uss_christopher,Benavente,"Benevente River, Espírito Santo, Brazil"
+de_det|uss_christopher,Christopher,Harold Jensen Christopher
+de_det|uss_clarence_l_evans,Berbere,Berbers
+de_det|uss_clarence_l_evans,Clarence L. Evans,Clarence Lee Evans
+de_det|uss_coffman,Coffman,DeWitt Clinton Coffman
+de_det|uss_cooner,Cooner,Bunyan Randolph Cooner
+de_det|uss_corbesier,Corbesier,Antoine Joseph Corbesier
+de_det|uss_corbesier,Senegalais,Senegalese
+de_det|uss_corbesier,Yser,"Yser River, Belgium"
+de_det|uss_cronin,Algerien,Algerians
+de_det|uss_cronin,Cronin,Cornelius Cronin
+de_det|uss_cronin,Oise,"Oise River, France"
+de_det|uss_crosley,Crosley,Walter Selwyn Crosley
+de_det|uss_crosley,Tunisien,Tunisians
+de_det|uss_curtis_w_howard,Curtis W. Howard,Curtis William Howard
+de_det|uss_earl_k_olsen,Earl K. Olsen,Earl Kenneth Olsen
+de_det|uss_ebert,Ebert,Hilan Ebert
+de_det|uss_ebert,Ierax,Hawk
+de_det|uss_eisner,De Zeeuw,Lieven de Zeeuw
+de_det|uss_eisner,Eisner,Jacques Rodney Eisner
+de_det|uss_eldridge,Eldridge,John Eldridge Jr.
+de_det|uss_eldridge,Leon,Lion
+de_det|uss_gandy,Altair,Altair
+de_det|uss_gandy,Gandy,Andrew Jackson Gandy
+de_det|uss_garfield_thomas,Garfield Thomas,William Garfield Thomas Jr.
+de_det|uss_garfield_thomas,Panthir,Panther
+de_det|uss_gaynier,Gaynier,Oswald Joseph Gaynier
+de_det|uss_george_m_campbell,George M. Campbell,George Marvin Campbell
+de_det|uss_gustafson,Gustafson,Arthur Leonard Gustafson
+de_det|uss_gustafson,Van Ewijck,Willem van Ewijck
+de_det|uss_hemminger,Hemminger,Cyril Franklin Hemminger
+de_det|uss_hemminger,Pin Klao,Pinklao
+de_det|uss_herzog,Beberibe,"Beberibe River, Pernambuco, Brazil"
+de_det|uss_herzog,Herzog,William Ralph Herzog
+de_det|uss_hilbert,Hilbert,Ernest Lenard Hilbert
+de_det|uss_john_j_van_buren,John J. van Buren,John James Van Buren
+de_det|uss_kyne,Kyne,Elden Francis Kyne
+de_det|uss_lamons,Lamons,Kenneth Tafe Lamons
+de_det|uss_levy,Levy,Uriah Phillips Levy
+de_det|uss_marts,Bocaina,"Bocaina River, Sao Paulo, Brazil"
+de_det|uss_marts,Marts,Alvin Lee Marts
+de_det|uss_mcann,Bauru,"Bauru River, Sao Paulo, Brazil"
+de_det|uss_mcann,McAnn,Donald Roy McAnn
+de_det|uss_mcclelland,McClelland,Thomas Alfred McClelland
+de_det|uss_mcconnell,McConnell,Riley Franklin McConnell
+de_det|uss_micka,Micka,Edward Micka
+de_det|uss_milton_lewis,Milton Lewis,Milton Lewis
+de_det|uss_muir,Gyeonggi,"Gyeonggi, South Korea"
+de_det|uss_muir,Muir,Kenneth Hart Muir
+de_det|uss_neal_a_scott,Neal A. Scott,Neal Anderson Scott
+de_det|uss_o_neill,Dubois,Eland du Bois
+de_det|uss_o_neill,O'Neill,"William Thomas O'Neill, Jr."
+de_det|uss_osterhaus,Osterhaus,Hugo Osterhaus
+de_det|uss_oswald,Oswald,Harvey Emerson Oswald
+de_det|uss_parks,Parks,Charles Wellman Parks
+de_det|uss_paul_g_baker,Paul G. Baker,Paul Gerald Baker
+de_det|uss_pennewill,Bertioga,"Bertioga Channel, Sao Paulo, Brazil"
+de_det|uss_pennewill,Pennewill,William Ellison Pennewill
+de_det|uss_reybold,Bracui,"Bracuí River, Rio de Janeiro, Brazil"
+de_det|uss_reybold,Reybold,John Keane Reybold
+de_det|uss_riddle,Kabyle,Kabyle
+de_det|uss_riddle,Riddle,Joseph Riddle Jr.
+de_det|uss_rinehart,De Bitter,Pieter de Bitter
+de_det|uss_rinehart,Rinehart,Clark Franklin Rinehart
+de_det|uss_roberts,Roberts,"Arthur John Roberts, Jr."
+de_det|uss_roche,Roche,David John Roche
+de_det|uss_russell_m_cox,Russell M. Cox,Russell Mills Cox
+de_det|uss_samuel_s_miles,Arabe,Arabs
+de_det|uss_samuel_s_miles,Samuel S. Miles,Samuel Stockton Miles
+de_det|uss_slater,Aetos,Eagle
+de_det|uss_slater,Slater,Frank Olga Slater
+de_det|uss_snyder,Snyder,Russell Snyder
+de_det|uss_stern,Stern,"Charles M. Stern, Jr."
+de_det|uss_stern,Van Zijll,Abraham Ferdinand van Zijll
+de_det|uss_straub,Straub,Walter Morris Straub
+de_det|uss_sutton,Gangwon,"Gangwon, South Korea"
+de_det|uss_sutton,Sutton,"Shelton B. Sutton, Jr."
+de_det|uss_swearer,Bambara,Bambara
+de_det|uss_swearer,Swearer,Walter John Swearer
+de_det|uss_thomas,Taihe,"Taihe County, Anhui, China"
+de_det|uss_thomas,Thomas,Clarence Crase Thomas
+de_det|uss_thornhill,Aldebaran,Aldebaran
+de_det|uss_thornhill,Thornhill,Leonard W. Thornhill
+de_det|uss_tills,Tills,Robert George Tills
+de_det|uss_trumpeter,Trumpeter,George Nelson Trumpeter
+de_det|uss_waterman,Aguirre,Remigio Elías Aguirre Romero
+de_det|uss_waterman,Waterman,Andrew Kenneth Waterman
+de_det|uss_weaver,Rodriguez,Jose Meliton Rodriguez Perez
+de_det|uss_weaver,Weaver,Luther Dayton Weaver
+de_det|uss_wesson,Andromeda,Andromeda (Constellation)
+de_det|uss_wesson,Wesson,Morgan Wesson
+de_det|uss_willard_keith,Willard Keith,Willard Woodward Keith Jr.
+de_det|uss_wingfield,Sakalave,Sakalava
+de_det|uss_wingfield,Wingfield,John Davis Wingfield
 de_f|f1,F1,
 de_f|f10,F10,
 de_f|f2,F2,
@@ -10402,194 +10433,102 @@ de_f|f6,F6,
 de_f|f7,F7,
 de_f|f8,F8,
 de_f|f9,F9,
-de_fmr|uss_blair,Blair,
-de_fmr|uss_brister,Brister,
-de_fmr|uss_brough,Brough,
-de_fmr|uss_calcaterra,Calcaterra,
-de_fmr|uss_camp,Camp,
-de_fmr|uss_chambers,Chambers,
-de_fmr|uss_chatelaine,Chatelaine,
-de_fmr|uss_cockrill,Cockrill,
-de_fmr|uss_dale_w_peterson,Dale W. Peterson,
-de_fmr|uss_daniel,Daniel,
-de_fmr|uss_douglas_l_howard,Douglas L. Howard,
-de_fmr|uss_durant,Durant,
-de_fmr|uss_edsall,Edsall,
-de_fmr|uss_falgout,Falgout,
-de_fmr|uss_farquhar,Farquhar,
-de_fmr|uss_fessenden,Fessenden,
-de_fmr|uss_finch,Finch,Finch
-de_fmr|uss_fiske,Fiske,
-de_fmr|uss_flaherty,Flaherty,
-de_fmr|uss_forster,Forster,
-de_fmr|uss_frederick_c_davis,Frederick C. Davis,
-de_fmr|uss_frost,Frost,
-de_fmr|uss_hammann,Hammann,
-de_fmr|uss_harveston,Harveston,
-de_fmr|uss_haverfield,Haverfield,
-de_fmr|uss_herbert_c_jones,Herbert C. Jones,
-de_fmr|uss_hill,Hill,
-de_fmr|uss_hissem,Hissem,
-de_fmr|uss_holder,Holder,
-de_fmr|uss_howard_d_crow,Howard D. Crow,
-de_fmr|uss_hurst,Hurst,
-de_fmr|uss_huse,Huse,
-de_fmr|uss_inch,Inch,
-de_fmr|uss_j_r_y_blakely,J. R. Y. Blakely,
-de_fmr|uss_j_richard_ward,J. Richard Ward,
-de_fmr|uss_jacob_jones,Jacob Jones,
-de_fmr|uss_janssen,Janssen,
-de_fmr|uss_joyce,Joyce,
-de_fmr|uss_keith,Keith,
-de_fmr|uss_kirkpatrick,Kirkpatrick,
-de_fmr|uss_koiner,Koiner,
-de_fmr|uss_kretchmer,Kretchmer,
-de_fmr|uss_lansing,Lansing,
-de_fmr|uss_leopold,Leopold,
-de_fmr|uss_lowe,Lowe,
-de_fmr|uss_marchand,Marchand,
-de_fmr|uss_martin_h_ray,Martin H. Ray,
-de_fmr|uss_menges,Menges,
-de_fmr|uss_merrill,Merrill,
-de_fmr|uss_mills,Mills,
-de_fmr|uss_moore,Moore,
-de_fmr|uss_mosley,Mosley,
-de_fmr|uss_neunzer,Neunzer,
-de_fmr|uss_newell,Newell,
-de_fmr|uss_o`reilly,O`Reilly,
-de_fmr|uss_otterstetter,Otterstetter,
-de_fmr|uss_peterson,Peterson,
-de_fmr|uss_pettit,Pettit,
-de_fmr|uss_picketts,Picketts,
-de_fmr|uss_pillsbury,Pillsbury,
-de_fmr|uss_poole,Poole,
-de_fmr|uss_pope,Pope,
-de_fmr|uss_price,Price,
-de_fmr|uss_pride,Pride,
-de_fmr|uss_ramsden,Ramsden,
-de_fmr|uss_rhodes,Rhodes,
-de_fmr|uss_richey,Richey,
-de_fmr|uss_robert_e_peary,Robert E. Peary,
-de_fmr|uss_roy_o_hale,Roy O. Hale,
-de_fmr|uss_savage,Savage,Savage
-de_fmr|uss_sellstrom,Sellstrom,
-de_fmr|uss_sloat,Sloat,
-de_fmr|uss_snowden,Snowden,
-de_fmr|uss_stanton,Stanton,
-de_fmr|uss_stewart,Stewart,
-de_fmr|uss_stockdale,Stockdale,
-de_fmr|uss_strickland,Strickland,
-de_fmr|uss_sturtevant,Sturtevant,
-de_fmr|uss_swasey,Swasey,
-de_fmr|uss_swenning,Swenning,
-de_fmr|uss_thomas_j_gary,Thomas J. Gary,
-de_fmr|uss_tomich,Tomich,
-de_fmr|uss_vance,Vance,
-de_fmr|uss_wilhoite,Wilhoite,
-de_fmr|uss_willis,Willis,
+de_fmr|uss_blair,Blair,Eugene Blair
+de_fmr|uss_brister,Brister,Robert Earl Brister
+de_fmr|uss_brough,Brough,David Atkins Brough
+de_fmr|uss_calcaterra,Calcaterra,Herbert A. Calcaterra
+de_fmr|uss_camp,Camp,Jack Hill Camp
+de_fmr|uss_camp,Rajah Lakandula,Bunao
+de_fmr|uss_camp,Tran Hung Dao,Tran Hung Dao
+de_fmr|uss_chambers,Chambers,Russell Franklyn Chambers
+de_fmr|uss_chatelain,Chatelain,Hubert Paul Chatelain
+de_fmr|uss_cockrill,Cockrill,Dan Robertson Cockrill
+de_fmr|uss_dale_w_peterson,Dale W. Peterson,Dale William Peterson
+de_fmr|uss_daniel,Daniel,Hugh Spencer Daniel
+de_fmr|uss_douglas_l_howard,Douglas L. Howard,Douglas Legate Howard
+de_fmr|uss_durant,Durant,Kenneth W. Durant
+de_fmr|uss_edsall,Edsall,Norman Eckley Edsall
+de_fmr|uss_falgout,Falgout,George Irvin Falgout
+de_fmr|uss_farquhar,Farquhar,Norman von Heldreich Farquhar
+de_fmr|uss_fessenden,Fessenden,Reginald Aubrey Fessenden
+de_fmr|uss_finch,Finch,Joseph Warren Finch Jr.
+de_fmr|uss_fiske,Fiske,Bradley Allen Fiske
+de_fmr|uss_flaherty,Flaherty,Francis Charles Flaherty
+de_fmr|uss_forster,Dai Ky,Large Flag
+de_fmr|uss_forster,Forster,Edward William Forster
+de_fmr|uss_forster,Tran Khanh Du,Prince Nhan Hue Tran Khanh Du
+de_fmr|uss_frederick_c_davis,Frederick C. Davis,Frederick Curtice Davis
+de_fmr|uss_frost,Frost,Holloway Halstead Frost
+de_fmr|uss_gary,Gary,Thomas Jones Gary
+de_fmr|uss_gary,President Bourguiba,Habib Bourguiba
+de_fmr|uss_gary,Thomas J. Gary,Thomas Jones Gary
+de_fmr|uss_harveson,Harveson,Herold Aloysius Harveson
+de_fmr|uss_haverfield,Haverfield,James Wallace Haverfield
+de_fmr|uss_herbert_c_jones,Herbert C. Jones,Herbert Charpiot Jones
+de_fmr|uss_hill,Hill,Edwin Joseph Hill
+de_fmr|uss_hissem,Hissem,Joseph Metcalf Hissem
+de_fmr|uss_holder,Holder,Randolph Mitchell Holder
+de_fmr|uss_howard_d_crow,Howard D. Crow,Howard Daniel Crow
+de_fmr|uss_hurst,Commodore Manuel Azueta,Manuel Azueta Perillos
+de_fmr|uss_hurst,Commodore Manuel Azueta Perillos,Manuel Azueta Perillos
+de_fmr|uss_hurst,Hurst,Edwin William Hurst
+de_fmr|uss_huse,Huse,Harry McLaren Pinckney Huse
+de_fmr|uss_inch,Inch,Richard Inch
+de_fmr|uss_j_r_y_blakely,J.R.Y. Blakely,John Russell Young Blakely
+de_fmr|uss_j_richard_ward,J. Richard Ward,James Richard Ward
+de_fmr|uss_jacob_jones,Jacob Jones,Jacob Nicholas Jones
+de_fmr|uss_janssen,Janssen,Ralph Wille Janssen
+de_fmr|uss_joyce,Joyce,Philip Michael Joyce
+de_fmr|uss_kirkpatrick,Kirkpatrick,Thomas Leroy Kirkpatrick
+de_fmr|uss_koiner,Koiner,James Duval Koiner
+de_fmr|uss_kretchmer,Kretchmer,Raymond Joseph Kretchmer
+de_fmr|uss_langley,Hammann,Charles Hazeltine Hammann
+de_fmr|uss_langley,Langley,Samuel Pierpont Langley
+de_fmr|uss_lansing,Lansing,William Henry Lansing
+de_fmr|uss_leopold,Leopold,Robert Lawrence Leopold
+de_fmr|uss_lowe,Lowe,Harry James Lowe
+de_fmr|uss_marchand,Marchand,Roy Joseph Marchand
+de_fmr|uss_martin_h_ray,Martin H. Ray,Martin H. Ray Jr.
+de_fmr|uss_menges,Menges,Herbert Hugo Menges
+de_fmr|uss_merrill,Merrill,Howard Deel Merrill
+de_fmr|uss_mills,Mills,Lloyd Jones Mills
+de_fmr|uss_moore,Moore,Fred Kenneth Moore
+de_fmr|uss_mosley,Mosley,Walter Harold Mosley
+de_fmr|uss_neunzer,Neunzer,Weimar Edmund Neunzer
+de_fmr|uss_newell,Newell,Byron Bruce Newell
+de_fmr|uss_o_reilly,O'Reilly,Edward Joseph O'Reilly
+de_fmr|uss_otterstetter,Otterstetter,Carl William Otterstetter
+de_fmr|uss_peterson,Peterson,Oscar Verner Peterson
+de_fmr|uss_pettit,Pettit,Robert Lee Pettit
+de_fmr|uss_pillsbury,Pillsbury,John Elliott Pillsbury
+de_fmr|uss_poole,Poole,Minor Butler Poole
+de_fmr|uss_pope,Pope,John Pope
+de_fmr|uss_price,Price,Edward Max Price
+de_fmr|uss_pride,Pride,"Lewis Bailey Pride, Jr."
+de_fmr|uss_ramsden,Ramsden,Marvin Lee Ramsden
+de_fmr|uss_rhodes,Rhodes,Allison Phidel Rhodes
+de_fmr|uss_richey,Richey,Joseph Lee Richey
+de_fmr|uss_ricketts,Ricketts,Milton Ernest Ricketts
+de_fmr|uss_robert_e_peary,Robert E. Peary,Robert Edwin Peary
+de_fmr|uss_roy_o_hale,Roy O. Hale,"Roy Orestus Hale, Jr."
+de_fmr|uss_savage,Savage,Walter Samuel Savage Jr.
+de_fmr|uss_scott,Keith,Ellis Judson Keith Jr.
+de_fmr|uss_scott,Scott,Robert Raymond Scott
+de_fmr|uss_sellstrom,Sellstrom,Edward Robert Sellstrom
+de_fmr|uss_sloat,Sloat,John Drake Sloat
+de_fmr|uss_snowden,Snowden,Thomas Snowden
+de_fmr|uss_stanton,Stanton,Oscar Fitzalon Stanton
+de_fmr|uss_stewart,Stewart,Charles Stewart
+de_fmr|uss_stockdale,Stockdale,Lewis Stevens Stockdale
+de_fmr|uss_strickland,Strickland,Everett C. Strickland
+de_fmr|uss_sturtevant,Sturtevant,Albert Dillon Sturtevant
+de_fmr|uss_swasey,Swasey,Charles H. Swasey
+de_fmr|uss_swenning,Swenning,Gust J. Swenning
+de_fmr|uss_tomich,Tomich,Peter Tomich
+de_fmr|uss_vance,Vance,"Joseph Williams Vance, Jr."
+de_fmr|uss_wilhoite,Wilhoite,Thomas Mack Wilhoite
+de_fmr|uss_willis,Willis,Walter Michael Willis
 de_g|g1,G1,
-de_gmt|de1,DE1,
-de_gmt|de12,DE12,
-de_gmt|de2,DE2,
-de_gmt|de3,DE3,
-de_gmt|de315,DE315,
-de_gmt|de316,DE316,
-de_gmt|de317,DE317,
-de_gmt|de318,DE318,
-de_gmt|de4,DE4,
-de_gmt|de520,DE520,
-de_gmt|de522,DE522,
-de_gmt|de523,DE523,
-de_gmt|de524,DE524,
-de_gmt|de525,DE525,
-de_gmt|de526,DE526,
-de_gmt|uss_andres,Andres,
-de_gmt|uss_austin,Austin,
-de_gmt|uss_bebas,Bebas,
-de_gmt|uss_brackett,Brackett,
-de_gmt|uss_brennan,Brennan,
-de_gmt|uss_burden_r_hastings,Burden R. Hastings,
-de_gmt|uss_cabana,Cabana,
-de_gmt|uss_canfield,Canfield,
-de_gmt|uss_carlson,Carlson,
-de_gmt|uss_charles_r_greer,Charles R. Greer,
-de_gmt|uss_cloues,Cloues,
-de_gmt|uss_connolly,Connolly,
-de_gmt|uss_creamer,Creamer,
-de_gmt|uss_crouter,Crouter,
-de_gmt|uss_crowley,Crowley,
-de_gmt|uss_decker,Decker,
-de_gmt|uss_decker,Tai Ping,
-de_gmt|uss_deede,Deede,
-de_gmt|uss_delbert_w_halsey,Delbert W. Halsey,
-de_gmt|uss_dempsey,Dempsey,
-de_gmt|uss_dionne,Dionne,
-de_gmt|uss_dobler,Dobler,
-de_gmt|uss_doherty,Doherty,
-de_gmt|uss_donaldson,Donaldson,
-de_gmt|uss_doneff,Doneff,
-de_gmt|uss_drury,Drury,
-de_gmt|uss_duffey,Duffey,
-de_gmt|uss_duffy,Duffy,
-de_gmt|uss_edgar_g_chase,Edgar G. Chase,
-de_gmt|uss_edward_c_daly,Edward C. Daly,
-de_gmt|uss_eisele,Eisele,
-de_gmt|uss_eisner,Eisner,
-de_gmt|uss_eldon,Eldon,
-de_gmt|uss_ely,Ely,
-de_gmt|uss_emery,Emery,
-de_gmt|uss_engstrom,Engstrom,
-de_gmt|uss_evarts,Evarts,
-de_gmt|uss_fair,Fair,
-de_gmt|uss_finnegan,Finnegan,
-de_gmt|uss_fleming,Fleming,
-de_gmt|uss_foley,Foley,
-de_gmt|uss_garlies,Garlies,
-de_gmt|uss_george,George,
-de_gmt|uss_gilmore,Gilmore,
-de_gmt|uss_greiner,Greiner,
-de_gmt|uss_grindall,Grindall,
-de_gmt|uss_griswold,Griswold,
-de_gmt|uss_halloran,Halloran,
-de_gmt|uss_harold_c_thomas,Harold C. Thomas,
-de_gmt|uss_herzog,Herzog,
-de_gmt|uss_hoste,Hoste,
-de_gmt|uss_john_j_powers,John J. Powers,
-de_gmt|uss_john_m_bermingham,John M. Bermingham,
-de_gmt|uss_keppler,Keppler,
-de_gmt|uss_kingsmill,Kingsmill,
-de_gmt|uss_lake,Lake,
-de_gmt|uss_le_hardy,Le Hardy,
-de_gmt|uss_lloyd_thomas,Lloyd Thomas,Lloyd Thomas
-de_gmt|uss_lovering,Lovering,
-de_gmt|uss_lyman,Lyman,
-de_gmt|uss_manlove,Manlove,
-de_gmt|uss_martin,Martin,
-de_gmt|uss_mason,Mason,
-de_gmt|uss_mitchell,Mitchell,
-de_gmt|uss_o`toole,O`Toole,
-de_gmt|uss_pasley,Pasley,
-de_gmt|uss_rall,Rall,
-de_gmt|uss_reybold,Reybold,
-de_gmt|uss_reynolds,Reynolds,
-de_gmt|uss_sanders,Sanders,
-de_gmt|uss_sederstrom,Sederstrom,
-de_gmt|uss_seid,Seid,
-de_gmt|uss_smartt,Smartt,
-de_gmt|uss_stadtfeld,Stadtfeld,
-de_gmt|uss_steele,Steele,
-de_gmt|uss_tisdale,Tisdale,
-de_gmt|uss_trumpeter,Trumpeter,Trumpeter
-de_gmt|uss_walter_s_brown,Walter S. Brown,
-de_gmt|uss_whitman,Whitman,
-de_gmt|uss_wileman,Wileman,
-de_gmt|uss_willard_keith,Willard Keith,
-de_gmt|uss_william_c_lawe,William C. Lawe,
-de_gmt|uss_william_c_miller,William C. Miller,
-de_gmt|uss_wintle,Wintle,
-de_gmt|uss_wyffels,Tai Kang,
-de_gmt|uss_wyffels,Wyffels,
-de_gmt|uss_wyman,Wyman,
 de_huitfeldt_1947|najaden,Willemoes,
 de_huitfeldt_1947|nymfen,Huitfeldt,
 de_la_melpomene_1936|baliste,Baliste,
@@ -10845,287 +10784,354 @@ de_tachibana|tsuta,Tsuta,Ivy
 de_tachibana|wakazakura,Wakazakura,Young Cherry Tree
 de_tachibana|yadake,Yadake,Arrow Bamboo
 de_tachibana|yaezakura,Yaezakura,Korean Hill Cherry Tree
-de_te|de563,DE563,
-de_te|de564,DE564,
-de_te|de565,DE565,
-de_te|de566,DE566,
-de_te|de567,DE567,
-de_te|de568,DE568,
-de_te|de569,DE569,
-de_te|de570,DE570,
-de_te|de571,DE571,
-de_te|de572,DE572,
-de_te|de573,DE573,
-de_te|de574,DE574,
-de_te|de78,DE78,
-de_te|de79,DE79,
-de_te|de80,DE80,
-de_te|de81,DE81,
-de_te|de82,DE82,
-de_te|de83,DE83,
-de_te|de84,DE84,
-de_te|de85,DE85,
-de_te|de86,DE86,
-de_te|de87,DE87,
-de_te|de88,DE88,
-de_te|de89,DE89,
-de_te|de90,DE90,
-de_te|de91,DE91,
-de_te|de92,DE92,
-de_te|de93,DE93,
-de_te|de94,DE94,
-de_te|de95,DE95,
-de_te|de96,DE96,
-de_te|de97,DE97,
-de_te|de98,DE98,
-de_te|uss_ahrens,Ahrens,
-de_te|uss_alexander_j_luke,Alexander J. Luke,
-de_te|uss_amesbury,Amesbury,
-de_te|uss_barber,Barber,
-de_te|uss_barr,Barr,
-de_te|uss_bates,Bates,
-de_te|uss_blessman,Blessman,
-de_te|uss_borum,Borum,
-de_te|uss_bowers,Bowers,
-de_te|uss_buckley,Buckley,
-de_te|uss_bull,Bull,
-de_te|uss_bull,Lu Shan,
-de_te|uss_bunch,Bunch,
-de_te|uss_burke,Burke,
-de_te|uss_charles_lawrence,Charles Lawrence,
-de_te|uss_chase,Chase,
-de_te|uss_cofer,Cofer,
-de_te|uss_coolbaugh,Coolbaugh,
-de_te|uss_cronin,Cronin,
-de_te|uss_currier,Currier,
-de_te|uss_damon_m_cummings,Damon M. Cummings,
-de_te|uss_daniel_t_griffin,Daniel T. Griffin,
-de_te|uss_daniel_t_griffin,Uribe,
-de_te|uss_darby,Darby,
-de_te|uss_donaldson,Donaldson,
-de_te|uss_donnell,Donnell,
-de_te|uss_durik,Durik,
-de_te|uss_earl_v_johnson,Earl V. Johnson,
-de_te|uss_eichenberger,Eichenberger,
-de_te|uss_eisele,Eisele,
-de_te|uss_elbert,Elbert,
-de_te|uss_england,England,
-de_te|uss_enright,Enright,
-de_te|uss_essington,Essington,
-de_te|uss_fechteler,Fechteler,
-de_te|uss_fieberling,Fieberling,
-de_te|uss_fogg,Fogg,
-de_te|uss_foreman,Foreman,
-de_te|uss_formoe,Formoe,
-de_te|uss_foss,Foss,
-de_te|uss_fowler,Fowler,
-de_te|uss_frament,Frament,
-de_te|uss_francis_m_robinson,Francis M. Robinson,
-de_te|uss_frybarger,Frybarger,
-de_te|uss_gantner,Gantner,
-de_te|uss_gantner,Wen Shan,
-de_te|uss_gendreau,Gendreau,
-de_te|uss_george,George,
-de_te|uss_george_w_ingram,George W. Ingram,
-de_te|uss_george_w_ingram,Kang Shan,
-de_te|uss_gillette,Gillette,
-de_te|uss_greenwood,Greenwood,
-de_te|uss_gunason,Gunason,
-de_te|uss_haines,Haines,
-de_te|uss_harmon,Harmon,
-de_te|uss_hayter,Hayter,
-de_te|uss_henry_r_kenyon,Henry R. Kenyon,
-de_te|uss_hollis,Hollis,
-de_te|uss_holton,Holton,
-de_te|uss_hopping,Hopping,
-de_te|uss_ira_jeffery,Ira Jeffery,
-de_te|uss_j_douglas_blackwood,J. Douglas Blackwood,
-de_te|uss_jack_w_wilke,Jack W. Wilke,
-de_te|uss_james_e_craig,James E. Craig,
-de_te|uss_jenks,Jenks,
-de_te|uss_jordan,Jordan,
-de_te|uss_joseph_c_hubbard,Joseph C. Hubbard,
-de_te|uss_joseph_e_campbell,Joseph E. Campbell,
-de_te|uss_joseph_e_campbell,Riquelme,
-de_te|uss_kephart,Kephart,
-de_te|uss_lamons,Lamons,
-de_te|uss_laning,Laning,
-de_te|uss_lee_fox,Lee Fox,
-de_te|uss_liddle,Liddle,
-de_te|uss_lloyd,Lloyd,
-de_te|uss_loeser,Loeser,
-de_te|uss_lovelace,Lovelace,
-de_te|uss_loy,Loy,
-de_te|uss_major,Major,
-de_te|uss_maloy,Maloy,
-de_te|uss_manning,Manning,
-de_te|uss_marsh,Marsh,
-de_te|uss_mcann,McAnn,
-de_te|uss_neuendorf,Neuendorf,
-de_te|uss_newman,Newman,
-de_te|uss_osmus,Osmus,
-de_te|uss_oswald,Oswald,
-de_te|uss_otter,Otter,Otter
-de_te|uss_paul_g_baker,Paul G. Baker,
-de_te|uss_raby,Raby,
-de_te|uss_reeves,Reeves,
+de_te|uss_ahrens,Ahrens,Edward Henry Ahrens
+de_te|uss_alexander_j_luke,Alexander J. Luke,Alexander J. Luke
+de_te|uss_amesbury,Amesbury,Stanton Morgan Amesbury
+de_te|uss_barber,Barber,"Malcolm, Randolph, and Leroy Barber"
+de_te|uss_barber,Coahuila,"Coahuila de Zaragoza, Mexico"
+de_te|uss_barber,Vincente Guerrero,Vicente Ramón Guerrero Saldaña
+de_te|uss_barr,Barr,Woodrow Wilson Barr
+de_te|uss_bassett,Almirante Tono,Rafael Tono Llopis
+de_te|uss_bassett,Bassett,Edgar Rees Bassett
+de_te|uss_bates,Bates,Edward M. Bates
+de_te|uss_blessman,Blessman,Edward Martin Blessman
+de_te|uss_blessman,Chung Shan,Sun Yat-sen
+de_te|uss_borum,Borum,John Randolph Borum
+de_te|uss_bowers,Bowers,Robert K. Bowers
+de_te|uss_buckley,Buckley,John Daniel Buckley
+de_te|uss_bull,Bentinck,John Albert Bentinck
+de_te|uss_bull,Bull,Richard Bull
+de_te|uss_bull_ii,Bull,Richard Bull
+de_te|uss_bull_ii,Lu Shan,Mount Lu
+de_te|uss_bunch,Bunch,Kenneth Cecil Bunch
+de_te|uss_burke,Almirante Brion,Felipe Luis Brión Detrox
+de_te|uss_burke,Burke,John E. Burke
+de_te|uss_charles_lawrence,Charles Lawrence,Charles Lawrence
+de_te|uss_chase,Chase,Jehu Valentine Chase
+de_te|uss_cofer,Cofer,John Joseph Cofer
+de_te|uss_coolbaugh,Coolbaugh,Walter Wesley Coolbaugh
+de_te|uss_cronin,Cronin,Cornelius Cronin
+de_te|uss_currier,Currier,Roger Noon Currier
+de_te|uss_damon_m_cummings,Damon M. Cummings,Damon M. Cummings
+de_te|uss_daniel_t_griffin,Daniel T. Griffin,Daniel T. Griffin
+de_te|uss_daniel_t_griffin,Uribe,Luis Uribe Orrego
+de_te|uss_darby,Darby,Marshall E. Darby
+de_te|uss_donaldson,Byard,Thomas Byard
+de_te|uss_donaldson,Donaldson,Trose Emmett Donaldson
+de_te|uss_donnell,Donnell,Earl Roe Donnell
+de_te|uss_durik,Durik,Joseph Edward Durik
+de_te|uss_earl_v_johnson,Earl V. Johnson,Earl Vincent Johnson
+de_te|uss_ebert,Bentley,John Bentley
+de_te|uss_ebert,Ebert,Hilan Ebert
+de_te|uss_eichenberger,Eichenberger,Charles Emil Eichenberger Jr.
+de_te|uss_eisele,Bickerton,"Richard Bickerton, 1st Baronet"
+de_te|uss_eisele,Eisele,George Raymond Eisele
+de_te|uss_england,England,John Charles England
+de_te|uss_enright,25 de Julio,Emancipation Day in Ecuador
+de_te|uss_enright,Enright,Robert Paul Francis Enright
+de_te|uss_enright,Moran Valverde,	Rafael Morán Valverde
+de_te|uss_fechteler,Fechteler,Augustus Francis Fechteler
+de_te|uss_fieberling,Fieberling,Langdon Kellogg Fieberling
+de_te|uss_fogg,Fogg,Carleton Thayer Fogg
+de_te|uss_foreman,Foreman,Andrew L. Foreman
+de_te|uss_formoe,Calder,"Robert Calder, 1st Baronet"
+de_te|uss_formoe,Formoe,Clarence Melvin Formoe
+de_te|uss_foss,Foss,Rodney Shelton Foss
+de_te|uss_fowler,Fowler,Robert L. Fowler
+de_te|uss_frament,Frament,Paul Stanley Frament
+de_te|uss_francis_m_robinson,Francis M. Robinson,Francis M. Robinson
+de_te|uss_frybarger,Frybarger,"Raymond Frybarger, Jr."
+de_te|uss_gantner,Gantner,Samuel Merritt Gantner
+de_te|uss_gantner,Wen Shan,"Wenshan, Taiwan"
+de_te|uss_gary,Duckworth,"John Thomas Duckworth, 1st Baronet"
+de_te|uss_gary,Gary,Thomas Jones Gary
+de_te|uss_gendreau,Gendreau,Elphege Alfred Mailliot Gendreau
+de_te|uss_george,George,Eugene Frank George
+de_te|uss_george_w_ingram,George W. Ingram,George Washington Ingram
+de_te|uss_george_w_ingram,Kang Shan,Mount Gangshan
+de_te|uss_gillette,Gillette,Douglas Wiley Gillette
+de_te|uss_greenwood,Greenwood,Frank Greenwood
+de_te|uss_gunason,Gunason,Robert W. Gunason
+de_te|uss_haines,Haines,Richard Alexander Haines
+de_te|uss_harmon,Aylmer,"Matthew Aylmer, 1st Baron Aylmer"
+de_te|uss_harmon,Harmon,Leonard Roy Harmon
+de_te|uss_harmon_ii,Harmon,Leonard Roy Harmon
+de_te|uss_hayter,Hayter,Hubert M. Hayter
+de_te|uss_hayter,Jon Nam,"South Jeolla Province, South Korea"
+de_te|uss_henry_r_kenyon,Henry R. Kenyon,Henry R. Kenyon Jr.
+de_te|uss_hollis,Hollis,Ralph Hollis
+de_te|uss_holton,Holton,Ralph Lee Holton
+de_te|uss_hopping,Hopping,Hallsted L. Hopping
+de_te|uss_hubbard,Hubbard,Joseph C. Hubbard
+de_te|uss_ira_jeffery,Ira Jeffery,Ira Weil Jeffery
+de_te|uss_j_douglas_blackwood,J. Douglas Blackwood,James Douglas Blackwood
+de_te|uss_jack_c_robinson,Jack C. Robinson,Jack C. Robinson
+de_te|uss_jack_c_robinson,Orella,Manuel Joaquín Orella Echánez
+de_te|uss_jack_w_wilke,Jack W. Wilke,Jack W. Wilke
+de_te|uss_james_e_craig,James E. Craig,James Edwin Craig
+de_te|uss_jenks,Jenks,Henry Pease Jenks
+de_te|uss_john_p_gray,John P. Gray,John Porter Gray
+de_te|uss_jordan,Jordan,Julian Bethune Jordan
+de_te|uss_joseph_e_campbell,Joseph E. Campbell,Joseph Eugene Campbell
+de_te|uss_joseph_e_campbell,Riquelme,Ernesto Riquelme Venegas
+de_te|uss_kephart,Kephart,William Perry Kephart
+de_te|uss_kephart,Kyong Puk,"North Gyeongsang, South Korea"
+de_te|uss_lamons,Duff,George Duff
+de_te|uss_lamons,Lamons,Kenneth Tafe Lamons
+de_te|uss_laning,Laning,Harris Laning
+de_te|uss_lee_fox,Lee Fox,Lee Fox
+de_te|uss_liddle,Bligh,William Bligh
+de_te|uss_liddle,Liddle,William P. Liddle
+de_te|uss_liddle_ii,Liddle,William P. Liddle
+de_te|uss_lloyd,Lloyd,William Rees Lloyd
+de_te|uss_loeser,Loeser,Arthur Edward Loeser
+de_te|uss_lovelace,Lovelace,Donald Alexander Lovelace
+de_te|uss_loy,Loy,Jackson Keith Loy
+de_te|uss_major,Major,Charles Nance Major
+de_te|uss_maloy,Maloy,Thomas Joel Maloy
+de_te|uss_manning,Manning,Milburn A. Manning
+de_te|uss_marsh,Marsh,"Benjamin R. Marsh, Jr."
+de_te|uss_mcann,Balfour,George Balfour
+de_te|uss_mcann,McAnn,Donald Roy McAnn
+de_te|uss_neuendorf,Neuendorf,William Frederick Neuendorf
+de_te|uss_newman,Newman,Laxton Gail Newman
+de_te|uss_odum,Odum,Joseph Roy Odum
+de_te|uss_odum,Serrano,Ignacio Serrano Montaner
+de_te|uss_osmus,Osmus,Wesley Frank Osmus
+de_te|uss_oswald,Affleck,"Edmund Affleck, 1st Baronet"
+de_te|uss_oswald,Oswald,Harvey Emerson Oswald
+de_te|uss_otter,Otter,Bethel V. Otter
+de_te|uss_paul_g_baker,Paul G. Baker,Paul Gerald Baker
+de_te|uss_pavlic,Pavlic,Milton Frank Pavlic
+de_te|uss_raby,Raby,James Joseph Raby
+de_te|uss_reeves,Reeves,Thomas James Reeves
 de_te|uss_reuben_james,Reuben James,Reuben James
-de_te|uss_rich,Rich,
-de_te|uss_robert_i_paine,Robert I. Paine,
-de_te|uss_runels,Runels,
-de_te|uss_schmitt,Schmitt,
-de_te|uss_scott,Scott,
-de_te|uss_scroggins,Scroggins,
-de_te|uss_sims,Sims,
-de_te|uss_solar,Solar,
-de_te|uss_spangenberg,Spangenberg,
-de_te|uss_spangler,Spangler,
-de_te|uss_straub,Straub,
-de_te|uss_tatum,Tatum,
-de_te|uss_thomas_j_gary,Thomas J. Gary,
-de_te|uss_thomason,Thomason,
-de_te|uss_underhill,Underhill,
-de_te|uss_vammen,Vammen,
-de_te|uss_varian,Varian,
-de_te|uss_weber,Weber,
-de_te|uss_weeden,Weeden,
-de_te|uss_whitehurst,Whitehurst,
-de_te|uss_william_c_cole,William C. Cole,
-de_te|uss_william_t_powell,William T. Powell,
-de_te|uss_willmarth,Willmarth,
-de_te|uss_wiseman,Wiseman,
-de_te|uss_witter,Witter,
-de_tev|uss_bray,Bray,
-de_tev|uss_chaffee,Chaffee,
-de_tev|uss_charles_j_kimmel,Charles J. Kimmel,
-de_tev|uss_coates,Coates,
-de_tev|uss_daniel_a_joy,Daniel A. Joy,
-de_tev|uss_day,Day,
-de_tev|uss_delong,DeLong,
-de_tev|uss_eugene_e_elmore,Eugene E. Elmore,
-de_tev|uss_george_a_johnson,George A. Johnson,
-de_tev|uss_hodges,Hodges,
-de_tev|uss_holt,Chungnam,
-de_tev|uss_holt,Holt,
-de_tev|uss_jobb,Jobb,
-de_tev|uss_leslie_l_b_knox,Leslie L. B. Knox,
-de_tev|uss_lough,Lough,
-de_tev|uss_mcnulty,McNulty,
-de_tev|uss_metivier,Metivier,
-de_tev|uss_parle,Parle,
-de_tev|uss_peiffer,Peiffer,
-de_tev|uss_riley,Riley,
-de_tev|uss_riley,Tai Yuan,
-de_tev|uss_rudderow,Rudderow,
-de_tev|uss_thomas_f_nickel,Thomas F. Nickel,
-de_tev|uss_tinsman,Tinsman,
-de_wgt|uss_abercrombie,Abercrombie,
-de_wgt|uss_albert_t_harris,Albert T. Harris,
-de_wgt|uss_alfred_wolf,Alfred Wolf,
-de_wgt|uss_alvin_c_cockrell,Alvin C. Cockrell,
-de_wgt|uss_benner,Benner,
-de_wgt|uss_bivin,Bivin,
-de_wgt|uss_carpellotti,Carpellotti,
-de_wgt|uss_cecil_j_doyle,Cecil J. Doyle,
-de_wgt|uss_charles_e_brannon,Charles E. Brannon,
-de_wgt|uss_charles_r_ware,Charles R. Ware,
-de_wgt|uss_chester_t_o`brien,Chester T. O`Brien,
-de_wgt|uss_conklin,Conklin,
-de_wgt|uss_corbesier,Corbesier,
-de_wgt|uss_cross,Cross,
-de_wgt|uss_dennis,Dennis,
-de_wgt|uss_dennis_j_buckley,Dennis J. Buckley,
-de_wgt|uss_douglas_a_munro,Douglas A. Munro,
-de_wgt|uss_doyle_c_barnes,Doyle C. Barnes,
-de_wgt|uss_dufilho,Dufilho,
-de_wgt|uss_edmonds,Edmonds,
-de_wgt|uss_edward_h_allen,Edward H. Allen,
-de_wgt|uss_edwin_a_howard,Edwin A. Howard,
+de_te|uss_rich,Rich,Ralph McMaster Rich
+de_te|uss_robert_i_paine,Robert I. Paine,Robert I. Paine
+de_te|uss_runels,Runels,Donald Runels
+de_te|uss_schmitt,Lung Shan,
+de_te|uss_schmitt,Schmitt,Aloysius H. Schmitt
+de_te|uss_scott,Scott,Robert Raymond Scott
+de_te|uss_scroggins,Scroggins,Ted H. Scroggins
+de_te|uss_sims,Sims,William Sowden Sims
+de_te|uss_solar,Solar,Adolfo Solar
+de_te|uss_spangenberg,Spangenberg,Kenneth J. Spangenberg
+de_te|uss_spangler,Spangler,Donald H. Spangler
+de_te|uss_straub,Braithwaite,Samuel Braithwaite
+de_te|uss_straub,Straub,Walter Morris Straub
+de_te|uss_tatum,Tatum,Laurice Aldridge Tatum
+de_te|uss_thomason,Thomason,Clyde A. Thomason
+de_te|uss_underhill,Underhill,Samuel Jackson Underhill
+de_te|uss_vammen,Vammen,"Clarence E. Vammen, Jr."
+de_te|uss_varian,Varian,"Bertram Varian, Jr."
+de_te|uss_weber,Weber,Frederick Thomas Weber
+de_te|uss_weeden,Weeden,Carl A. Weeden
+de_te|uss_whitehurst,Whitehurst,"Henry Purefoy Whitehurst, Jr."
+de_te|uss_william_c_cole,William C. Cole,William Carey Cole
+de_te|uss_william_t_powell,William T. Powell,William T. Powell
+de_te|uss_willmarth,Willmarth,Kenneth Willmarth
+de_te|uss_wiseman,Wiseman,Osborne Beeman Wiseman
+de_te|uss_witter,Witter,Jean C. Witter
+de_te|uss_yokes,Yokes,William John Yokes
+de_tev|uss_arthur_l_bristol,Arthur L. Bristol,Arthur LeRoy Bristol
+de_tev|uss_balduck,Balduck,Remi August Balduck
+de_tev|uss_begor,Begor,Fay Broughton Begor
+de_tev|uss_belet,Belet,Robert Alfred Belet
+de_tev|uss_belet,California,"Gulf of California, Mexico"
+de_tev|uss_beverly_w_reid,Beverly W. Reid,Beverly William Reid
+de_tev|uss_bray,Bray,Raymond Leon Bray
+de_tev|uss_brock,Brock,John Wiley Brock
+de_tev|uss_burdo,Burdo,Ronald Allen Burdo
+de_tev|uss_carpellotti,Carpellotti,Louis J. Carpellotti
+de_tev|uss_cavallaro,Cavallaro,Salvatore John Cavallaro
+de_tev|uss_cavallaro,Kyung-Nam,"South Gyeongsang, South Korea"
+de_tev|uss_chaffee,Chaffee,Davis Elliot Chaffee
+de_tev|uss_charles_j_kimmel,Charles J. Kimmel,Charles Jack Kimmel
+de_tev|uss_coates,Coates,Charles Coates
+de_tev|uss_cook,Cook,Andrew Fred Cook Jr.
+de_tev|uss_cread,Cread,Walter Irving Cread
+de_tev|uss_crosley,Crosley,Walter Selwyn Crosley
+de_tev|uss_daniel_a_joy,Daniel A. Joy,Daniel A. Joy
+de_tev|uss_day,Day,Francis Daniel Day
+de_tev|uss_delong,DeLong,Weldon Fader DeLong
+de_tev|uss_diachenko,Diachenko,Alex Maxwell Diachenko
+de_tev|uss_don_o_woods,Don O. Woods,Don Otis Woods
+de_tev|uss_don_o_woods,Miguel Hidalgo,Miguel Gregorio Antonio Ignacio Hidalgo y Costilla Gallaga Mandarte y Villasenor
+de_tev|uss_don_o_woods,Usumacinta,"Usumacinta River, Mexico"
+de_tev|uss_donald_w_wolf,Donald W. Wolf,Donald William Wolf
+de_tev|uss_donald_w_wolf,Hua Shan,"Mount Hua, Shaanxi, China"
+de_tev|uss_earheart,Earheart,"James E. Earheart, Jr."
+de_tev|uss_earheart,Papaloapan,"Papaloapan River, Veracruz, Mexico"
+de_tev|uss_earle_b_hall,Earle B. Hall,Earle Boitnott Hall
+de_tev|uss_eugene_e_elmore,Eugene E. Elmore,Eugene Evans Elmore
+de_tev|uss_francovich,Francovich,Albert Anthony Francovich
+de_tev|uss_george_a_johnson,George A. Johnson,George Alfred Johnson
+de_tev|uss_gosselin,Gosselin,Edward Webb Gosselin
+de_tev|uss_harry_l_corl,Ah San,"Asan, South Chungcheong, South Korea"
+de_tev|uss_harry_l_corl,Harry L. Corl,Harry Lee Corl
+de_tev|uss_hodges,Hodges,Flourenoy Glen Hodges
+de_tev|uss_holt,Chung Nam,"South Chungcheong, South Korea"
+de_tev|uss_holt,Holt,William Mack Holt
+de_tev|uss_horace_a_bass,Horace A. Bass,Horace Ancel Bass Jr.
+de_tev|uss_hunter_marshall,Hunter Marshall,Hunter Marshall III
+de_tev|uss_jobb,Jobb,Richard Patrick Jobb
+de_tev|uss_john_q_roberts,John Q. Roberts,John Quincy Roberts
+de_tev|uss_joseph_m_auman,Joseph M. Auman,Joseph Martin Auman
+de_tev|uss_joseph_m_auman,Tehuantupec,"Gulf of Tehuantepec, Mexico"
+de_tev|uss_julius_a_raven,Julius A. Raven,Julius Arthur Raven
+de_tev|uss_julius_a_raven,Ung Po,"Ungpo, North Jeolla, South Korea"
+de_tev|uss_kinzer,Kinzer,Edward Blaine Kinzer
+de_tev|uss_kinzer,Yu Shan,"Yushan, Taiwan"
+de_tev|uss_kirwin,Kirwin,John Joseph Kirwin
+de_tev|uss_kleinsmith,Kleinsmith,Charles Kleinsmith
+de_tev|uss_kleinsmith,Tien Shan,"Tian Shan, Asia"
+de_tev|uss_kline,Kline,Stanley Fly Kline
+de_tev|uss_kline,Shou Shan,"Shoushan, Taiwan"
+de_tev|uss_knudson,Knudson,Milton Lox Knudson
+de_tev|uss_leslie_l_b_knox,Leslie L. B. Knox,Leslie Lockhart Bruce Knox
+de_tev|uss_lough,Lough,John Cady Lough
+de_tev|uss_mcnulty,McNulty,John Thomas McNulty
+de_tev|uss_metivier,Metivier,Joseph Erene Henry Metivier
+de_tev|uss_myers,Myers,Merton Bernell Myers
+de_tev|uss_parle,Parle,John Joseph Parle
+de_tev|uss_peiffer,Peiffer,Carl David Peiffer
+de_tev|uss_ray_k_edwards,Ray K. Edwards,Ray Keith Edwards
+de_tev|uss_raymon_w_herndon,Heng Shan,"Mount Heng, Shanxi, China"
+de_tev|uss_raymon_w_herndon,Raymon W. Herndon,Raymon W. Herndon
+de_tev|uss_rednour,Chihuahua,"Chihuahua, Mexico"
+de_tev|uss_rednour,Rednour,Forrest O. Rednour
+de_tev|uss_register,Register,Paul James Register
+de_tev|uss_register,Tai Shan,"Mount Tai, Shandong, China"
+de_tev|uss_riley,Riley,Paul James Riley
+de_tev|uss_riley,Tai Yuan,"Taiyuan, Shanxi, China"
+de_tev|uss_ringness,Ringness,Henry Raymond Ringness
+de_tev|uss_rogers_blood,Rogers Blood,Rogers Blood
+de_tev|uss_ruchamkin,Cordoba,Jose María Cordova Munoz
+de_tev|uss_ruchamkin,Ruchamkin,Seymour David Ruchamkin
+de_tev|uss_rudderow,Rudderow,Thomas Wright Rudderow
+de_tev|uss_scribner,Scribner,James M. Scribner
+de_tev|uss_thomas_f_nickel,Thomas F. Nickel,Thomas Frederick Nickel
+de_tev|uss_tinsman,Tinsman,Carl Welby Tinsman
+de_tev|uss_trollberg,Almirante Padilla,Jose Prudencio Padilla Lopez
+de_tev|uss_trollberg,Tollberg,Maynard W. Tollberg
+de_tev|uss_truxtun,APD-98,Hull Number
+de_tev|uss_truxtun,Truxtun,Thomas Truxtun
+de_tev|uss_upham,Upham,Frank Brooks Upham
+de_tev|uss_vogelgesang,Vogelgesang,Carl Theodore Vogelgesang
+de_tev|uss_walsh,Walsh,Patrick Joseph Walsh
+de_tev|uss_walter_b_cobb,Walter B. Cobb,Walter Benjamin Cobb
+de_tev|uss_walter_s_gorka,Walter S. Gorka,Walter Stanley Gorka
+de_tev|uss_walter_x_young,Walter X. Young,Walter Xavier Young
+de_tev|uss_wantuck,Wantuck,John Joseph Wantuck
+de_tev|uss_weiss,Weiss,Carl W. Weiss
+de_tev|uss_william_j_pattison,William J. Pattison,William Joseph Pattison
+de_tev|uss_william_m_hobby,Jeju,"Jeju, South Korea"
+de_tev|uss_william_m_hobby,William M. Hobby,William Matthews Hobby Jr.
+de_wgt|uss_abercrombie,Abercrombie,William Warner Abercrombie
+de_wgt|uss_albert_t_harris,Albert T. Harris,Albert Thomas Harris
+de_wgt|uss_alfred_wolf,Alfred Wolf,Alfred Wolf
+de_wgt|uss_alvin_c_cockrell,Alvin C. Cockrell,"Alvin Chester Cockrell, Jr."
+de_wgt|uss_bivin,Bivin,Vernard Eugene Bivin
+de_wgt|uss_carpellotti,Carpellotti,Louis J. Carpellotti
+de_wgt|uss_cecil_j_doyle,Cecil J. Doyle,Cecil J. Doyle
+de_wgt|uss_charles_e_brannon,Charles E. Brannon,Charles E. Brannon
+de_wgt|uss_charles_r_ware,Charles R. Ware,Charles Rollins Ware
+de_wgt|uss_chester_t_o_brien,Chester T. O'Brien,Chester Thomas O'Brien
+de_wgt|uss_conklin,Conklin,George Emerson Conklin
+de_wgt|uss_corbesier,Corbesier,Antoine Joseph Corbesier
+de_wgt|uss_cross,Cross,"Frederick Gushing Cross, Jr."
+de_wgt|uss_dennis,Dennis,Otis Lee Dennis
+de_wgt|uss_dennis_j_buckley,Dennis J. Buckley,Dennis Joseph Buckley Jr.
+de_wgt|uss_douglas_a_munro,Douglas A. Munro,Douglas Albert Munro
+de_wgt|uss_doyle_c_barnes,Doyle C. Barnes,Doyle Clayton Barnes
+de_wgt|uss_dufilho,Dufilho,Marion William Dufilho
+de_wgt|uss_edmonds,Edmonds,Bert C. Edmonds
+de_wgt|uss_edward_h_allen,Edward H. Allen,Edward Henry Allen
+de_wgt|uss_edwin_a_howard,Edwin A. Howard,Edwin Alfred Howard
 de_wgt|uss_eugene_a_greene,Eugene A. Greene,Eugene A. Greene
-de_wgt|uss_everett_f_larson,Everett F. Larson,
-de_wgt|uss_eversole,Eversole,
-de_wgt|uss_formoe,Formoe,
-de_wgt|uss_francovich,Francovich,
-de_wgt|uss_french,French,
-de_wgt|uss_gentry,Gentry,
-de_wgt|uss_george_e_davis,George E. Davis,
-de_wgt|uss_gilligan,Gilligan,
-de_wgt|uss_goss,Goss,
-de_wgt|uss_grady,Grady,
-de_wgt|uss_groves,Groves,
-de_wgt|uss_gyatt,Gyatt,
-de_wgt|uss_haas,Haas,
-de_wgt|uss_hanna,Hanna,
-de_wgt|uss_harold_j_ellison,Harold J. Ellison,
-de_wgt|uss_henry_w_tucker,Henry W. Tucker,
-de_wgt|uss_heyliger,Heyliger,
-de_wgt|uss_howard_f_clark,Howard F. Clark,
-de_wgt|uss_jaccard,Jaccard,
-de_wgt|uss_jack_miller,Jack Miller,
-de_wgt|uss_jesse_rutherford,Jesse Rutherford,
-de_wgt|uss_john_c_butler,John C. Butler,
-de_wgt|uss_john_l_williamson,John L. Williamson,
-de_wgt|uss_johnnie_hutchins,Johnnie Hutchins,
-de_wgt|uss_joseph_e_connolly,Joseph E. Connolly,
-de_wgt|uss_kendall_c_campbell,Kendall C. Campbell,
-de_wgt|uss_kenneth_d_bailey,Kenneth D. Bailey,
-de_wgt|uss_kenneth_m_willett,Kenneth M. Willett,
-de_wgt|uss_keppler,Keppler,
-de_wgt|uss_key,Key,
-de_wgt|uss_kleinsmith,Kleinsmith,
-de_wgt|uss_kleinsmith,Tien Shan,
-de_wgt|uss_la_prade,La Prade,
-de_wgt|uss_lawrence_c_taylor,Lawrence C. Taylor,
-de_wgt|uss_le_ray_wilson,Le Ray Wilson,
-de_wgt|uss_leland_e_thomas,Leland E. Thomas,
-de_wgt|uss_lewis,Lewis,
-de_wgt|uss_lloyd_e_acree,Lloyd E. Acree,
-de_wgt|uss_lloyd_thomas,Lloyd Thomas,Lloyd Thomas
-de_wgt|uss_mack,Mack,
-de_wgt|uss_maurice_j_manuel,Maurice J. Manuel,
-de_wgt|uss_mccoy_reynolds,McCoy Reynolds,
-de_wgt|uss_mcginty,McGinty,
-de_wgt|uss_melvin_r_nawman,Melvin R. Nawman,
-de_wgt|uss_myles_c_fox,Myles C. Fox,
-de_wgt|uss_naifeh,Naifeh,
-de_wgt|uss_o_flaherty,O'Flaherty,
-de_wgt|uss_oberrender,Oberrender,
-de_wgt|uss_oliver_mitchell,Oliver Mitchell,
-de_wgt|uss_osberg,Osberg,
-de_wgt|uss_oswald_a_powers,Oswald A. Powers,
-de_wgt|uss_pratt,Pratt,
-de_wgt|uss_presley,Presley,
-de_wgt|uss_raymond,Raymond,
-de_wgt|uss_richard_m_rowell,Richard M. Rowell,
-de_wgt|uss_richard_s_bull,Richard S. Bull,
-de_wgt|uss_richard_w_suesens,Richard W. Suesens,
-de_wgt|uss_rizzi,Rizzi,
-de_wgt|uss_robert_brazier,Robert Brazier,
-de_wgt|uss_robert_f_keller,Robert F. Keller,
-de_wgt|uss_rolf,Rolf,
-de_wgt|uss_rombach,Rombach,
-de_wgt|uss_samuel_b_roberts,Samuel B. Roberts,
-de_wgt|uss_sheehen,Sheehen,
-de_wgt|uss_shelton,Shelton,
-de_wgt|uss_silverstein,Silverstein,
-de_wgt|uss_stafford,Stafford,
-de_wgt|uss_steinaker,Steinaker,
-de_wgt|uss_straus,Straus,
-de_wgt|uss_tabberer,Tabberer,
-de_wgt|uss_thaddeus_parker,Thaddeus Parker,
-de_wgt|uss_traw,Traw,
-de_wgt|uss_tweedy,Tweedy,
-de_wgt|uss_ulvert_m_moore,Ulvert M. Moore,
-de_wgt|uss_walter_c_wann,Walter C. Wann,
-de_wgt|uss_walton,Walton,
-de_wgt|uss_weiss,Weiss,
-de_wgt|uss_william_c_lawe,William C. Lawe,
-de_wgt|uss_william_seiverling,William Seiverling,
-de_wgt|uss_williams,Williams,
+de_wgt|uss_everett_f_larson,Everett F. Larson,Everett Frederick Larson
+de_wgt|uss_eversole,Eversole,John Thomas Eversole
+de_wgt|uss_formoe,Diogo-Cao,Diogo Cao
+de_wgt|uss_formoe,Formoe,Clarence Melvin Formoe
+de_wgt|uss_french,French,Neldon Theo French
+de_wgt|uss_gentry,Gentry,Wayne Roy Gentry
+de_wgt|uss_george_e_davis,George E. Davis,"George Elliot Davis, Jr."
+de_wgt|uss_gilligan,Gilligan,John Joseph Gilligan Jr.
+de_wgt|uss_goss,Goss,Angus R. Goss
+de_wgt|uss_grady,Grady,George Francis Grady
+de_wgt|uss_groves,Groves,Stephen William Groves
+de_wgt|uss_gyatt,Gyatt,Edward Earl Gyatt
+de_wgt|uss_haas,Haas,John William Haas
+de_wgt|uss_hanna,Hanna,William T. Hanna
+de_wgt|uss_harold_j_ellison,Harold J. Ellison,Harold John Ellison
+de_wgt|uss_henry_w_tucker,Henry W. Tucker,Henry Warren Tucker
+de_wgt|uss_heyliger,Heyliger,George Heyliger
+de_wgt|uss_howard_f_clark,Howard F. Clark,Howard Franklin Clark
+de_wgt|uss_jaccard,Jaccard,Richard Alonzo Jaccard
+de_wgt|uss_jack_miller,Jack Miller,Jack Miller
+de_wgt|uss_jesse_rutherford,Jesse Rutherford,Jesse Rutherford Jr.
+de_wgt|uss_john_c_butler,John C. Butler,John Clarence Butler
+de_wgt|uss_john_l_williamson,John L. Williamson,John Leon Williamson
+de_wgt|uss_johnnie_hutchins,Johnnie Hutchins,Johnnie David Hutchins
+de_wgt|uss_joseph_e_connolly,Joseph E. Connolly,Joseph Edward Connolly
+de_wgt|uss_kendall_c_campbell,Kendall C. Campbell,Kendall Carl Campbell
+de_wgt|uss_kenneth_d_bailey,Kenneth D. Bailey,Kenneth Dillon Bailey
+de_wgt|uss_kenneth_m_willett,Kenneth M. Willett,Kenneth Martin Willett
+de_wgt|uss_keppler,Keppler,Reinhardt John Keppler
+de_wgt|uss_key,Key,Eugene Morland Key
+de_wgt|uss_kleinsmith,Kleinsmith,Charles Kleinsmith
+de_wgt|uss_la_prade,La Prade,Robert Maitland La Prade
+de_wgt|uss_lawrence_c_taylor,Lawrence C. Taylor,Lawrence Coburn Taylor
+de_wgt|uss_leland_e_thomas,Leland E. Thomas,Leland Evan Thomas
+de_wgt|uss_leray_wilson,LeRay Wilson,LeRay Wilson
+de_wgt|uss_lewis,Lewis,Victor Alan Lewis
+de_wgt|uss_lloyd_e_acree,Lloyd E. Acree,Lloyd Edgar Acree
+de_wgt|uss_mack,Mack,Harold John Mack
+de_wgt|uss_maurice_j_manuel,Maurice J. Manuel,Maurice Joseph Manuel
+de_wgt|uss_mccoy_reynolds,Corte Real,Gaspar Corte-Real
+de_wgt|uss_mccoy_reynolds,McCoy Reynolds,McCoy Reynolds
+de_wgt|uss_mcginty,McGinty,Franklin Alexander McGinty
+de_wgt|uss_melvin_r_nawman,Melvin R. Nawman,Melvin Rollie Nawman
+de_wgt|uss_myles_c_fox,Myles C. Fox,Myles Crosby Fox
+de_wgt|uss_naifeh,Naifeh,Alfred Naifeh
+de_wgt|uss_o_flaherty,O'Flaherty,Frank Woodrow O'Flaherty
+de_wgt|uss_oberrender,Oberrender,Thomas Olin Oberrender Jr.
+de_wgt|uss_oliver_mitchell,Oliver Mitchell,Oliver Mitchell
+de_wgt|uss_osberg,Osberg,Carl August Osberg
+de_wgt|uss_oswald_a_powers,Oswald A. Powers,Oswald Aaron Powers
+de_wgt|uss_pratt,Pratt,Malcolm Lewis Pratt
+de_wgt|uss_presley,Presley,Sam Davis Presley
+de_wgt|uss_raymond,Raymond,Reginald Marbury Raymond
+de_wgt|uss_richard_m_rowell,Richard M. Rowell,Richard Merrill Rowell
+de_wgt|uss_richard_s_bull,Richard S. Bull,Richard Salisbury Bull Jr.
+de_wgt|uss_richard_w_suesens,Richard W. Suesens,Richard Wayne Suesens
+de_wgt|uss_rizzi,Rizzi,Rosalio Mario Rizzi
+de_wgt|uss_robert_brazier,Robert Brazier,Robert Boyd Brazier
+de_wgt|uss_robert_f_keller,Robert F. Keller,Robert Franklin Keller
+de_wgt|uss_rolf,Rolf,Robert Walter Rolf
+de_wgt|uss_rombach,Rombach,Severin Louis Rombach
+de_wgt|uss_samuel_b_roberts,Samuel B. Roberts,Samuel Booker Roberts Jr.
+de_wgt|uss_sheehan,Sheehan,John Francis Sheehan
+de_wgt|uss_shelton,Shelton,James A. Shelton
+de_wgt|uss_silverstein,Silverstein,Max Silverstein
+de_wgt|uss_stafford,Stafford,Richard Y. Stafford
+de_wgt|uss_steinaker,Steinaker,Donald Baur Steinaker
+de_wgt|uss_straus,Straus,"David H. Straus, Jr."
+de_wgt|uss_tabberer,Tabberer,Charles Arthur Tabberer
+de_wgt|uss_thaddeus_parker,Thaddeus Parker,Thaddeus Parker
+de_wgt|uss_traw,Traw,London Lewis Traw
+de_wgt|uss_tweedy,Tweedy,Albert William Tweedy Jr.
+de_wgt|uss_ulvert_m_moore,Ulvert M. Moore,Ulvert Matthew Moore
+de_wgt|uss_vandivier,Vandivier,Norman Francis Vandivier
+de_wgt|uss_wagner,Wagner,William Daniel Wagner
+de_wgt|uss_walter_c_wann,Walter C. Wann,"Walter Carl Wann, Jr."
+de_wgt|uss_walton,Walton,Merrit Cecil Walton
+de_wgt|uss_weiss,Weiss,Carl W. Weiss
+de_wgt|uss_william_c_lawe,William C. Lawe,William Clare Lawe
+de_wgt|uss_william_seiverling,William Seiverling,William Frank Seiverling Jr.
+de_wgt|uss_williams,Williams,George Washington Williams
 de_wgt|uss_woodrow_r_thompson,Woodrow R. Thompson,Woodrow R. Thompson
-de_wgt|uss_woodson,Woodson,
-der_wgt|uss_vandivier,Vandivier,
-der_wgt|uss_wagner,Wagner,
+de_wgt|uss_woodson,Woodson,Jeff Davis Woodson
 dl_alessandro_poerio|alessandro_poerio,Alessandro Poerio,
 dl_alessandro_poerio|alessandro_poerio,Huesca,
 dl_alessandro_poerio|cesare_rossarol,Cesare Rossarol,
@@ -11280,11 +11286,13 @@ ff_bayandor|bayandor,Bayandor,
 ff_bayandor|kahnamuie,Kahnamuie,
 ff_bayandor|milanian,Milanian,
 ff_bayandor|naghdi,Naghdi,
-ff_berk|tcg_berk,Berk,
-ff_berk|tcg_peyk,Peyk,
+ff_berk|tcg_berk,Berk,Lightning
+ff_berk|tcg_peyk,Peyk,Messenger
 ff_black_star|black_star,Hang Tuah,
-ff_bronstein|uss_bronstein,Bronstein,
-ff_bronstein|uss_mccloy,McCloy,
+ff_bronstein|uss_bronstein,Bronstein,Ben Richard Bronstein
+ff_bronstein|uss_bronstein,Hermenegildo Galeana,Hermenegildo Galeana
+ff_bronstein|uss_mccloy,McCloy,John McCloy
+ff_bronstein|uss_mccloy,Nicolas Bravo,Nicolás Bravo Rueda
 ff_canopo|canopo,Canopo,
 ff_canopo|castore,Castore,
 ff_canopo|centauro,Centauro,
@@ -11304,14 +11312,14 @@ ff_chikugo|jds_noshiro,Noshiro,
 ff_chikugo|jds_teshio,Teshio,
 ff_chikugo|jds_tokachi,Tokachi,
 ff_chikugo|jds_yoshino,Yoshino,
-ff_claud_jones|uss_charles_berry,Charles Berry,
-ff_claud_jones|uss_charles_berry,Martadinata,
-ff_claud_jones|uss_claud_jones,Claud Jones,
-ff_claud_jones|uss_claud_jones,Mongisidi,
-ff_claud_jones|uss_john_r_perry,John R. Perry,
-ff_claud_jones|uss_john_r_perry,Samadikun,
-ff_claud_jones|uss_mcmorris,McMorris,
-ff_claud_jones|uss_mcmorris,Ngurah Rai,
+ff_claud_jones|uss_charles_berry,Charles Berry,Charles Joseph Berry
+ff_claud_jones|uss_charles_berry,Martadinata,"Eddy Martadinata, Commander of the Navy of the Republic of Indonesia"
+ff_claud_jones|uss_claud_jones,Claud Jones,Claud Ashton Jones
+ff_claud_jones|uss_claud_jones,Mongisidi,Robert Wolter Mongisidi
+ff_claud_jones|uss_john_r_perry,John R. Perry,John Richard Perry
+ff_claud_jones|uss_john_r_perry,Samadikun,Samadikun
+ff_claud_jones|uss_mcmorris,McMorris,Charles Horatio McMorris
+ff_claud_jones|uss_mcmorris,Ngurah Rai,I Gusti Ngurah Rai
 ff_commandant_riviere|amiral_charner,Amiral Charner,
 ff_commandant_riviere|commandant_bory,Commandant Bory,
 ff_commandant_riviere|commandant_bourdais,Commandant Bourdais,
@@ -11320,37 +11328,117 @@ ff_commandant_riviere|doudart_de_lagree,Doudart de Lagree,
 ff_commandant_riviere|enseigne_de_vaisseau_henry,Enseigne de vaisseau Henry,
 ff_commandant_riviere|protet,Protet,
 ff_commandant_riviere|victor_schoelcher,Victor Schoelcher,
-ff_dealey|uss_bauer,Bauer,
-ff_dealey|uss_bridget,Bridget,
-ff_dealey|uss_courtney,Courtney,
-ff_dealey|uss_cromwell,Cromwell,
-ff_dealey|uss_dealey,Dealey,
-ff_dealey|uss_evans,Evans,
-ff_dealey|uss_hammerberg,Hammerberg,
-ff_dealey|uss_hartley,Boyaca,
-ff_dealey|uss_hartley,Hartley,
-ff_dealey|uss_hooper,Hooper,
-ff_dealey|uss_john_willis,John Willis,
+ff_dealey|uss_bauer,Bauer,Harold William Bauer
+ff_dealey|uss_bridget,Bridget,Francis Joseph Bridget
+ff_dealey|uss_courtney,Courtney,Henry Alexius Courtney Jr.
+ff_dealey|uss_cromwell,Cromwell,John Philip Cromwell
+ff_dealey|uss_dealey,Dealey,Samuel David Dealey
+ff_dealey|uss_evans,Evans,Ernest Edwin Evans
+ff_dealey|uss_hammerberg,Hammerberg,Owen Francis Patrick Hammerberg
+ff_dealey|uss_hartley,Boyaca,"Battle of Boyaca, Colombian War of Independence"
+ff_dealey|uss_hartley,Hartley,Henry Hartley
+ff_dealey|uss_hooper,Hooper,Stanford Caldwell Hooper
+ff_dealey|uss_john_willis,John Willis,John Harlan Willis
 ff_dealey|uss_joseph_k_taussig,Joseph K. Taussig,
-ff_dealey|uss_lester,Lester,
-ff_dealey|uss_van_voorhis,Van Voorhis,
+ff_dealey|uss_lester,Lester,Fred Faulkner Lester
+ff_dealey|uss_van_voorhis,Van Voorhis,Bruce Avery Van Voorhis
 ff_etorofu|tsushima,Ling An,
 ff_g1_1942|g1,G1,
-ff_garcia|uss_albert_david,Albert David,
-ff_garcia|uss_albert_david,Para,
-ff_garcia|uss_bradley,Bradley,
-ff_garcia|uss_bradley,Pernmabuco,
-ff_garcia|uss_brumby,Brumby,
-ff_garcia|uss_davidson,Davidson,
-ff_garcia|uss_davidson,Paraiba,
-ff_garcia|uss_edward_mcdonnell,Edward McDonnell,
-ff_garcia|uss_garcia,Garcia,
-ff_garcia|uss_koelsch,Koelsch,
-ff_garcia|uss_o_callahan,O'Callahan,
-ff_garcia|uss_sample,Parana,
-ff_garcia|uss_sample,Sample,
-ff_garcia|uss_voge,Voge,
-ff_glover|uss_glover,Glover,
+ff_garcia|uss_albert_david,Albert David,Albert Leroy David
+ff_garcia|uss_albert_david,Para,"Para, Brazil"
+ff_garcia|uss_bradley,Bradley,Willis Winter Bradley Jr.
+ff_garcia|uss_bradley,Pernmabuco,"Pernambuco, Brazil"
+ff_garcia|uss_brumby,Brumby,Frank Hardeman Brumby
+ff_garcia|uss_davidson,Davidson,Lyal Ament Davidson
+ff_garcia|uss_davidson,Paraiba,"Paraiba, Brazil"
+ff_garcia|uss_edward_mcdonnell,Edward McDonnell,Edward Orrick McDonnell
+ff_garcia|uss_garcia,Garcia,Fernando Luis García
+ff_garcia|uss_garcia,Saif,Saif
+ff_garcia|uss_koelsch,Koelsch,John Kelvin Koelsch
+ff_garcia|uss_koelsch,Siqqat,Trusty
+ff_garcia|uss_o_callahan,Aslat,Aslat
+ff_garcia|uss_o_callahan,O'Callahan,Joseph Timothy O'Callahan
+ff_garcia|uss_sample,Parana,"Parana, Brazil"
+ff_garcia|uss_sample,Sample,William Dodge Sample
+ff_garcia|uss_voge,Voge,Richard George Voge Jr.
+ff_glover|uss_glover,Glover,John Glover
+ff_gmt|de1,DE1,
+ff_gmt|de12,DE12,
+ff_gmt|de2,DE2,
+ff_gmt|de3,DE3,
+ff_gmt|de315,DE315,
+ff_gmt|de316,DE316,
+ff_gmt|de317,DE317,
+ff_gmt|de318,DE318,
+ff_gmt|de4,DE4,
+ff_gmt|de520,DE520,
+ff_gmt|de522,DE522,
+ff_gmt|de523,DE523,
+ff_gmt|de524,DE524,
+ff_gmt|de525,DE525,
+ff_gmt|de526,DE526,
+ff_gmt|uss_cabana,Cabana,Napoleon Joseph Cabana
+ff_gmt|uss_canfield,Canfield,Leon William Canfield
+ff_gmt|uss_cloues,Cloues,Edward Blanchard Cloues
+ff_gmt|uss_connolly,Connolly,John Gaynor Connolly
+ff_gmt|uss_creamer,Creamer,William Wilson Creamer
+ff_gmt|uss_crowley,Crowley,Thomas Ewing Crowley
+ff_gmt|uss_de519,DE-519,Hull Number
+ff_gmt|uss_de519,Lindsay,John Lindsay
+ff_gmt|uss_de519,Pasley,"Thomas Pasley, 1st Baronet"
+ff_gmt|uss_deede,Deede,LeRoy Clifford Deede
+ff_gmt|uss_delbert_w_halsey,Delbert W. Halsey,Delbert Wayne Halsey
+ff_gmt|uss_dempsey,Cooke,John Cooke
+ff_gmt|uss_dempsey,Dempsey,Richard John Dempsey
+ff_gmt|uss_dionne,Dionne,Arthur Louis Dionne
+ff_gmt|uss_duffy,Dacres,James Richard Dacres
+ff_gmt|uss_duffy,Duffy,Charles John Duffy
+ff_gmt|uss_eisner,Domett,William Domett
+ff_gmt|uss_eisner,Eisner,Jacques Rodney Eisner
+ff_gmt|uss_elden,Elden,Ralph Waldo Elden
+ff_gmt|uss_ely,Ely,Arthur Vincent Ely
+ff_gmt|uss_fair,Fair,Victor Norman Fair Jr.
+ff_gmt|uss_finnegan,Finnegan,William Michael Finnegan
+ff_gmt|uss_fleming,Fleming,Richard Eugene Fleming
+ff_gmt|uss_fleming,Garlies,"George Stewart, 8th Earl of Galloway"
+ff_gmt|uss_george,George,Eugene Frank George
+ff_gmt|uss_george,Goodson,William Goodson
+ff_gmt|uss_gillette,Foley,Thomas Foley
+ff_gmt|uss_gillette,Gillette,Douglas Wiley Gillette
+ff_gmt|uss_halloran,Halloran,William Ignatius Halloran
+ff_gmt|uss_herzog,Gore,John Gore
+ff_gmt|uss_herzog,Herzog,William Ralph Herzog
+ff_gmt|uss_john_j_powers,John J. Powers,John James Powers
+ff_gmt|uss_john_m_bermingham,John M. Bermingham,John Michael Bermingham
+ff_gmt|uss_keppler,Keppler,Reinhardt John Keppler
+ff_gmt|uss_lake,Lake,John E. Lake
+ff_gmt|uss_lloyd_thomas,Lloyd Thomas,Lloyd Thomas
+ff_gmt|uss_lovering,Gould,Davidge Gould
+ff_gmt|uss_lovering,Lovering,William Bacon Lovering
+ff_gmt|uss_lyman,Lyman,Chan Lyman
+ff_gmt|uss_mason,Mason,Newton Henry Mason
+ff_gmt|uss_mitchell,Hoste,"William Hoste, 1st Baronet"
+ff_gmt|uss_mitchell,Mitchell,Albert Edward Mitchell
+ff_gmt|uss_o_toole,Gardiner,Arthur Gardiner
+ff_gmt|uss_o_toole,O'Toole,John Albert O'Toole
+ff_gmt|uss_o_toole_ii,O'Toole,John Albert O'Toole
+ff_gmt|uss_rall,Rall,Richard Redner Rall
+ff_gmt|uss_reybold,Goodall,Samuel Granston Goodall
+ff_gmt|uss_reybold,Reybold,John Keane Reybold
+ff_gmt|uss_sanders,Grindall,Richard Grindall
+ff_gmt|uss_sanders,Sanders,Eugene Thomas Sanders
+ff_gmt|uss_seid,Seid,Daniel Seid
+ff_gmt|uss_smartt,Smartt,Joseph Gillespie Smartt
+ff_gmt|uss_tisdale,Keats,Richard Goodwin Keats
+ff_gmt|uss_tisdale,Tisdale,Ryland Dillard Tisdale
+ff_gmt|uss_trumpeter,Kempthorne,John Kempthorne
+ff_gmt|uss_trumpeter,Trumpeter,George Nelson Trumpeter
+ff_gmt|uss_walter_s_brown,Walter S. Brown,Walter Scott Brown
+ff_gmt|uss_willard_keith,Willard Keith,Willard Woodward Keith Jr.
+ff_gmt|uss_william_c_lawe,William C. Lawe,William Clare Lawe
+ff_gmt|uss_william_c_miller,William C. Miller,William Cicero Miller
+ff_gmt|uss_wintle,Capel,Thomas Bladen Capel
+ff_gmt|uss_wintle,Wintle,Jack William Wintle
 ff_hvidbjornen|hdms_fylla,Fylla,
 ff_hvidbjornen|hdms_hvidbjornen,Hvidbjornen,
 ff_hvidbjornen|hdms_ingolf,Ingolf,
@@ -11490,6 +11578,10 @@ ff_magallanes|legazpi,Legazpi,
 ff_magallanes|magallanes,Magallanes,
 ff_magallanes|sarmiento_de_gamboa,Sarmiento de Gamboa,
 ff_magallanes|vicente_yanez_pinzon,Vicente Yanez Pinzon,
+ff_marocain_1943|hova,Hova,Hova
+ff_marocain_1943|marocain,Marocain,Moroccans
+ff_marocain_1943|somali,Arago,Jacques Etienne Victor Arago
+ff_marocain_1943|somali,Somali,Somalis
 ff_mikura|yashiro,Wei Xuefeng,
 ff_oslo|hnoms_bergen,Bergen,
 ff_oslo|hnoms_narvik,Narvik,
@@ -11579,7 +11671,7 @@ ff_type_81|hms_eskimo,Eskimo,
 ff_type_81|hms_gurkha,Gurkha,
 ff_type_81|hms_gurkha,Wilhelmus Zakarias Yohannes,
 ff_type_81|hms_mohawk,Mohawk,Mohawk
-ff_type_81|hms_nubian,Nubian,
+ff_type_81|hms_nubian,Nubian,Nubians
 ff_type_81|hms_tartar,Hasanuddin,
 ff_type_81|hms_tartar,Tartar,
 ff_type_81|hms_zulu,Martha Khristina Tiyahahu,
@@ -11735,11 +11827,11 @@ ffg_hydra|psara,Psara,
 ffg_hydra|salamis,Salamis,
 ffg_hydra|spetsai,Spetsai,
 ffg_incheon|roks_chungbuk,Chungbuk,
-ffg_incheon|roks_gangwon,Gangwon,
+ffg_incheon|roks_gangwon,Gangwon,"Gangwon, South Korea"
 ffg_incheon|roks_gwangju,Gwangju,
-ffg_incheon|roks_gyeonggi,Gyeonggi,
+ffg_incheon|roks_gyeonggi,Gyeonggi,"Gyeonggi, South Korea"
 ffg_incheon|roks_incheon,Incheon,
-ffg_incheon|roks_jeonbuk,Jeonbuk,
+ffg_incheon|roks_jeonbuk,Jeonbuk,"Jeonbuk, South Korea"
 ffg_ishikari|jds_ishikari,Ishikari,
 ffg_istanbul|tcg_istanbul,Istanbul,
 ffg_iver_huifeldt|hdms_iver_huitfeldt,Iver Huitfeldt,
@@ -11880,13 +11972,13 @@ ffg_oliver_hazard_perry|uss_rentz,Rentz,
 ffg_oliver_hazard_perry|uss_reuben_james,Reuben James,Reuben James
 ffg_oliver_hazard_perry|uss_robert_g_bradley,Robert G. Bradley,
 ffg_oliver_hazard_perry|uss_rodney_m_davis,Rodney M. Davis,
-ffg_oliver_hazard_perry|uss_samuel_b_roberts,Samuel B. Roberts,
+ffg_oliver_hazard_perry|uss_samuel_b_roberts,Samuel B. Roberts,Samuel Booker Roberts Jr.
 ffg_oliver_hazard_perry|uss_samuel_eliot_morison,Gokova,
 ffg_oliver_hazard_perry|uss_samuel_eliot_morison,Samuel Eliot Morison,
 ffg_oliver_hazard_perry|uss_sides,Sides,
 ffg_oliver_hazard_perry|uss_simpson,Simpson,
 ffg_oliver_hazard_perry|uss_stark,Stark,
-ffg_oliver_hazard_perry|uss_stephen_w_groves,Stephen W. Groves,
+ffg_oliver_hazard_perry|uss_stephen_w_groves,Stephen W. Groves,Stephen William Groves
 ffg_oliver_hazard_perry|uss_taylor,Ming Chuan,
 ffg_oliver_hazard_perry|uss_taylor,Taylor,
 ffg_oliver_hazard_perry|uss_thach,Thach,
@@ -12274,66 +12366,71 @@ fs_donghae|roks_anyang,Narino,
 fs_donghae|roks_donghae,Donghae,
 fs_donghae|roks_gangneung,Gangneung,
 fs_donghae|roks_suwon,Suwon,
-fs_eagle_1918|eagle_no1,Eagle No1,
-fs_eagle_1918|eagle_no10,Eagle No10,
-fs_eagle_1918|eagle_no11,Eagle No11,
-fs_eagle_1918|eagle_no12,Eagle No12,
-fs_eagle_1918|eagle_no13,Eagle No13,
-fs_eagle_1918|eagle_no14,Eagle No14,
-fs_eagle_1918|eagle_no15,Eagle No15,
-fs_eagle_1918|eagle_no16,Eagle No16,
-fs_eagle_1918|eagle_no17,Eagle No17,
-fs_eagle_1918|eagle_no18,Eagle No18,
-fs_eagle_1918|eagle_no19,Eagle No19,
-fs_eagle_1918|eagle_no2,Eagle No2,
-fs_eagle_1918|eagle_no20,Eagle No20,
-fs_eagle_1918|eagle_no21,Eagle No21,
-fs_eagle_1918|eagle_no22,Eagle No22,
-fs_eagle_1918|eagle_no23,Eagle No23,
-fs_eagle_1918|eagle_no24,Eagle No24,
-fs_eagle_1918|eagle_no25,Eagle No25,
-fs_eagle_1918|eagle_no26,Eagle No26,
-fs_eagle_1918|eagle_no27,Eagle No27,
-fs_eagle_1918|eagle_no28,Eagle No28,
-fs_eagle_1918|eagle_no29,Eagle No29,
-fs_eagle_1918|eagle_no3,Eagle No3,
-fs_eagle_1918|eagle_no30,Eagle No30,
-fs_eagle_1918|eagle_no31,Eagle No31,
-fs_eagle_1918|eagle_no32,Eagle No32,
-fs_eagle_1918|eagle_no33,Eagle No33,
-fs_eagle_1918|eagle_no34,Eagle No34,
-fs_eagle_1918|eagle_no35,Eagle No35,
-fs_eagle_1918|eagle_no36,Eagle No36,
-fs_eagle_1918|eagle_no37,Eagle No37,
-fs_eagle_1918|eagle_no38,Eagle No38,
-fs_eagle_1918|eagle_no39,Eagle No39,
-fs_eagle_1918|eagle_no4,Eagle No4,
-fs_eagle_1918|eagle_no40,Eagle No40,
-fs_eagle_1918|eagle_no41,Eagle No41,
-fs_eagle_1918|eagle_no42,Eagle No42,
-fs_eagle_1918|eagle_no43,Eagle No43,
-fs_eagle_1918|eagle_no44,Eagle No44,
-fs_eagle_1918|eagle_no45,Eagle No45,
-fs_eagle_1918|eagle_no46,Eagle No46,
-fs_eagle_1918|eagle_no47,Eagle No47,
-fs_eagle_1918|eagle_no48,Eagle No48,
-fs_eagle_1918|eagle_no49,Eagle No49,
-fs_eagle_1918|eagle_no5,Eagle No5,
-fs_eagle_1918|eagle_no50,Eagle No50,
-fs_eagle_1918|eagle_no51,Eagle No51,
-fs_eagle_1918|eagle_no52,Eagle No52,
-fs_eagle_1918|eagle_no53,Eagle No53,
-fs_eagle_1918|eagle_no54,Eagle No54,
-fs_eagle_1918|eagle_no55,Eagle No55,
-fs_eagle_1918|eagle_no56,Eagle No56,
-fs_eagle_1918|eagle_no57,Eagle No57,
-fs_eagle_1918|eagle_no58,Eagle No58,
-fs_eagle_1918|eagle_no59,Eagle No59,
-fs_eagle_1918|eagle_no6,Eagle No6,
-fs_eagle_1918|eagle_no60,Eagle No60,
-fs_eagle_1918|eagle_no7,Eagle No7,
-fs_eagle_1918|eagle_no8,Eagle No8,
-fs_eagle_1918|eagle_no9,Eagle No9,
+fs_eagle_1918|eagle_1,Eagle 1,Squence
+fs_eagle_1918|eagle_10,Eagle 10,Squence
+fs_eagle_1918|eagle_11,Eagle 11,Squence
+fs_eagle_1918|eagle_12,Eagle 12,Squence
+fs_eagle_1918|eagle_13,Eagle 13,Squence
+fs_eagle_1918|eagle_14,Eagle 14,Squence
+fs_eagle_1918|eagle_15,Eagle 15,Squence
+fs_eagle_1918|eagle_16,Eagle 16,Squence
+fs_eagle_1918|eagle_16,McGourty,John Farrell McGourty
+fs_eagle_1918|eagle_17,Eagle 17,Squence
+fs_eagle_1918|eagle_18,Eagle 18,Squence
+fs_eagle_1918|eagle_19,Eagle 19,Squence
+fs_eagle_1918|eagle_2,Eagle 2,Squence
+fs_eagle_1918|eagle_20,Eagle 20,Squence
+fs_eagle_1918|eagle_20,Scally,Archibald Howard Scally
+fs_eagle_1918|eagle_21,Bothwell,Roy A. Bothwell
+fs_eagle_1918|eagle_21,Eagle 21,Squence
+fs_eagle_1918|eagle_22,Eagle 22,Squence
+fs_eagle_1918|eagle_22,Earp,James Marsden Earp
+fs_eagle_1918|eagle_23,Eagle 23,Squence
+fs_eagle_1918|eagle_24,Eagle 24,Squence
+fs_eagle_1918|eagle_25,Eagle 25,Squence
+fs_eagle_1918|eagle_26,Eagle 26,Squence
+fs_eagle_1918|eagle_27,Eagle 27,Squence
+fs_eagle_1918|eagle_28,Eagle 28,Squence
+fs_eagle_1918|eagle_29,Eagle 29,Squence
+fs_eagle_1918|eagle_3,Eagle 3,Squence
+fs_eagle_1918|eagle_30,Carr,John Thomas Carr
+fs_eagle_1918|eagle_30,Eagle 30,Squence
+fs_eagle_1918|eagle_31,Eagle 31,Squence
+fs_eagle_1918|eagle_32,Eagle 32,Squence
+fs_eagle_1918|eagle_33,Eagle 33,Squence
+fs_eagle_1918|eagle_34,Eagle 34,Squence
+fs_eagle_1918|eagle_35,Eagle 35,Squence
+fs_eagle_1918|eagle_36,Eagle 36,Squence
+fs_eagle_1918|eagle_37,Eagle 37,Squence
+fs_eagle_1918|eagle_38,Eagle 38,Squence
+fs_eagle_1918|eagle_39,Eagle 39,Squence
+fs_eagle_1918|eagle_4,Eagle 4,Squence
+fs_eagle_1918|eagle_40,Eagle 40,Squence
+fs_eagle_1918|eagle_41,Eagle 41,Squence
+fs_eagle_1918|eagle_42,Eagle 42,Squence
+fs_eagle_1918|eagle_43,Eagle 43,Squence
+fs_eagle_1918|eagle_44,Eagle 44,Squence
+fs_eagle_1918|eagle_45,Eagle 45,Squence
+fs_eagle_1918|eagle_46,Eagle 46,Squence
+fs_eagle_1918|eagle_47,Eagle 47,Squence
+fs_eagle_1918|eagle_48,Eagle 48,Squence
+fs_eagle_1918|eagle_49,Eagle 49,Squence
+fs_eagle_1918|eagle_5,Eagle 5,Squence
+fs_eagle_1918|eagle_50,Eagle 50,Squence
+fs_eagle_1918|eagle_51,Eagle 51,Squence
+fs_eagle_1918|eagle_52,Eagle 52,Squence
+fs_eagle_1918|eagle_53,Eagle 53,Squence
+fs_eagle_1918|eagle_54,Eagle 54,Squence
+fs_eagle_1918|eagle_55,Eagle 55,Squence
+fs_eagle_1918|eagle_56,Eagle 56,Squence
+fs_eagle_1918|eagle_57,Eagle 57,Squence
+fs_eagle_1918|eagle_58,Eagle 58,Squence
+fs_eagle_1918|eagle_59,Eagle 59,Squence
+fs_eagle_1918|eagle_6,Eagle 6,Squence
+fs_eagle_1918|eagle_60,Eagle 60,Squence
+fs_eagle_1918|eagle_7,Eagle 7,Squence
+fs_eagle_1918|eagle_8,Eagle 8,Squence
+fs_eagle_1918|eagle_9,Eagle 9,Squence
 fs_flower|hmcs_agassiz,Agassiz,
 fs_flower|hmcs_alberni,Alberni,
 fs_flower|hmcs_algoma,Algoma,
@@ -12702,97 +12799,165 @@ fs_otago|hmnzs_otago,Otago,
 fs_otago|hmnzs_taranaki,Taranaki,
 fs_pattimura|kri_pattimura,Pattimura,
 fs_pattimura|kri_sultan_hasanudin,Sultan Hasanudin,
-fs_pce_1943|pce827,Kilbirnie,
-fs_pce_1943|pce827,PCE-827,
-fs_pce_1943|pce828,Kilbride,
-fs_pce_1943|pce828,PCE-828,
-fs_pce_1943|pce829,Kilchatten,
-fs_pce_1943|pce829,PCE-829,
-fs_pce_1943|pce830,Kilchrenan,
-fs_pce_1943|pce830,PCE-830,
-fs_pce_1943|pce831,Kildary,
-fs_pce_1943|pce831,PCE-831,
-fs_pce_1943|pce832,Kildwick,
-fs_pce_1943|pce832,PCE-832,
-fs_pce_1943|pce833,Kilham,
-fs_pce_1943|pce833,PCE-833,
-fs_pce_1943|pce834,Kilkenzie,
-fs_pce_1943|pce834,PCE-834,
-fs_pce_1943|pce835,Kilkhampton,
-fs_pce_1943|pce835,PCE-835,
-fs_pce_1943|pce836,Kilmalcolm,
-fs_pce_1943|pce836,PCE-836,
-fs_pce_1943|pce837,Kilmarnock,
-fs_pce_1943|pce837,PCE-837,
-fs_pce_1943|pce838,Kilmartin,
-fs_pce_1943|pce838,PCE-838,
-fs_pce_1943|pce839,Kilmelford,
-fs_pce_1943|pce839,PCE-839,
-fs_pce_1943|pce840,Kilmington,
-fs_pce_1943|pce840,PCE-840,
-fs_pce_1943|pce841,Kilmore,
-fs_pce_1943|pce841,PCE-841,
-fs_pce_1943|pce842,PCE-842,
-fs_pce_1943|pce843,PCE-843,
-fs_pce_1943|pce844,PCE-844,
-fs_pce_1943|pce845,PCE-845,
-fs_pce_1943|pce846,PCE-846,
-fs_pce_1943|pce847,PCE-847,
-fs_pce_1943|pce867,PCE-867,
-fs_pce_1943|pce868,PCE-868,
-fs_pce_1943|pce869,PCE-869,
-fs_pce_1943|pce870,PCE-870,
-fs_pce_1943|pce871,PCE-871,
-fs_pce_1943|pce872,PCE-872,
-fs_pce_1943|pce873,PCE-873,
-fs_pce_1943|pce873,PCE(C)-873,
-fs_pce_1943|pce874,PCE-874,
-fs_pce_1943|pce875,PCE-875,
-fs_pce_1943|pce876,PCE-876,
-fs_pce_1943|pce877,PCE-877,
-fs_pce_1943|pce877,PCE(C)-877,
-fs_pce_1943|pce878,Buttress,
-fs_pce_1943|pce878,PCE-878,
-fs_pce_1943|pce879,PCE-879,
-fs_pce_1943|pce880,PCE-880,
-fs_pce_1943|pce881,PCE-881,
-fs_pce_1943|pce882,PCE-882,
-fs_pce_1943|pce882,PCE(C)-882,
-fs_pce_1943|pce883,PCE-883,
-fs_pce_1943|pce884,PCE-884,
-fs_pce_1943|pce885,PCE-885,
-fs_pce_1943|pce886,PCE-886,
-fs_pce_1943|pce886,PCE(C)-886,
-fs_pce_1943|pce891,PCE-891,
-fs_pce_1943|pce892,PCE-892,
-fs_pce_1943|pce893,PCE-893,
-fs_pce_1943|pce894,PCE-894,
-fs_pce_1943|pce895,PCE-895,
-fs_pce_1943|pce896,PCE-896,
-fs_pce_1943|pce896,PCE(C)-896,
-fs_pce_1943|pce897,PCE-897,
-fs_pce_1943|pce898,PCE-898,
-fs_pce_1943|pce898,PCE(C)-898,
-fs_pce_1943|pce899,PCE-899,
-fs_pce_1943|pce900,PCE-900,
-fs_pce_1943|pce901,PCE-901,
-fs_pce_1943|pce902,PCE-902,
-fs_pce_1943|pce903,PCE-903,
-fs_pce_1943|pce904,PCE-904,
-fs_pcer_1944|pce(r)848,PCE(R)-848,
-fs_pcer_1944|pce(r)849,PCE(R)-849,
-fs_pcer_1944|pce(r)850,PCE(R)-850,
-fs_pcer_1944|pce(r)851,PCE(R)-851,
-fs_pcer_1944|pce(r)852,PCE(R)-852,
-fs_pcer_1944|pce(r)853,PCE(R)-853,
-fs_pcer_1944|pce(r)854,PCE(R)-854,
-fs_pcer_1944|pce(r)855,PCE(R)-855,
-fs_pcer_1944|pce(r)856,PCE-856,
-fs_pcer_1944|pce(r)856,PCE(R)-856,
-fs_pcer_1944|pce(r)857,PCE(R)-857,
-fs_pcer_1944|pce(r)858,PCE(R)-858,
-fs_pcer_1944|pce(r)859,PCE(R)-859,
-fs_pcer_1944|pce(r)860,PCE(R)-860,
+fs_pce_1942|pce827,Kilbirnie,"Kilbirnie, Scotland, UK"
+fs_pce_1942|pce827,PCE-827,Hull Number
+fs_pce_1942|pce828,Kilbride,"East Kilbride, Scotland, UK"
+fs_pce_1942|pce828,PCE-828,Hull Number
+fs_pce_1942|pce829,Kilchatten,"Kilchattan Bay, Scotland, UK"
+fs_pce_1942|pce829,PCE-829,Hull Number
+fs_pce_1942|pce830,Kilchrenan,"Kilchrenan, Scotland, UK"
+fs_pce_1942|pce830,PCE-830,Hull Number
+fs_pce_1942|pce831,Kildary,"Kildary, Scotland, UK"
+fs_pce_1942|pce831,PCE-831,Hull Number
+fs_pce_1942|pce832,Kildwick,"Kildwick, England, UK"
+fs_pce_1942|pce832,PCE-832,Hull Number
+fs_pce_1942|pce833,Kilham,"Kilham, England, UK"
+fs_pce_1942|pce833,PCE-833,Hull Number
+fs_pce_1942|pce834,Kilkenzie,"Kilkenzie, Scotland, UK"
+fs_pce_1942|pce834,PCE-834,Hull Number
+fs_pce_1942|pce835,Kilkhampton,"Kilkhampton, England, UK"
+fs_pce_1942|pce835,PCE-835,Hull Number
+fs_pce_1942|pce836,Kilmalcolm,"Kilmacolm, Scotland, UK"
+fs_pce_1942|pce836,PCE-836,Hull Number
+fs_pce_1942|pce837,Kilmarnock,"Kilmarnock, Scotland, UK"
+fs_pce_1942|pce837,PCE-837,Hull Number
+fs_pce_1942|pce838,Kilmartin,"Kilmartin, Scotland, UK"
+fs_pce_1942|pce838,PCE-838,Hull Number
+fs_pce_1942|pce839,Kilmelford,"Kilmelford, Scotland, UK"
+fs_pce_1942|pce839,PCE-839,Hull Number
+fs_pce_1942|pce840,Kilmington,"Kilmington, England, UK"
+fs_pce_1942|pce840,PCE-840,Hull Number
+fs_pce_1942|pce841,Kilmore,"Kilmore, North Ireland, UK"
+fs_pce_1942|pce841,PCE-841,Hull Number
+fs_pce_1942|pce842,Dangpo,"Battle of Dangpo, Imjin War"
+fs_pce_1942|pce842,Marfa,"Marfa, Texas, US"
+fs_pce_1942|pce842,PCE-842,Hull Number
+fs_pce_1942|pce843,PCE-843,Hull Number
+fs_pce_1942|pce843,Skowhegan,"Skowhegan, Maine, US"
+fs_pce_1942|pce844,PCE-844,Hull Number
+fs_pce_1942|pce845,PCE-845,Hull Number
+fs_pce_1942|pce845,Worland,"Worland, Wyoming, US"
+fs_pce_1942|pce846,Esmeraldes,"Esmeraldas, Ecuador"
+fs_pce_1942|pce846,Eunice,"Eunice, Louisiana, US"
+fs_pce_1942|pce846,PCE-846,Hull Number
+fs_pce_1942|pce847,David Porter,David Porter
+fs_pce_1942|pce847,PCE-847,Hull Number
+fs_pce_1942|pce867,PCE-867,Hull Number
+fs_pce_1942|pce867,Shan Hai,"Shanhaiguan, Hebei, China"
+fs_pce_1942|pce867,Yung Tai,"Yongtai, Fujian, China"
+fs_pce_1942|pce868,PCE-868,Hull Number
+fs_pce_1942|pce868,Virgilio Uribe,Jose Virgilio Uribe Robles
+fs_pce_1942|pce869,PCE-869,Hull Number
+fs_pce_1942|pce869,Wei Yuan,Lu Weiyuan
+fs_pce_1942|pce869,Yong Xing,"Woody Island, China"
+fs_pce_1942|pce870,Byeokpa,"Battle of Byeokpajin, Chongyu War"
+fs_pce_1942|pce870,Dania,"Dania Beach, Florida, US"
+fs_pce_1942|pce870,PCE-870,Hull Number
+fs_pce_1942|pce871,Blas Godinez,Blas Godínez Brito
+fs_pce_1942|pce871,PCE-871,Hull Number
+fs_pce_1942|pce872,Caribe,Caribbean Sea
+fs_pce_1942|pce872,PCE-872,Hull Number
+fs_pce_1942|pce873,Hansan,"Battle of Hansan Island, Imjin War"
+fs_pce_1942|pce873,PCE-873,Hull Number
+fs_pce_1942|pce873,PCE(C)-873,Hull Number
+fs_pce_1942|pce874,Manabi,"Manabi, Ecuador"
+fs_pce_1942|pce874,Pascagoula,"Pascagoula, Mississippi, US"
+fs_pce_1942|pce874,PCE-874,Hull Number
+fs_pce_1942|pce875,PCE-875,Hull Number
+fs_pce_1942|pce875,Tomas Marin,Tomás Francisco de Paula Marín Zabalza
+fs_pce_1942|pce876,Lodestone,Lodestone
+fs_pce_1942|pce876,PCE-876,Hull Number
+fs_pce_1942|pce876,YDG-8,Hull Number
+fs_pce_1942|pce877,Havre,"Havre, Montana, US"
+fs_pce_1942|pce877,PCE-877,Hull Number
+fs_pce_1942|pce877,PCE(C)-877,Hull Number
+fs_pce_1942|pce878,Buttress,Buttress
+fs_pce_1942|pce878,PCE-878,Hull Number
+fs_pce_1942|pce879,Magnet,Magnet
+fs_pce_1942|pce879,PCE-879,Hull Number
+fs_pce_1942|pce879,YDG-9,Hull Number
+fs_pce_1942|pce880,Ely,"Ely, Minnesota, US"
+fs_pce_1942|pce880,PCE-880,Hull Number
+fs_pce_1942|pce881,Cebu,"Cebu, Philippines"
+fs_pce_1942|pce881,PCE-881,Hull Number
+fs_pce_1942|pce882,Noryang,"Battle of Noryang, Chongyu War"
+fs_pce_1942|pce882,PCE-882,Hull Number
+fs_pce_1942|pce882,PCE(C)-882,Hull Number
+fs_pce_1942|pce883,Deperm,Deperm
+fs_pce_1942|pce883,PCE-883,Hull Number
+fs_pce_1942|pce883,YDG-10,Hull Number
+fs_pce_1942|pce884,Negros Occidental,"Negros Occidental, Philippines"
+fs_pce_1942|pce884,PCE-884,Hull Number
+fs_pce_1942|pce885,Leyte,"Leyte, Philippines"
+fs_pce_1942|pce885,PCE-885,Hull Number
+fs_pce_1942|pce886,Banning,"Banning, California, US"
+fs_pce_1942|pce886,PCE-886,Hull Number
+fs_pce_1942|pce886,PCE(C)-886,Hull Number
+fs_pce_1942|pce891,Pangasinan,"Pangasinan, Philippines"
+fs_pce_1942|pce891,PCE-891,Hull Number
+fs_pce_1942|pce891,PCE(C)-891,Hull Number
+fs_pce_1942|pce892,PCE-892,Hull Number
+fs_pce_1942|pce892,PCE(C)-892,Hull Number
+fs_pce_1942|pce892,Somerset,"Somerset, New Jersey, US"
+fs_pce_1942|pce892,Yulpo,"Battle of Yulpo, Imjin War"
+fs_pce_1942|pce893,PCE-893,Hull Number
+fs_pce_1942|pce893,Siboney,"Siboney, Cuba"
+fs_pce_1942|pce894,Farmington,"Farmington, New Mexico, US"
+fs_pce_1942|pce894,PCE-894,Hull Number
+fs_pce_1942|pce894,Yan Taing Aung,Conqueror of All Enemies
+fs_pce_1942|pce895,Dong Da II,"Battle of Ngọc Hồi-Đống Đa, Qing invasion of Đại Việt"
+fs_pce_1942|pce895,PCE-895,Hull Number
+fs_pce_1942|pce895,Sultan Kudarat,Muhammad Dipatuan Kudarat
+fs_pce_1942|pce896,Myeongnyang,"Battle of Myeongnyang, Chongyu War"
+fs_pce_1942|pce896,PCE-896,Hull Number
+fs_pce_1942|pce896,PCE(C)-896,Hull Number
+fs_pce_1942|pce897,Iloilo,"Iloilo, Philippines"
+fs_pce_1942|pce897,PCE-897,Hull Number
+fs_pce_1942|pce898,Okpo,"Battle of Okpo, Imjin War"
+fs_pce_1942|pce898,PCE-898,Hull Number
+fs_pce_1942|pce898,PCE(C)-898,Hull Number
+fs_pce_1942|pce899,Lamar,"Lamar, Texas, US"
+fs_pce_1942|pce899,PCE-899,Hull Number
+fs_pce_1942|pce900,Groton,"Groton, Connecticut, US"
+fs_pce_1942|pce900,PCE-900,Hull Number
+fs_pce_1942|pce901,Parris Island,"Marine Corps Recruit Depot Parris Island, South Carolina, US"
+fs_pce_1942|pce901,PCE-901,Hull Number
+fs_pce_1942|pce902,PCE-902,Hull Number
+fs_pce_1942|pce902,Portage,"Portage, Wisconsin, US"
+fs_pce_1942|pce903,Batesburg,"Batesburg-Leesville, South Carolina, US"
+fs_pce_1942|pce903,PCE-903,Hull Number
+fs_pce_1942|pce903,Sacheon,"Battle of Sacheon, Imjin War"
+fs_pce_1942|pce904,Gettysburg,"Gettysburg, Pennsylvania, US"
+fs_pce_1942|pce904,PCE-904,Hull Number
+fs_pce_1942|pce905,Execute,Execute
+fs_pce_1942|pce905,PCE-905,Hull Number
+fs_pcer_1943|pcer848,PCE(R)-848,Hull Number
+fs_pcer_1943|pcer849,PCE(R)-849,Hull Number
+fs_pcer_1943|pcer849,Somersworth,"Somersworth, New Hampshire, US"
+fs_pcer_1943|pcer850,Fairview,"Fairview, New Jersey, US"
+fs_pcer_1943|pcer850,PCE(R)-850,Hull Number
+fs_pcer_1943|pcer851,PCE(R)-851,Hull Number
+fs_pcer_1943|pcer851,Rockville,"Rockville, Maryland, US"
+fs_pcer_1943|pcer852,Brattleboro,"Brattleboro, Vermont, US"
+fs_pcer_1943|pcer852,Miguel Malvar,Miguel Malvar y Carpio
+fs_pcer_1943|pcer852,Ngoc Hoi,"Battle of Ngọc Hồi-Đống Đa, Qing invasion of Đại Việt"
+fs_pcer_1943|pcer852,PCE(R)-852,Hull Number
+fs_pcer_1943|pcer853,Amherst,"Amherst, Massachusetts, US"
+fs_pcer_1943|pcer853,Datu Marikudo,Marikudo
+fs_pcer_1943|pcer853,PCE(R)-853,Hull Number
+fs_pcer_1943|pcer853,Van Kiep II,"Battle of Vạn Kiếp, Second Mongol Invasion of Đại Việt"
+fs_pcer_1943|pcer854,PCE(R)-854,Hull Number
+fs_pcer_1943|pcer855,PCE(R)-855,Hull Number
+fs_pcer_1943|pcer855,Rexburg,"Rexburg, Idaho, US"
+fs_pcer_1943|pcer856,PCE(R)-856,Hull Number
+fs_pcer_1943|pcer856,Whitehall,"Whitehall, New York, US"
+fs_pcer_1943|pcer857,Marysville,"Marysville, California, US"
+fs_pcer_1943|pcer857,PCE(R)-857,Hull Number
+fs_pcer_1943|pcer858,Jackson,Andrew Jackson
+fs_pcer_1943|pcer858,PCE(R)-858,Hull Number
+fs_pcer_1943|pcer859,PCE(R)-859,Hull Number
+fs_pcer_1943|pcer860,Bedloe,"Liberty Island, New York, US"
+fs_pcer_1943|pcer860,PCE(R)-860,Hull Number
 fs_pietro_de_cristofaro|licio_visintini,Licio Visintini,
 fs_pietro_de_cristofaro|pietro_de_cristofaro,Pietro de Cristofaro,
 fs_pietro_de_cristofaro|salvatore_todaro,Salvatore Todaro,
@@ -22683,52 +22848,6 @@ pc_zenta|sms_aspern,Aspern,
 pc_zenta|sms_szigetvar,Szigetvar,
 pc_zenta|sms_zenta,Zenta,
 pch_high_point_1963|high_point,High Point,
-pf_affleck|hms_affleck,Affleck,
-pf_affleck|hms_aylmer,Aylmer,
-pf_affleck|hms_balfour,Balfour,
-pf_affleck|hms_bentinck,Bentinck,
-pf_affleck|hms_bentley,Bentley,
-pf_affleck|hms_bickerton,Bickerton,
-pf_affleck|hms_bligh,Bligh,
-pf_affleck|hms_braithwaite,Braithwaite,
-pf_affleck|hms_bullen,Bullen,
-pf_affleck|hms_byard,Byard,
-pf_affleck|hms_byron,Byron,
-pf_affleck|hms_calder,Calder,
-pf_affleck|hms_conn,Conn,
-pf_affleck|hms_cosby,Cosby,
-pf_affleck|hms_cotton,Cotton,
-pf_affleck|hms_cranstoun,Cranstoun,
-pf_affleck|hms_cubitt,Cubitt,
-pf_affleck|hms_curzon,Curzon,
-pf_affleck|hms_dakins,Dakins,
-pf_affleck|hms_deane,Deane,
-pf_affleck|hms_duckworth,Duckworth,
-pf_affleck|hms_duff,Duff,
-pf_affleck|hms_ekins,Ekins,
-pf_affleck|hms_essington,Essington,
-pf_affleck|hms_fitzroy,Fitzroy,
-pf_affleck|hms_halsted,Halsted,
-pf_affleck|hms_hargood,Hargood,
-pf_affleck|hms_holmes,Holmes,
-pf_affleck|hms_hotham,Hotham,
-pf_affleck|hms_narborough,Narborough,
-pf_affleck|hms_redmill,Redmill,
-pf_affleck|hms_retalick,Retalick,
-pf_affleck|hms_riou,Riou,
-pf_affleck|hms_rowley,Rowley,
-pf_affleck|hms_rupert,Rupert,
-pf_affleck|hms_rutherford,Rutherford,
-pf_affleck|hms_seymour,Seymour,
-pf_affleck|hms_spragge,Spragge,
-pf_affleck|hms_stayner,Stayner,
-pf_affleck|hms_stockham,Stockham,
-pf_affleck|hms_thornbrough,Thornbrough,
-pf_affleck|hms_torrington,Torrington,
-pf_affleck|hms_trollope,Trollope,
-pf_affleck|hms_tyler,Tyler,
-pf_affleck|hms_waldegrave,Waldegrave,
-pf_affleck|hms_whitaker,Whitaker,
 pf_anguilla|hms_anguilla,Anguilla,
 pf_anguilla|hms_antigua,Antigua,
 pf_anguilla|hms_ascension,Ascension,
@@ -22809,38 +22928,113 @@ pf_bay|hms_veryan_bay,Veryan Bay,
 pf_bay|hms_whitesand_bay,Whitesand Bay,
 pf_bay|hms_widemouth_bay,Widemouth Bay,
 pf_bay|hms_wigtown_bay,Wigtown Bay,
-pf_bayntun|hms_bayntun,Bayntun,
-pf_bayntun|hms_bazely,Bazely,
-pf_bayntun|hms_berry,Berry,
-pf_bayntun|hms_blackwood,Blackwood,
-pf_bayntun|hms_burges,Burges,
-pf_bayntun|hms_capel,Capel,
-pf_bayntun|hms_cockburn,Cockburn,
-pf_bayntun|hms_cooke,Cooke,
-pf_bayntun|hms_dacres,Dacres,
-pf_bayntun|hms_domett,Domett,
-pf_bayntun|hms_foley,Foley,
-pf_bayntun|hms_gardiner,Gardiner,
-pf_bayntun|hms_garlies,Garlies,
-pf_bayntun|hms_goodall,Goodall,
-pf_bayntun|hms_goodson,Goodson,
-pf_bayntun|hms_gore,Gore,
-pf_bayntun|hms_gould,Gould,
-pf_bayntun|hms_grindall,Grindall,
-pf_bayntun|hms_hoste,Hoste,
-pf_bayntun|hms_inglis,Inglis,
-pf_bayntun|hms_inman,Inman,
-pf_bayntun|hms_keats,Keats,
-pf_bayntun|hms_kempthorne,Kempthorne,
-pf_bayntun|hms_kingsmill,Kingsmill,
-pf_bayntun|hms_lawford,Lawford,
-pf_bayntun|hms_lawson,Lawson,
-pf_bayntun|hms_loring,Loring,
-pf_bayntun|hms_louis,Louis,
-pf_bayntun|hms_manners,Manners,
-pf_bayntun|hms_moorsom,Moorsom,
-pf_bayntun|hms_mounsey,Mounsey,
-pf_bayntun|hms_pasley,Pasley,
+pf_bayntun|hms_bayntun,Bayntun,Henry William Bayntun
+pf_bayntun|hms_bazely,Bazely,John Bazely
+pf_bayntun|hms_bde_10,BDE-10,Hull Number
+pf_bayntun|hms_bde_10,Bebas,Gus Bebas
+pf_bayntun|hms_bde_11,BDE-11,Hull Number
+pf_bayntun|hms_bde_11,Crouter,Mark Hanna Crouter
+pf_bayntun|hms_bde_23,BDE-23,Hull Number
+pf_bayntun|hms_bde_23,Charles R. Greer,Charles Rogers Greer
+pf_bayntun|hms_bde_24,BDE-24,Hull Number
+pf_bayntun|hms_bde_24,Whitman,Robert Scott Whitman
+pf_bayntun|hms_bde_25,BDE-25,Hull Number
+pf_bayntun|hms_bde_25,Wintle,Jack William Wintle
+pf_bayntun|hms_bde_26,BDE-26,Hull Number
+pf_bayntun|hms_bde_26,Dempsey,Richard John Dempsey
+pf_bayntun|hms_bde_27,BDE-27,Hull Number
+pf_bayntun|hms_bde_27,Duffy,Charles John Duffy
+pf_bayntun|hms_bde_28,BDE-28,Hull Number
+pf_bayntun|hms_bde_28,Eisner,Jacques Rodney Eisner
+pf_bayntun|hms_bde_28,Emery,Jack Mandeville Emery
+pf_bayntun|hms_bde_29,BDE-29,Hull Number
+pf_bayntun|hms_bde_29,Stadtfeld,Sanford Stadtfeld
+pf_bayntun|hms_bde_30,BDE-30,Hull Number
+pf_bayntun|hms_bde_30,Martin,Luther Charles Martin
+pf_bayntun|hms_bde_31,BDE-31,Hull Number
+pf_bayntun|hms_bde_31,Gillette,Douglas Wiley Gillette
+pf_bayntun|hms_bde_31,Sederstrom,Delmore Sederstrom
+pf_bayntun|hms_bde_32,BDE-32,Hull Number
+pf_bayntun|hms_bde_32,Fleming,Richard Eugene Fleming
+pf_bayntun|hms_bde_33,BDE-33,Hull Number
+pf_bayntun|hms_bde_33,Tisdale,Ryland Dillard Tisdale
+pf_bayntun|hms_bde_34,BDE-34,Hull Number
+pf_bayntun|hms_bde_34,Eisele,George Raymond Eisele
+pf_bayntun|hms_bde_36,BDE-36,Hull Number
+pf_bayntun|hms_bde_36,Manlove,Arthur Cleon Manlove
+pf_bayntun|hms_bde_37,BDE-37,Hull Number
+pf_bayntun|hms_bde_37,Greiner,Kenneth Frederick Albert Greiner
+pf_bayntun|hms_bde_38,BDE-38,Hull Number
+pf_bayntun|hms_bde_38,Wyman,Eldon Paul Wyman
+pf_bayntun|hms_bde_39,BDE-39,Hull Number
+pf_bayntun|hms_bde_39,Lovering,William Bacon Lovering
+pf_bayntun|hms_bde_40,BDE-40,Hull Number
+pf_bayntun|hms_bde_40,Sanders,Eugene Thomas Sanders
+pf_bayntun|hms_bde_41,BDE-41,Hull Number
+pf_bayntun|hms_bde_41,Brackett,Bruce Godfrey Brackett
+pf_bayntun|hms_bde_42,BDE-42,Hull Number
+pf_bayntun|hms_bde_42,Reynolds,Dudley Louis Reynolds
+pf_bayntun|hms_bde_43,BDE-43,Hull Number
+pf_bayntun|hms_bde_43,Mitchell,Albert Edward Mitchell
+pf_bayntun|hms_bde_44,BDE-44,Hull Number
+pf_bayntun|hms_bde_44,Donaldson,Trose Emmett Donaldson
+pf_bayntun|hms_bde_47,BDE-47,Hull Number
+pf_bayntun|hms_bde_47,Decker,Ernest Elden Decker
+pf_bayntun|hms_bde_47,Tai Ping,Peaceful
+pf_bayntun|hms_bde_48,BDE-48,Hull Number
+pf_bayntun|hms_bde_48,Dobler,Joseph John Julius Dobler
+pf_bayntun|hms_bde_49,BDE-49,Hull Number
+pf_bayntun|hms_bde_49,Doneff,John Lincoln Doneff
+pf_bayntun|hms_bde_5,BDE-5,Hull Number
+pf_bayntun|hms_bde_5,Evarts,Milo Evarts
+pf_bayntun|hms_bde_6,BDE-6,Hull Number
+pf_bayntun|hms_bde_6,Tai Kang,"Taikang, Henan, China"
+pf_bayntun|hms_bde_6,Wyffels,Lawrence Edward Wyffels
+pf_bayntun|hms_bde_7,BDE-7,Hull Number
+pf_bayntun|hms_bde_7,Griswold,Don T. Griswold
+pf_bayntun|hms_bde_8,BDE-8,Hull Number
+pf_bayntun|hms_bde_8,Steele,John Steele
+pf_bayntun|hms_bde_9,BDE-9,Hull Number
+pf_bayntun|hms_bde_9,Carlson,Daniel William Carlson
+pf_bayntun|hms_bentinck,Bentinck,William Bentinck
+pf_bayntun|hms_bentinck,Brennan,John Joseph Brennan
+pf_bayntun|hms_berry,Berry,"Edward Berry, 1st Baronet"
+pf_bayntun|hms_berry,Doherty,John Joseph Doherty
+pf_bayntun|hms_berry_ii,Berry,"Edward Berry, 1st Baronet"
+pf_bayntun|hms_blackwood,Austin,John Arnold Austin
+pf_bayntun|hms_blackwood,Blackwood,"Henry Blackwood, 1st Baronet"
+pf_bayntun|hms_blackwood_ii,Blackwood,"Henry Blackwood, 1st Baronet"
+pf_bayntun|hms_burges,Burges,Richard Rundle Burges
+pf_bayntun|hms_burges,Edgar G. Chase,Edgar Griffith Chase
+pf_bayntun|hms_burges_ii,Burges,Richard Rundle Burges
+pf_bayntun|hms_byard,Byard,Thomas Byard
+pf_bayntun|hms_byard,Edward C. Daly,Edward Carlyle Daly
+pf_bayntun|hms_calder,Calder,"Robert Calder, 1st Baronet"
+pf_bayntun|hms_calder,Gilmore,Walter William Gilmore
+pf_bayntun|hms_capel,Andres,Eric Theodore Andres
+pf_bayntun|hms_capel,Capel,Thomas Bladen Capel
+pf_bayntun|hms_cockburn,Cockburn,"George Cockburn, 10th Baronet"
+pf_bayntun|hms_cockburn,Drury,Thomas Drury
+pf_bayntun|hms_drury,Drury,Thomas Drury
+pf_bayntun|hms_drury,Engstrom,Warren Leonard Engstrom
+pf_bayntun|hms_duckworth,Burden R. Hastings,Burden Robert Hastings
+pf_bayntun|hms_duckworth,Duckworth,"John Thomas Duckworth, 1st Baronet"
+pf_bayntun|hms_duff,Duff,George Duff
+pf_bayntun|hms_duff,Le Hardy,Louis Marcel LeHardy
+pf_bayntun|hms_essington,Essington,William Essington
+pf_bayntun|hms_essington,Harold C. Thomas,Harold Chester Thomas
+pf_bayntun|hms_foley,Foley,Thomas Foley
+pf_bayntun|hms_foley,Wileman,William Wolfe Wileman
+pf_bayntun|hms_inglis,Inglis,Charles Inglis
+pf_bayntun|hms_inman,Inman,Henry Inman
+pf_bayntun|hms_kingsmill,Kingsmill,"Robert Brice Kingsmill, 1st Baronet"
+pf_bayntun|hms_lawford,Lawford,John Lawford
+pf_bayntun|hms_lawson,Lawson,John Lawson
+pf_bayntun|hms_loring,Loring,John Wentworth Loring
+pf_bayntun|hms_louis,Louis,"Thomas Louis, 1st Baronet"
+pf_bayntun|hms_manners,Manners,Lord Robert Manners
+pf_bayntun|hms_moorsom,Moorsom,Robert Moorsom
+pf_bayntun|hms_mounsey,Mounsey,William Mounsey
 pf_birkenhead|hms_birkenhead,Birkenhead,
 pf_centaur|hms_centaur,Centaur,Centaur
 pf_centaur|hms_dragon,Dragon,Dragon
@@ -22902,55 +23096,6 @@ pf_hsin_chiang|rocs_feng_chiang,Feng Chiang,
 pf_hsin_chiang|rocs_hsin_chiang,Hsin Chiang,
 pf_hsin_chiang|rocs_tsi_chiang,Tsi Chiang,
 pf_johan_maurits_van_nassau|hnlms_johan_maurits_van_nassau,Johan Maurits van Nassau,
-pf_key_west|uss_alexandria,Alexandria,
-pf_key_west|uss_brunswick,Brunswick,
-pf_key_west|uss_davenport,Davenport,
-pf_key_west|uss_dearborn,Dearborn,
-pf_key_west|uss_el_paso,El Paso,
-pf_key_west|uss_emporia,Emporia,
-pf_key_west|uss_eugene,Eugene,
-pf_key_west|uss_forsyth,Forsyth,
-pf_key_west|uss_grand_rapids,Grand Rapids,
-pf_key_west|uss_greensboro,Greensboro,
-pf_key_west|uss_groton,Almirante Padilla,
-pf_key_west|uss_groton,Groton,
-pf_key_west|uss_gulfport,Gulfport,
-pf_key_west|uss_hallowell,Hallowell,
-pf_key_west|uss_halstead,Halstead,
-pf_key_west|uss_hammond,Hammond,
-pf_key_west|uss_hannam,Hannam,
-pf_key_west|uss_hargood,Hargood,
-pf_key_west|uss_harland,Harland,
-pf_key_west|uss_harman,Harman,
-pf_key_west|uss_harvey,Harvey,
-pf_key_west|uss_hingham,Hingham,
-pf_key_west|uss_holmes,Holmes,
-pf_key_west|uss_hornby,Hornby,
-pf_key_west|uss_hoste,Hoste,
-pf_key_west|uss_hotham,Hotham,
-pf_key_west|uss_howett,Howett,
-pf_key_west|uss_key_west,Key West,
-pf_key_west|uss_lorain,Lorain,
-pf_key_west|uss_milledgeville,Milledgeville,
-pf_key_west|uss_muskegon,Muskegon,
-pf_key_west|uss_new_bedford,New Bedford,
-pf_key_west|uss_orlando,Orlando,
-pf_key_west|uss_pasley,Pasley,
-pf_key_west|uss_patton,Patton,
-pf_key_west|uss_peard,Peard,
-pf_key_west|uss_peoria,Peoria,
-pf_key_west|uss_peyton,Peyton,
-pf_key_west|uss_phillimore,Phillimore,
-pf_key_west|uss_pilford,Pilford,
-pf_key_west|uss_popham,Popham,
-pf_key_west|uss_prowse,Prowse,
-pf_key_west|uss_racine,Racine,
-pf_key_west|uss_reading,Heroina,
-pf_key_west|uss_reading,Reading,
-pf_key_west|uss_shreveport,Shreveport,
-pf_key_west|uss_woonsocket,Galvez,
-pf_key_west|uss_woonsocket,Teniente Galvez,
-pf_key_west|uss_woonsocket,Woonsocket,
 pf_king|ara_king,King,
 pf_king|ara_murature,Murature,
 pf_leopard|hms_leopard,Leopard,Leopard
@@ -23170,6 +23315,7 @@ pf_sidon|hms_sidon,Sidon,
 pf_tacoma|uss_abilene,Abilene,
 pf_tacoma|uss_albuquerque,Albuquerque,
 pf_tacoma|uss_albuquerque,EK-14,
+pf_tacoma|uss_alexandria,Alexandria,
 pf_tacoma|uss_allentown,Allentown,
 pf_tacoma|uss_allentown,EK-9,
 pf_tacoma|uss_annapolis,Annapolis,"Annapolis, Maryland, US"
@@ -23184,6 +23330,7 @@ pf_tacoma|uss_bisbee,Almirante Tono,
 pf_tacoma|uss_bisbee,Bisbee,
 pf_tacoma|uss_bisbee,EK-17,
 pf_tacoma|uss_brownsville,Brownsville,
+pf_tacoma|uss_brunswick,Brunswick,
 pf_tacoma|uss_burlington,Almirante Brion,
 pf_tacoma|uss_burlington,Burlington,
 pf_tacoma|uss_burlington,EK-21,
@@ -23197,10 +23344,16 @@ pf_tacoma|uss_coronado,Coronado,
 pf_tacoma|uss_coronado,EK-8,
 pf_tacoma|uss_corpus_christi,Corpus Christi,"Corpus Christi, Texas, US"
 pf_tacoma|uss_covington,Covington,
+pf_tacoma|uss_davenport,Davenport,
+pf_tacoma|uss_dearborn,Dearborn,
+pf_tacoma|uss_el_paso,El Paso,
+pf_tacoma|uss_emporia,Emporia,
+pf_tacoma|uss_eugene,Eugene,
 pf_tacoma|uss_evansville,EK-30,
 pf_tacoma|uss_evansville,Evansville,
 pf_tacoma|uss_everett,EK-15,
 pf_tacoma|uss_everett,Everett,
+pf_tacoma|uss_forsyth,Forsyth,
 pf_tacoma|uss_gallup,EK-22,
 pf_tacoma|uss_gallup,Gallup,
 pf_tacoma|uss_gladwyne,Gladwyne,
@@ -23210,32 +23363,69 @@ pf_tacoma|uss_gloucester,EK-26,
 pf_tacoma|uss_gloucester,Gloucester,
 pf_tacoma|uss_grand_forks,Grand Forks,
 pf_tacoma|uss_grand_island,Grand Island,
+pf_tacoma|uss_grand_rapids,Grand Rapids,
+pf_tacoma|uss_greensboro,Greensboro,
+pf_tacoma|uss_groton,Almirante Padilla,
+pf_tacoma|uss_groton,Groton,
+pf_tacoma|uss_gulfport,Gulfport,
+pf_tacoma|uss_hallowell,Hallowell,
+pf_tacoma|uss_halstead,Halstead,
+pf_tacoma|uss_hammond,Hammond,
+pf_tacoma|uss_hannam,Hannam,
+pf_tacoma|uss_hargood,Hargood,
+pf_tacoma|uss_harland,Harland,
+pf_tacoma|uss_harman,Harman,
+pf_tacoma|uss_harvey,Harvey,
+pf_tacoma|uss_hingham,Hingham,
+pf_tacoma|uss_holmes,Holmes,
 pf_tacoma|uss_hoquiam,EK-13,
 pf_tacoma|uss_hoquiam,Hoquiam,
 pf_tacoma|uss_hoquiam,Nagdonggang,
+pf_tacoma|uss_hornby,Hornby,
+pf_tacoma|uss_hoste,Hoste,
+pf_tacoma|uss_hotham,Hotham,
+pf_tacoma|uss_howett,Howett,
 pf_tacoma|uss_huron,Huron,
 pf_tacoma|uss_hutchinson,Hutchinson,
+pf_tacoma|uss_key_west,Key West,
 pf_tacoma|uss_knoxville,Knoxville,
 pf_tacoma|uss_long_beach,EK-2,
 pf_tacoma|uss_long_beach,Long Beach,
+pf_tacoma|uss_lorain,Lorain,
 pf_tacoma|uss_machias,EK-4,
 pf_tacoma|uss_machias,Machias,
 pf_tacoma|uss_manitowoc,Manitowoc,
+pf_tacoma|uss_milledgeville,Milledgeville,
 pf_tacoma|uss_moberly,Moberly,
+pf_tacoma|uss_muskegon,Muskegon,
 pf_tacoma|uss_muskogee,Dumangang,
 pf_tacoma|uss_muskogee,EK-19,
 pf_tacoma|uss_muskogee,Muskogee,
+pf_tacoma|uss_new_bedford,New Bedford,
 pf_tacoma|uss_newport,EK-28,
 pf_tacoma|uss_newport,Newport,
 pf_tacoma|uss_ogden,EK-10,
 pf_tacoma|uss_ogden,Ogden,
 pf_tacoma|uss_orange,Orange,
+pf_tacoma|uss_orlando,Orlando,
 pf_tacoma|uss_pasco,EK-12,
 pf_tacoma|uss_pasco,Pasco,
+pf_tacoma|uss_pasley,Pasley,
+pf_tacoma|uss_patton,Patton,
+pf_tacoma|uss_peard,Peard,
+pf_tacoma|uss_peoria,Peoria,
+pf_tacoma|uss_peyton,Peyton,
+pf_tacoma|uss_phillimore,Phillimore,
+pf_tacoma|uss_pilford,Pilford,
 pf_tacoma|uss_pocatello,Pocatello,
+pf_tacoma|uss_popham,Popham,
 pf_tacoma|uss_poughkeepsie,EK-27,
 pf_tacoma|uss_poughkeepsie,Poughkeepsie,
+pf_tacoma|uss_prowse,Prowse,
 pf_tacoma|uss_pueblo,Pueblo,
+pf_tacoma|uss_racine,Racine,
+pf_tacoma|uss_reading,Heroina,
+pf_tacoma|uss_reading,Reading,
 pf_tacoma|uss_rockford,Amnokgang,
 pf_tacoma|uss_rockford,EK-18,
 pf_tacoma|uss_rockford,Rockford,
@@ -23248,12 +23438,16 @@ pf_tacoma|uss_sausalito,Imjingang,
 pf_tacoma|uss_sausalito,Sausalito,
 pf_tacoma|uss_sheboygan,Lieutenant ter zee Victor Billet,
 pf_tacoma|uss_sheboygan,Sheboygan,
+pf_tacoma|uss_shreveport,Shreveport,
 pf_tacoma|uss_tacoma,Daedonggang,
 pf_tacoma|uss_tacoma,EK-11,
 pf_tacoma|uss_tacoma,Tacoma,
 pf_tacoma|uss_uniontown,Sarandi,
 pf_tacoma|uss_uniontown,Uniontown,
 pf_tacoma|uss_van_buren,Van Buren,
+pf_tacoma|uss_woonsocket,Galvez,
+pf_tacoma|uss_woonsocket,Teniente Galvez,
+pf_tacoma|uss_woonsocket,Woonsocket,
 pf_tan_chiang|rocs_chan_chiang,Chan Chiang,
 pf_tan_chiang|rocs_chu_chiang,Chu Chiang,
 pf_tan_chiang|rocs_hsian_chiang,Hsian Chiang,
@@ -30642,15 +30836,15 @@ ss_orion|orion,Orion,Orion
 ss_orlan|burevestnik,Burevestnik,
 ss_orlan|lebed_,Lebed',
 ss_orlan|orlan,Orlan,
-ss_orlan|orlan,US3,
+ss_orlan|orlan,US3,Hull Number
 ss_orlan|pelikan,Pelikan,
 ss_oruc_reis|tcg_burak_reis,Burak Reis,
-ss_oruc_reis|tcg_burak_reis,P614,
+ss_oruc_reis|tcg_burak_reis,P614,Hull Number
 ss_oruc_reis|tcg_murat_reis,Murat Reis,
-ss_oruc_reis|tcg_murat_reis,P612,
+ss_oruc_reis|tcg_murat_reis,P612,Hull Number
 ss_oruc_reis|tcg_oruc_reis,Oruc Reis,
-ss_oruc_reis|tcg_oruc_reis,P611,
-ss_oruc_reis|tcg_uluc_ali_reis,P615,
+ss_oruc_reis|tcg_oruc_reis,P611,Hull Number
+ss_oruc_reis|tcg_uluc_ali_reis,P615,Hull Number
 ss_oruc_reis|tcg_uluc_ali_reis,Uluc Ali Reis,
 ss_oryu|oryu,Oryu,
 ss_oryu|toryu,Toryu,
@@ -30665,35 +30859,37 @@ ss_osyotr|osyotr,Osyotr,
 ss_osyotr|paltus,Paltus,
 ss_osyotr|plotva,Plotva,
 ss_osyotr|sig,Sig,
-ss_otsu_gata_b1|i15,I15,
-ss_otsu_gata_b1|i17,I17,
-ss_otsu_gata_b1|i19,I19,
-ss_otsu_gata_b1|i21,I21,
-ss_otsu_gata_b1|i23,I23,
-ss_otsu_gata_b1|i25,I25,
-ss_otsu_gata_b1|i26,I26,
-ss_otsu_gata_b1|i27,I27,
-ss_otsu_gata_b1|i28,I28,
-ss_otsu_gata_b1|i29,I29,
-ss_otsu_gata_b1|i30,I30,
-ss_otsu_gata_b1|i31,I31,
-ss_otsu_gata_b1|i32,I32,
-ss_otsu_gata_b1|i33,I33,
-ss_otsu_gata_b1|i34,I34,
-ss_otsu_gata_b1|i35,I35,
-ss_otsu_gata_b1|i36,I36,
-ss_otsu_gata_b1|i37,I37,
-ss_otsu_gata_b1|i38,I38,
-ss_otsu_gata_b1|i39,I39,
-ss_otsu_gata_b2|i40,I40,
-ss_otsu_gata_b2|i41,I41,
-ss_otsu_gata_b2|i42,I42,
-ss_otsu_gata_b2|i43,I43,
-ss_otsu_gata_b2|i44,I44,
-ss_otsu_gata_b2|i45,I45,
-ss_otsu_gata_b3|i54,I54,
-ss_otsu_gata_b3|i56,I56,
-ss_otsu_gata_b3|i58,I58,
+ss_otsu_gata_b1|i15,I15,Hull Number
+ss_otsu_gata_b1|i17,I17,Hull Number
+ss_otsu_gata_b1|i19,I19,Hull Number
+ss_otsu_gata_b1|i21,I21,Hull Number
+ss_otsu_gata_b1|i23,I23,Hull Number
+ss_otsu_gata_b1|i25,I25,Hull Number
+ss_otsu_gata_b1|i26,I26,Hull Number
+ss_otsu_gata_b1|i26,I27,Hull Number
+ss_otsu_gata_b1|i27,I26,Hull Number
+ss_otsu_gata_b1|i27,I27,Hull Number
+ss_otsu_gata_b1|i28,I28,Hull Number
+ss_otsu_gata_b1|i29,I29,Hull Number
+ss_otsu_gata_b1|i30,I30,Hull Number
+ss_otsu_gata_b1|i31,I31,Hull Number
+ss_otsu_gata_b1|i32,I32,Hull Number
+ss_otsu_gata_b1|i33,I33,Hull Number
+ss_otsu_gata_b1|i34,I34,Hull Number
+ss_otsu_gata_b1|i35,I35,Hull Number
+ss_otsu_gata_b1|i36,I36,Hull Number
+ss_otsu_gata_b1|i37,I37,Hull Number
+ss_otsu_gata_b1|i38,I38,Hull Number
+ss_otsu_gata_b1|i39,I39,Hull Number
+ss_otsu_gata_b2|i40,I40,Hull Number
+ss_otsu_gata_b2|i41,I41,Hull Number
+ss_otsu_gata_b2|i42,I42,Hull Number
+ss_otsu_gata_b2|i43,I43,Hull Number
+ss_otsu_gata_b2|i44,I44,Hull Number
+ss_otsu_gata_b2|i45,I45,Hull Number
+ss_otsu_gata_b3|i54,I54,Hull Number
+ss_otsu_gata_b3|i56,I56,Hull Number
+ss_otsu_gata_b3|i58,I58,Hull Number
 ss_oxley_1967|hmas_onslow,Onslow,
 ss_oxley_1967|hmas_orion,Orion,Orion
 ss_oxley_1967|hmas_otama,Otama,
@@ -37185,9 +37381,12 @@ tb_averne_1894|dauphin,Dauphin,
 tb_avvoltoio_1881|avvoltoio,Avvoltoio,
 tb_azor_1887|azor,Azor,
 tb_azor_1887|halcon,Halcon,
-tb_bagley_1901|bagley,Bagley,
-tb_bagley_1901|barney,Barney,
-tb_bagley_1901|biddle,Biddle,
+tb_bagley_1900|bagley,Bagley,Worth Bagley
+tb_bagley_1900|bagley,Coast Torpedo Boat No. 10,Hull Number
+tb_bagley_1900|barney,Barney,Joshua Barney
+tb_bagley_1900|barney,Coast Torpedo Boat No. 11,Hull Number
+tb_bagley_1900|biddle,Biddle,Nicholas Biddle
+tb_bagley_1900|biddle,Coast Torpedo Boat No. 12,Hull Number
 tb_balny_1886|balny,Balny,
 tb_balny_1886|bouet_willaumez,Bouet Willaumez,
 tb_balny_1886|capitaine_cuny,Capitaine Cuny,
@@ -37212,8 +37411,10 @@ tb_biorke_1891|biorke,Biorke,
 tb_biorke_1891|gapsal,Gapsal',
 tb_biorke_1891|moonzund,Moonzund,
 tb_biorke_1891|rochensalm,Rochensalm,
-tb_blakely_1902|blakely,Blakely,
-tb_blakely_1902|de_long,De Long,
+tb_blakely_1899|blakely,Blakely,Johnston Blakeley
+tb_blakely_1899|blakely,Coast Torpedo Boat No. 13,Hull Number
+tb_blakely_1899|de_long,Coast Torpedo Boat No. 14,Hull Number
+tb_blakely_1899|de_long,De Long,George Washington De Long
 tb_borgo_1891|borgo,Borgo,
 tb_borgo_1891|ekenes,Ekenes,
 tb_bouchard_1890|bathurst,Bathurst,
@@ -37321,18 +37522,19 @@ tb_criket_1906|sandfly,Sandfly,Sandfly
 tb_criket_1906|sandfly,TB4,Hull Number
 tb_criket_1906|spider,Spider,Spider
 tb_criket_1906|spider,TB5,Hull Number
-tb_cushing_1888|cushing,Cushing,
+tb_cushing_1888|cushing,Cushing,William B. Cushing
 tb_cyclone_1899|cyclone,Cyclone,
 tb_dago_1892|dago,Dago,
 tb_dago_1892|kotka,Kotka,
 tb_dago_1892|kronshlot,Kronshlot,
 tb_dago_1892|seskar,Seskar,
-tb_dahlgren_1900|craven,Craven,
-tb_dahlgren_1900|dahlgren,Dahlgren,
+tb_dahlgren_1896|craven,Craven,Tunis Craven
+tb_dahlgren_1896|dahlgren,Coast Torpedo Boat No. 4,Hull Number
+tb_dahlgren_1896|dahlgren,Dahlgren,John A. Dahlgren
 tb_dampchalup_1878|nr_10,Nr.10,
 tb_dampchalup_1878|nr_11,Nr.11,
-tb_davis_1899|davis,Davis,
-tb_davis_1899|fox,Fox,Fox
+tb_davis_1897|davis,Davis,Charles Henry Davis
+tb_davis_1897|fox,Fox,Gustavus Fox
 tb_delfinen_1883|delfinen,Delfinen,
 tb_demirhisar_1907|demirhisar,Demirhisar,
 tb_demirhisar_1907|hamidabad,Hamidabad,
@@ -37358,7 +37560,7 @@ tb_druzki_1908|smeli,Smeli,
 tb_druzki_1908|strogi,Strogi,
 tb_ejder_1893|ejder,Ejder,
 tb_ejercito_1888|ejercito,Ejercito,
-tb_ericsson_1892|ericsson,Ericsson,
+tb_ericsson_1892|ericsson,Ericsson,John Ericsson
 tb_eutrepe_1883|calliope,Calliope,Calliope
 tb_eutrepe_1883|erato,Erato,
 tb_eutrepe_1883|euterpe,Euterpe,
@@ -37415,9 +37617,11 @@ tb_ferre_1880|ferre,Ferre,
 tb_filibustier_1895|aquilon,Aquilon,
 tb_filibustier_1895|ariel,Ariel,Ariel
 tb_filibustier_1895|filbustier,Filibustier,
-tb_foote_1897|foote,Foote,
-tb_foote_1897|rodgers,Rodgers,
-tb_foote_1897|winslow,Winslow,
+tb_foote_1896|foote,Coast Torpedo Boat No. 1,Hull Number
+tb_foote_1896|foote,Foote,Andrew Hull Foote
+tb_foote_1896|rodgers,Coast Torpedo Boat No. 2,Hull Number
+tb_foote_1896|rodgers,Rodgers,John Rodgers
+tb_foote_1896|winslow,Winslow,John Ancrum Winslow
 tb_forban_1896|forban,Forban,
 tb_fresia_1881|fresia,Fresia,
 tb_fresia_1881|lauca,Lauca,
@@ -37618,8 +37822,8 @@ tb_m_group_1915|98m,98M,
 tb_m_group_1915|98m,Kyzikos,
 tb_m_group_1915|99m,99M,
 tb_m_group_1915|99m,Kios,
-tb_mackenzie_1898|mackenzie,MacKenzie,
-tb_mackenzie_1898|mckee,McKee,
+tb_mackenzie_1897|mackenzie,MacKenzie,Alexander Slidell MacKenzie
+tb_mackenzie_1897|mckee,McKee,Hugh Wilson McKee
 tb_mangini_1897|mangini,Mangini,
 tb_mech_1878|bomba,Bomba,
 tb_mech_1878|bulava,Bulava,
@@ -37642,7 +37846,8 @@ tb_mistral_1900|simoun,Simoun,
 tb_mistral_1900|siroco,Siroco,
 tb_mistral_1900|trombe,Trombe,
 tb_mistral_1900|typhone,Typhone,
-tb_morris_1898|morris,Morris,
+tb_morris_1897|morris,Coast Torpedo Boat No. 6,Hull Number
+tb_morris_1897|morris,Morris,Charles Morris
 tb_mousquetaire_1893|mousquetaire,Mousquetaire,
 tb_moxoto_1893|moxoto,Moxoto,
 tb_munin_1887|freke,Freke,
@@ -37671,8 +37876,8 @@ tb_nasir_1889|seham,Seham,
 tb_nasir_1889|tarik,Tarik,
 tb_natter_1896|natter,Natter,
 tb_nibbio_1881|nibbio,Nibbio,
-tb_nicholson_1905|nicholson,Nicholson,
-tb_nicholson_1905|o_brien,O'Brien,
+tb_nicholson_1898|nicholson,Nicholson,Nicholson Family
+tb_nicholson_1898|o_brien,O'Brien,Jeremiah O'Brien
 tb_no_1_1876|no_1,No 1,Hull Number
 tb_no_1_1885|no_1,No 1,Hull Number
 tb_no_119_1895|no_119,No 119,Hull Number
@@ -38310,8 +38515,9 @@ tb_plejad_1905|thetis,Thetis,Thetis
 tb_plejad_1905|vega,Vega,
 tb_plejad_1905|vesta,Vesta,
 tb_podorozhnik_1878|podorozhnik,Podorozhnik,
-tb_porter_1897|dupont,DuPont,
-tb_porter_1897|porter,Porter,
+tb_porter_1896|du_pont,Coast Torpedo Boat No. 3,Hull Name
+tb_porter_1896|du_pont,Du Pont,
+tb_porter_1896|porter,Porter,David Porter
 tb_poti_1883|poti,Poti,
 tb_poti_1893|javelin,Poti,
 tb_procione_1885|54t,54T,
@@ -38330,7 +38536,7 @@ tb_rask_1885|rask,Rask,
 tb_retamosa_1886|retamosa,Retamosa,
 tb_rigel_1883|rigel,Rigel,
 tb_rolf_1882|rolf,Rolf,
-tb_rowan_1899|rowan,Rowan,
+tb_rowan_1896|rowan,Rowan,Stephen Clegg Rowan
 tb_s24_1886|s24,S24,Hull Number
 tb_s24_1886|s24,T24,Hull Number
 tb_s24_1886|s25,S25,Hull Number
@@ -38498,9 +38704,11 @@ tb_shchuka_1878|shcheglyonok,Shcheglyonok,
 tb_shchuka_1878|shchuka,Shchuka,
 tb_shchuka_1878|yashcheritsa,Yashcheritsa,
 tb_shirataka_1900|shirataka,Shirataka,
-tb_shubrick_1901|shubrick,Shubrick,
-tb_shubrick_1901|stockton,Stockton,
-tb_shubrick_1901|thornton,Thornton,
+tb_shubrick_1899|shubrick,Coast Torpedo Boat No. 15,Hull Number
+tb_shubrick_1899|shubrick,Shubrick,William Branford Shubrick
+tb_shubrick_1899|stockton,Stockton,Robert Field Stockton
+tb_shubrick_1899|thornton,Coast Torpedo Boat No. 16,Hull Number
+tb_shubrick_1899|thornton,Thornton,James Shepard Thornton
 tb_sirena_1879|sirena,Sirena,
 tb_sirio_1905|saffo,Saffo,
 tb_sirio_1905|sagittario,Sagittario,
@@ -38511,7 +38719,8 @@ tb_skorpion_1879|skorpion,Skorpion,
 tb_skumbriya_1878|skumbriya,Skumbriya,
 tb_skumbriya_1878|sultanka,Sultanka,
 tb_snar_1887|snar,Snar,
-tb_somers_1898|somers,Somers,
+tb_somers_1898|somers,Coast Torpedo Boat No. 9,Hull Number
+tb_somers_1898|somers,Somers,Richard Somers
 tb_soridderen_1911|flyvefisken,Flyvefisken,
 tb_soridderen_1911|soridderen,Soridderen,
 tb_soridderen_1911|soulven,Soulven,
@@ -38576,8 +38785,10 @@ tb_t_group_1914|81t,81T,
 tb_t_group_1914|81t,E-2,
 tb_t_group_1914|81t,Musson,
 tb_t_group_1914|81t,Sborul,
-tb_talbot_1898|gwin,Gwin,
-tb_talbot_1898|talbot,Talbot,
+tb_talbot_1897|gwin,Cyane,Cyane
+tb_talbot_1897|gwin,Gwin,William Gwin
+tb_talbot_1897|talbot,Berceau,Cradle
+tb_talbot_1897|talbot,Talbot,John Gunnell Talbot
 tb_tamborim_1884|tamborim,Tamborim,
 tb_tb_i_1875|tb_i,TB I,Hull Number
 tb_tb_i_1909|tb.i,TB.I,Hull Number
@@ -38814,7 +39025,8 @@ tb_tb99_1885|tb99,TB99,Hull Number
 tb_teist_1908|skarv,Skarv,
 tb_teist_1908|teist,NH02,
 tb_teist_1908|teist,Teist,
-tb_tingey_1904|tingey,Tingey,
+tb_tingey_1899|tingey,Coast Torpedo Boat No. 17,Hull Number
+tb_tingey_1899|tingey,Tingey,Thomas Tingey
 tb_tomozuru_1933|chidori,Chidori,Plover
 tb_tomozuru_1933|hatsukari,Hatsukari,Goose
 tb_tomozuru_1933|manazuru,Manazuru,White-naped Crane
@@ -38857,7 +39069,7 @@ tb_vorona_1877|vorobey,Vorobey,
 tb_vorona_1877|vorona,Vorona,
 tb_vyborg_1886|no_7,Vyborg,
 tb_vzryv_1877|vzryv,Vzryv,
-tb_wilkes_1902|wilkes,Wilkes,
+tb_wilkes_1899|wilkes,Wilkes,Charles Wilkes
 tb_wtb1_1883|wtb1,WTB1,Hull Number
 tb_wtb1_1883|wtb10,WTB10,Hull Number
 tb_wtb1_1883|wtb11,WTB11,Hull Number
@@ -38898,7 +39110,7 @@ tb_z5_1916|z7,Z7,Hull Number
 tb_z5_1916|z8,Z8,Hull Number
 tbd_bailey|uss_bailey,Bailey,Theodorus Bailey
 tbd_bailey|uss_bailey,Coast Torpedo Boat No. 8,Hull Number
-tbd_farragut|uss_farragut,Coast Torpedo Boat No 5,Hull Number
+tbd_farragut|uss_farragut,Coast Torpedo Boat No. 5,Hull Number
 tbd_farragut|uss_farragut,Farragut,David Glasgow Farragut
 tbd_goldsborough|uss_goldsborough,Coast Torpedo Boat No. 7,Hull Number
 tbd_goldsborough|uss_goldsborough,Goldsborough,Louis Malesherbes Goldsborough
@@ -39065,6 +39277,8 @@ tgb_temerario|martin_alonzo_pinzon,Martin Alonzo Pinzon,
 tgb_temerario|nueva_espana,Nueva Espana,
 tgb_temerario|temerario,Temerario,
 tgb_temerario|vicente_yanez_pinzon,Vicente Yanez Pinzon,
+ts_manley_1898|manley,Levant,Levant
+ts_manley_1898|manley,Manley,John Manley
 up_alfonso_xii|alfonso_xii,Alfonso XII,
 up_alfonso_xii|reina_cristina,Reina Cristina,
 up_alfonso_xii|reina_mercedes,Reina Mercedes,

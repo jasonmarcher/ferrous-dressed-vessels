@@ -9,6 +9,7 @@ m_battleship_cove,Battleship Cove,Museum,usa,m_battleship_cove,https://www.battl
 m_battleship_oregon_memorial_park,Battleship Oregon Memorial Park,Museum,usa,m_battleship_oregon_memorial_park,
 m_bespokoyny,Destroyer Bespokoyny,Museum,russia,m_bespokoyny,
 m_blyskawica,ORP Blyskawica,Museum,poland,m_blyskawica,https://muzeummw.pl/
+m_brazilian_navy_cultural_center,Brazilian Navy Cultural Center,Museum,brazil,m_brazilian_navy_cultural_center,https://www.marinha.mil.br/dphdm/espaco-cultural-da-marinha
 m_buffalo_naval_park,Buffalo Naval Park,Museum,usa,m_buffalo_naval_park,http://buffalonavalpark.org/
 m_c_189,Submarine C-189,Museum,russia,m_c_189,http://museum-s-189.ru/
 m_chatham_historic_dockyard,Historic Dockyard Chatham,Museum,britain,m_chatham_historic_dockyard,http://thedockyard.co.uk/
@@ -28,6 +29,7 @@ m_hms_cavalier_brighton,HMS Cavalier,Museum,britain,port_brighton_marina,
 m_hms_cavalier_south_tyneside,HMS Cavalier,Museum,britain,sy_hebburn_shipyard,
 m_hms_cavalier_southampton,HMS Cavalier,Museum,britain,port_southampton,
 m_hs_velos,HS Velos (D-16) Museum Ship,Museum,greece,m_hs_velos,https://velos.hellenicnavy.gr/
+m_jaime_duque_park,"Jaime Duque Park, Colombia",Museum,colombia,m_jaime_duque_park,https://parquejaimeduque.com/
 m_jmsdf_kure_museum,Japan Maritime Self-Defense Force Kure Museum,Museum,japan,m_jmsdf_kure_museum,https://www.jmsdf-kure-museum.go.jp/
 m_k_g_sakharov_park,K.G. Sakharov History of Technology Park Complex ,Museum,russia,m_k_g_sakharov_park,https://pkitis.tltsu.ru/
 m_karlskrona_naval_museum,Karlskrona Naval Museum,Museum,sweden,m_karlskrona_naval_museum,https://www.marinmuseum.se/
@@ -61,6 +63,7 @@ m_submarine_heritage_centre,Submarine Heritage Centre,Museum,britain,m_submarine
 m_sukellusvene,Sukellusvene Vesikko,Museum,finland,m_sukellusvene,https://sotamuseo.fi/sukellusvene-vesikko
 m_taizhou_naval_museum,Taizhou Naval Museum,Museum,china,m_taizhou_naval_museum,
 m_uss_alabama,USS Alabama Battleship Memorial Park,Museum,usa,m_uss_alabama,https://www.ussalabama.com/
+m_uss_banning,USS Banning,Museum,usa,m_uss_banning,
 m_uss_cassin_young,USS Cassin Young,Museum,usa,m_uss_cassin_young,http://www.nps.gov/bost/learn/historyculture/usscassinyoung.htm
 m_uss_cod,USS Cod Submarine Memorial,Museum,usa,m_uss_cod,https://usscod.org/
 m_uss_hornet,"USS Hornet - Sea, Air and Space Museum",Museum,usa,m_uss_hornet,https://www.uss-hornet.org/
@@ -89,9 +92,12 @@ m_yellow_river_military_park,Yellow River Military Cultural Expo Park,Museum,chi
 m_yintan_maritime_park,Yintan Maritime Park,Museum,china,m_yintan_maritime_park,
 nb_algiers_naval_station,"Algiers Naval Station, Louisiana",Navy Base,usa,nb_algiers_naval_station,
 nb_haakonsvern,Haakonsvern Naval Base,Navy Base,norway,nb_haakonsvern,
+nb_san_diego,"Naval Base, San Diego",Navy Base,usa,nb_san_diego,
+nb_tompkinsville,"Naval Frontier Base, Tompkinsville, Staten Island",Navy Base,usa,nb_tompkinsville,"https://en.wikipedia.org/wiki/Tompkinsville,_Staten_Island"
 nsy_arsenal_de_cartagena,Arsenal de Cartagena,Navy Shipyard,spain,nsy_arsenal_de_cartagena,https://en.wikipedia.org/wiki/Cartagena_Naval_Base
 nsy_arsenal_de_ferrol,Arsenal del Ferrol,Navy Shipyard,spain,nsy_arsenal_de_ferrol,https://en.wikipedia.org/wiki/Ferrol_Naval_Base
 nsy_arsenal_de_la_carraca,Arsenal de La Carraca,Navy Shipyard,spain,nsy_arsenal_de_la_carraca,https://en.wikipedia.org/wiki/Arsenal_de_La_Carraca
+nsy_asmar_talcahuano,ASMAR Talcahuano Shipyard ,Navy Shipyard,chile,nsy_asmar_talcahuano,https://en.wikipedia.org/wiki/ASMAR
 nsy_boston_navy_yard,Boston Navy Yard,Navy Shipyard,usa,nsy_boston_navy_yard,https://en.wikipedia.org/wiki/Boston_Navy_Yard
 nsy_brest_arsenal,Brest Arsenal,Navy Shipyard,france,nsy_brest_arsenal,https://en.wikipedia.org/wiki/Brest_Arsenal
 nsy_castellammare_di_stabia,Castellammare di Stabia Shipyard,Navy Shipyard,italy,nsy_castellammare_di_stabia,https://en.wikipedia.org/wiki/Regio_Cantiere_di_Castellammare_di_Stabia
@@ -103,6 +109,7 @@ nsy_dalian,Dalian Shipbuilding Industry Company,Navy Shipyard,china,nsy_dalian,h
 nsy_deptford,Deptford Dockyard,Navy Shipyard,britain,nsy_deptford,https://en.wikipedia.org/wiki/Deptford_Dockyard
 nsy_devonport,Devonport Dockyard,Navy Shipyard,britain,nsy_devonport,https://en.wikipedia.org/wiki/HMNB_Devonport
 nsy_esteiro_royal_dockyards,Esteiro Royal Dockyards,Navy Shipyard,spain,nsy_esteiro_royal_dockyards,https://en.wikipedia.org/wiki/Reales_Astilleros_de_Esteiro
+nsy_golcuk_shipyard,Gölcük Naval Shipyard,Navy Shipyard,turkey,nsy_golcuk_shipyard,https://en.wikipedia.org/wiki/G%C3%B6lc%C3%BCk_Naval_Shipyard
 nsy_jsc_admiralty_shipyards,Admiralty Shipyard (194),Navy Shipyard,russia,nsy_jsc_admiralty_shipyards,https://en.wikipedia.org/wiki/Admiralty_Shipyards
 nsy_kaiserliche_werft_antwerpen,Imperial Shipyard Antwerp,Navy Shipyard,germany,sy_cockerill_yards,https://nl.wikipedia.org/wiki/Cockerill_Yards
 nsy_kure_naval_arsenal,Kure Naval Arsenal,Navy Shipyard,japan,nsy_kure_naval_arsenal,https://en.wikipedia.org/wiki/Kure_Naval_Arsenal
@@ -122,6 +129,7 @@ nsy_pola_arsenal,Pola Arsenal,Navy Shipyard,austria_hungary,nsy_pola_arsenal,
 nsy_portsmouth,Portsmouth Dockyard,Navy Shipyard,britain,nsy_portsmouth,https://en.wikipedia.org/wiki/HMNB_Portsmouth
 nsy_puget_sound,Puget Sound Navy Yard,Navy Shipyard,usa,nsy_puget_sound,https://en.wikipedia.org/wiki/Puget_Sound_Naval_Shipyard
 nsy_rochefort_arsenal,Rochefort Arsenal,Navy Shipyard,france,nsy_rochefort_arsenal,https://en.wikipedia.org/wiki/Rochefort_Arsenal
+nsy_san_francisco_navy_shipyard,San Francisco Naval Shipyard,Navy Shipyard,usa,nsy_hunters_point,https://en.wikipedia.org/wiki/Hunters_Point_Naval_Shipyard
 nsy_sasebo_naval_arsenal,Sasebo Naval Arsenal,Navy Shipyard,japan,nsy_sasebo_naval_arsenal,https://en.wikipedia.org/wiki/Sasebo_Naval_Arsenal
 nsy_sevastopol_shipyard,Sevastopol Shipyard,Navy Shipyard,russia,nsy_sevastopol_shipyard,https://en.wikipedia.org/wiki/Sevastopol_Shipyard
 nsy_shanghai,Jiangnan Shipyard,Navy Shipyard,china,nsy_shanghai,https://en.wikipedia.org/wiki/Jiangnan_Shipyard
@@ -145,6 +153,7 @@ sy_acf_dunkerque,"Ateliers et Chantiers de France, Dunkerque",Commercial Shipyar
 sy_acl_nantes,"Ateliers et Chantiers de la Loire, Nantes",Commercial Shipyard,france,sy_nantes_west,https://en.wikipedia.org/wiki/Ateliers_et_Chantiers_de_la_Loire
 sy_acl_saint_nazaire,"Ateliers et Chantiers de la Loire, Saint-Nazaire",Commercial Shipyard,france,sy_saint_nazaire,https://en.wikipedia.org/wiki/Ateliers_et_Chantiers_de_la_Loire
 sy_acsm_le_trait,"Ateliers et Chantiers de la Seine-Maritime, Le Trait",Commercial Shipyard,france,sy_le_trait,
+sy_albina_portland,Albina Engine & Machine Works,Commercial Shipyard,usa,sy_albina_portland,https://en.wikipedia.org/wiki/Albina_Engine_&_Machine_Works
 sy_alexander_stephen,Alexander Stephen and Sons,Commercial Shipyard,britain,sy_linthouse_shipyard,https://en.wikipedia.org/wiki/Alexander_Stephen_and_Sons
 sy_amur,OJSC Amur Shipbuilding Plant (199),Commercial Shipyard,russia,sy_amur,https://en.wikipedia.org/wiki/Amur_Shipbuilding_Plant
 sy_ansaldo_genoa,"Ansaldo, Genoa",Commercial Shipyard,italy,sy_genoa,https://en.wikipedia.org/wiki/Ansaldo_(1853%E2%80%931993)
@@ -155,7 +164,9 @@ sy_atlantic_basin_iron_works,Atlantic Basin Iron Works,Commercial Shipyard,usa,s
 sy_avondale,Avondale Shipyard,Commercial Shipyard,usa,sy_avondale,https://en.wikipedia.org/wiki/Avondale_Shipyard
 sy_baltic_shipyard,Baltic Shipyard (189),Commercial Shipyard,russia,sy_baltic_shipyard,https://en.wikipedia.org/wiki/Baltic_Shipyard
 sy_bath_iron_works,Bath Iron Works,Commercial Shipyard,usa,sy_bath_iron_works,https://en.wikipedia.org/wiki/Bath_Iron_Works
+sy_bethlehem_alameda,"Bethlehem Steel, Alameda",Commercial Shipyard,usa,sy_alameda,https://en.wikipedia.org/wiki/United_Engineering_Co.
 sy_bethlehem_fore_river,"Bethlehem Steel, Fore River",Commercial Shipyard,usa,sy_fore_river_shipyard,https://en.wikipedia.org/wiki/Fore_River_Shipyard
+sy_bethlehem_hingham,"Bethlehem Steel, Hingham",Commercial Shipyard,usa,sy_bethlehem_hingham,https://en.wikipedia.org/wiki/Bethlehem_Hingham_Shipyard
 sy_bethlehem_san_francisco,"Bethlehem Steel, San Francisco",Commercial Shipyard,usa,sy_union_iron_works,https://en.wikipedia.org/wiki/Union_Iron_Works
 sy_bethlehem_staten_island,"Bethlehem Steel, Staten Island",Commercial Shipyard,usa,sy_bethlehem_staten_island,https://en.wikipedia.org/wiki/Bethlehem_Staten_Island
 sy_black_sea_shipyard,"Black Sea Shipyard (198, 444)",Commercial Shipyard,russia,sy_black_sea_shipyard,https://en.wikipedia.org/wiki/Black_Sea_Shipyard
@@ -163,6 +174,7 @@ sy_blohm_voss,Blohm & Voss,Commercial Shipyard,germany,sy_blohm_voss,https://en.
 sy_blohm_voss_stulcken,"Blohm & Voss, Stulcken",Commercial Shipyard,germany,sy_h_c_stulcken_sohn_hamburg,https://en.wikipedia.org/wiki/H._C._St%C3%BClcken_Sohn
 sy_blyth_shipbuilding,Blyth Shipbuilding & Dry Docks Company,Commercial Shipyard,britain,sy_blyth_shipbuilding,https://en.wikipedia.org/wiki/Blyth_Shipbuilding_Company
 sy_british_shipbuilders_barrow,"British Shipbuilders, Barrow",Commercial Shipyard,britain,sy_barrow_shipyard,https://en.wikipedia.org/wiki/Vickers_Shipbuilding_and_Engineering
+sy_brown_shipbuilding,Brown Shipbuilding Company,Commercial Shipyard,usa,sy_brown_shipbuilding,https://en.wikipedia.org/wiki/Brown_Shipbuilding
 sy_burmeister_wain_copenhagen,"Burmeister & Wain, Copenhagen",Commercial Shipyard,denmark,sy_refshaleoen_island,"https://en.wikipedia.org/wiki/Refshale%C3%B8en,_Copenhagen"
 sy_burntisland_shipyard,Burntisland Shipbuilding Company,Commercial Shipyard,britain,sy_burntisland_shipyard,https://en.wikipedia.org/wiki/Burntisland_Shipbuilding_Company
 sy_ca_saint_nazaire,"Chantiers de l'Atlantique, Saint-Nazaire",Commercial Shipyard,france,sy_saint_nazaire,https://en.wikipedia.org/wiki/Chantiers_de_l%27Atlantique
@@ -191,6 +203,8 @@ sy_defoe_shipbuilding,Defoe Shipbuilding Company,Commercial Shipyard,usa,sy_defo
 sy_delaware_river,Delaware River Iron Ship Building and Engine Works,Commercial Shipyard,usa,sy_delaware_river,https://en.wikipedia.org/wiki/Delaware_River_Iron_Ship_Building_and_Engine_Works
 sy_deschimag_bremen,"Deschimag, Bremen",Commercial Shipyard,germany,sy_weser_bremen,https://en.wikipedia.org/wiki/AG_Weser
 sy_dixon_middlesbrough,"Dixon, Sir Raylton & Co. Ltd.",Commercial Shipyard,britain,sy_dixon_middlesbrough,https://en.wikipedia.org/wiki/Raylton_Dixon
+sy_dravo_pittsburgh,"Dravo Corporation, Pittsburgh",Commercial Shipyard,usa,sy_dravo_pittsburgh,https://en.wikipedia.org/wiki/Dravo_Corporation
+sy_dravo_wilmington,"Dravo Corporation, Wilmington",Commercial Shipyard,usa,sy_dravo_wilmington,https://en.wikipedia.org/wiki/Dravo_Corporation
 sy_dyle_bacalan_bordeaux,"Dyle et Bacalan, Bordeaux",Commercial Shipyard,france,sy_dyle_bacalan_bordeaux,https://en.wikipedia.org/wiki/Dyle_et_Bacalan
 sy_earle_hull,Earle's Shipbuilding,Commercial Shipyard,britain,sy_earle_hull,https://en.wikipedia.org/wiki/Earle%27s_Shipbuilding
 sy_fairfield_shipbuilding,Fairfield Shipbuilding and Engineering Company,Commercial Shipyard,britain,sy_fairfield_shipbuilding,https://en.wikipedia.org/wiki/Fairfield_Shipbuilding_and_Engineering_Company
@@ -199,12 +213,14 @@ sy_fcg_bordeaux,Forges et Chantiers de la Gironde,Commercial Shipyard,france,sy_
 sy_fcm_graville,"Forges et Chantiers de la Mediterranee, Graville",Commercial Shipyard,france,sy_fcm_graville,https://en.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_Nouvelle_des_Forges_et_Chantiers_de_la_M%C3%A9diterran%C3%A9e
 sy_fcm_la_seyne,"Forges et Chantiers de la Mediterranee, La Seyne",Commercial Shipyard,france,sy_fcm_la_seyne,https://en.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_Nouvelle_des_Forges_et_Chantiers_de_la_M%C3%A9diterran%C3%A9e
 sy_federal_kearny,Federal Shipbuilding and Drydock Company,Commercial Shipyard,usa,sy_federal_kearny,https://en.wikipedia.org/wiki/Federal_Shipbuilding_and_Drydock_Company
+sy_ford_dearborn,"Ford Motors, Dearborn Assembly Plant",Commercial Shipyard,usa,sy_ford_dearborn,https://en.wikipedia.org/wiki/Ford_Dearborn_Assembly_Plant
 sy_fore_river_shipyard,Fore River Shipyard,Commercial Shipyard,usa,sy_fore_river_shipyard,https://en.wikipedia.org/wiki/Fore_River_Shipyard
 sy_franco_russkiy,Franco-Russkiy Plant,Commercial Shipyard,russia,sy_franco_russkiy,
-sy_fujinagata_taisho,"Fujinagata Shipyards, Taisho",Commercial Shipyard,japan,sy_fujinagata_taisho,https://en.wikipedia.org/wiki/Fujinagata_Shipyards
+sy_fujinagata_taisho,Franco-Russkiy Plant,Commercial Shipyard,japan,sy_fujinagata_taisho,https://en.wikipedia.org/wiki/Fujinagata_Shipyards
 sy_galerny_island,Galerny Island Shipyard,Commercial Shipyard,russia,sy_galerny_island,
 sy_ganz_danubius,Ganz & Co. Danubius,Commercial Shipyard,austria_hungary,sy_fiume_shipyard,https://en.wikipedia.org/wiki/3._Maj
-sy_gas_engine_power_morris_heights,Gas Engine & Power and CL Seabury,Commercial Shipyard,usa,sy_gas_engine_power_morris_heights,https://en.wikipedia.org/wiki/Consolidated_Yachts
+sy_gas_engine_power_morris_heights,Gas Engine and Power Company & Charles L. Seabury Company,Commercial Shipyard,usa,sy_gas_engine_power_morris_heights,https://en.wikipedia.org/wiki/Consolidated_Yachts
+sy_george_lawley_son,George Lawley & Son,Commercial Shipyard,usa,sy_george_lawley_son,https://en.wikipedia.org/wiki/George_Lawley_&_Son
 sy_german_hamburg,German Shipyard,Commercial Shipyard,germany,sy_german_hamburg,https://en.wikipedia.org/wiki/Deutsche_Werft
 sy_greenock_dockyard,"Greenock Dockyard Company, Cartsdyke East Yard",Commercial Shipyard,britain,sy_cartsdyke_east_yard,https://en.wikipedia.org/wiki/Greenock_Dockyard_Company
 sy_gulf_chickasaw,Gulf Shipbuilding Corporation,Commercial Shipyard,usa,sy_gulf_chickasaw,https://en.wikipedia.org/wiki/Gulf_Shipbuilding_Corporation
@@ -217,6 +233,8 @@ sy_harlan_hollingsworth,Harlan and Hollingsworth,Commercial Shipyard,usa,sy_harl
 sy_harland_and_wolff,Harland & Wolff,Commercial Shipyard,britain,sy_harland_and_wolff,https://en.wikipedia.org/wiki/Harland_%26_Wolff
 sy_hebburn_shipyard,"R. & W. Hawthorn, Leslie and Company",Commercial Shipyard,britain,sy_hebburn_shipyard,"https://en.wikipedia.org/wiki/R._%26_W._Hawthorn,_Leslie_and_Company"
 sy_henry_robb_leith,"Henry Robb, Leith",Commercial Shipyard,britain,sy_leith_docks,https://en.wikipedia.org/wiki/Henry_Robb
+sy_herreshoff,Herreshoff Manufacturing Company,Commercial Shipyard,usa,sy_herreshoff,https://en.wikipedia.org/wiki/Herreshoff_Marine_Museum
+sy_hillman_sons,"Birely, Hillman & Streaker",Commercial Shipyard,usa,sy_hillman_sons,"https://en.wikipedia.org/wiki/Birely,_Hillman_%26_Streaker"
 sy_hitachi_zosen_maizuru,"Hitachi Zosen Corporation, Maizuru",Commercial Shipyard,japan,nsy_maizuru_naval_arsenal,https://en.wikipedia.org/wiki/Maizuru_Naval_Arsenal
 sy_hog_island,Hog Island Shipyard,Commercial Shipyard,usa,sy_hog_island,"https://en.wikipedia.org/wiki/Hog_Island,_Philadelphia"
 sy_howaldtswerke_kiel,Howaldtswerke Kiel,Commercial Shipyard,germany,sy_howaldtswerke_kiel,https://en.wikipedia.org/wiki/Howaldtswerke-Deutsche_Werft
@@ -225,6 +243,7 @@ sy_ihi_ishikawajima,"IHI, Ishikawajima",Commercial Shipyard,japan,sy_ishikawajim
 sy_ihi_yokohama,IHI Yohkohama Works,Commercial Shipyard,japan,sy_ihi_yokohama,https://en.wikipedia.org/wiki/IHI_Corporation
 sy_ingalls_shipbuilding,Ingalls Shipbuilding,Commercial Shipyard,usa,sy_ingalls_shipbuilding,https://en.wikipedia.org/wiki/Ingalls_Shipbuilding
 sy_inglis,A. & J. Inglis,Commercial Shipyard,britain,sy_inglis,https://en.wikipedia.org/wiki/A._%26_J._Inglis
+sy_iowa_iron_works,"Iowa Iron Works, Dubuque, Iowa",Commercial Shipyard,usa,sy_iowa_iron_works,https://en.wikipedia.org/wiki/Iowa_Iron_Works
 sy_ishikawajima,Ishikawajima Hirano Shipyard,Commercial Shipyard,japan,sy_ishikawajima,
 sy_j_w_dudgeon,J & W Dudgeon,Commercial Shipyard,britain,sy_j_w_dudgeon,https://en.wikipedia.org/wiki/J_%26_W_Dudgeon
 sy_james_pollock_faversham,"James Pollock, Sons and Co",Commercial Shipyard,britain,sy_james_pollock_faversham,"https://www.gracesguide.co.uk/James_Pollock,_Sons_and_Co"
@@ -236,7 +255,9 @@ sy_kiel,Imperial Shipyard Kiel,Navy Shipyard,germany,sy_kiel,https://en.wikipedi
 sy_krupp_germania_kiel,Friedrich Krupp Germania,Commercial Shipyard,germany,sy_germania_kiel,https://en.wikipedia.org/wiki/Friedrich_Krupp_Germaniawerft
 sy_lake_washington_shipyard,Lake Washington Shipyard,Commercial Shipyard,usa,sy_lake_washington_shipyard,https://en.wikipedia.org/wiki/Lake_Washington_Shipyard
 sy_lithgows_kingston,"Lithgows, Kingston",Commercial Shipyard,britain,sy_kingston_yard,https://en.wikipedia.org/wiki/Lithgows
+sy_lockheed_yard_1,"Lockheed Shipbuilding and Construction Company, Yard 1",Commercial Shipyard,usa,sy_associated_seattle,https://en.wikipedia.org/wiki/Lockheed_Shipbuilding_and_Construction_Company
 sy_london_glasgow_govan,London and Glasgow Shipbuilding Company,Commercial Shipyard,britain,sy_london_glasgow_govan,https://en.wikipedia.org/wiki/London_and_Glasgow_Shipbuilding_Company
+sy_marine_basin_shipyard,"Marine Basin Shipyard, Brooklyn",Commercial Shipyard,usa,sy_marine_basin_shipyard,
 sy_maxson_fish_co,"Maxson, Fish & Co.",Commercial Shipyard,usa,sy_maxson_fish_co,
 sy_milford_haven,Milford Haven,Commercial Shipyard,britain,sy_milford_haven,
 sy_millwall_iron_works,Millwall Iron Works,Commercial Shipyard,britain,sy_millwall_iron_works,https://en.wikipedia.org/wiki/Millwall_Iron_Works
@@ -245,6 +266,8 @@ sy_mitsubishi_nagasaki,"Mitsubishi Heavy Industries, Nagasaki",Commercial Shipya
 sy_mitsubishi_yokohama,"Mitsubishi Heavy Industries, Yokohama",Commercial Shipyard,japan,sy_yokohama_shipyard,https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries
 sy_mitsui_tamano,Mitsui Zosen,Commercial Shipyard,japan,sy_mitsui_tamano,
 sy_moore_oakland,Moore Dry Dock Company,Commercial Shipyard,usa,sy_moore_oakland,https://en.wikipedia.org/wiki/Moore_Dry_Dock_Company
+sy_moran_brothers,"Moran Brothers Co. Seattle, WA",Commercial Shipyard,usa,sy_seattle_construction,https://en.wikipedia.org/wiki/Seattle_Construction_and_Drydock_Company
+sy_mountstuart_dry_docks,Mountstuart Dry Docks Ltd.,Commercial Shipyard,britain,sy_mountstuart_dry_docks,
 sy_neafie_levy_philadelphia,Neafie & Levy,Commercial Shipyard,usa,sy_neafie_levy_philadelphia,https://en.wikipedia.org/wiki/Neafie_%26_Levy
 sy_nevsky_plant,Nevsky Plant,Commercial Shipyard,russia,sy_nevsky_plant,https://www.encspb.ru/object/2855712771?lc=en
 sy_new_york_shipbuilding_corp,New York Shipbuilding Corporation,Commercial Shipyard,usa,sy_new_york_shipbuilding_corp,https://en.wikipedia.org/wiki/New_York_Shipbuilding_Corporation
@@ -259,6 +282,7 @@ sy_oto_muggiano,"Odero-Terni-Orlando, Muggiano",Commercial Shipyard,italy,sy_mug
 sy_oto_odero,"Odero-Terni-Orlando, Odero",Commercial Shipyard,italy,sy_odero_shipyard,https://en.wikipedia.org/wiki/Cantieri_navali_Odero
 sy_palmers_jarrow,"Palmers' Shipbuilding & Iron Company Ltd, Jarrow",Commercial Shipyard,britain,sy_palmers_jarrow,https://en.wikipedia.org/wiki/Palmers_Shipbuilding_and_Iron_Company
 sy_pattison,Cantieri Navali Pattison,Commercial Shipyard,italy,sy_pattison,https://it.wikipedia.org/wiki/Cantiere_Pattison
+sy_pullman_chicago,Pullman Standard Car Manufacturing Company,Commercial Shipyard,usa,sy_pullman_chicago,https://en.wikipedia.org/wiki/Pullman_Company
 sy_putilov,Putilov Shipyard (190),Commercial Shipyard,russia,sy_putilov,https://en.wikipedia.org/wiki/Severnaya_Verf
 sy_reiherstieg_hamburg,Reiherstieg Schiffswerfte & Maschinenfabrik,Commercial Shipyard,germany,sy_reiherstieg_hamburg,https://en.wikipedia.org/wiki/Reiherstieg_Schiffswerfte_%26_Maschinenfabrik
 sy_riva_trigoso_shipyard,Riva Trigoso Shipyard,Commercial Shipyard,italy,sy_riva_trigoso_shipyard,https://en.wikipedia.org/wiki/Cantiere_navale_di_Riva_Trigoso
@@ -284,11 +308,14 @@ sy_stt_san_rocco,"Stabilimento Tecnico Triestino, San Rocco",Commercial Shipyard
 sy_stt_trieste,"Stabilimento Tecnico Triestino, Trieste",Commercial Shipyard,austria_hungary,sy_trieste_shipyard,https://en.wikipedia.org/wiki/Stabilimento_Tecnico_Triestino
 sy_stt_trieste_it,"Stabilimento Tecnico Triestino, Trieste",Commercial Shipyard,italy,sy_trieste_shipyard,https://en.wikipedia.org/wiki/Stabilimento_Tecnico_Triestino
 sy_sudomekh,Sudomekh Shipyard (196),Commercial Shipyard,russia,sy_sudomekh,https://en.wikipedia.org/wiki/Sudomekh_Shipyard
+sy_sullivan_drydock,Sullivan Drydock and Repair Corporation,Commercial Shipyard,usa,sy_sullivan_drydock,https://en.wikipedia.org/wiki/Sullivan_Drydock_and_Repair_Corporation
 sy_sun_shipbuilding,Sun Shipbuilding & Drydock Company,Commercial Shipyard,usa,sy_sun_shipbuilding,https://en.wikipedia.org/wiki/Sun_Shipbuilding_%26_Drydock_Co.
 sy_swan_hunter_wallsend,"Swan Hunter, Wallsend",Commercial Shipyard,britain,sy_wallsend_west_yard,https://en.wikipedia.org/wiki/Swan_Hunter
+sy_tampa_shipbuilding,Tampa Shipbuilding Company,Commercial Shipyard,usa,sy_tampa_shipbuilding,https://en.wikipedia.org/wiki/Tampa_Shipbuilding_Company
 sy_thames_ironworks,Thames Ironworks and Shipbuilding Company,Commercial Shipyard,britain,sy_thames_ironworks,https://en.wikipedia.org/wiki/Thames_Ironworks_and_Shipbuilding_Company
 sy_thornycroft_chiswick,"Thornycroft, Chiswick",Commercial Shipyard,britain,sy_chiswick,https://en.wikipedia.org/wiki/John_I._Thornycroft_%26_Company
 sy_thornycroft_woolston,"Thornycroft, Woolston",Commercial Shipyard,britain,sy_thornycroft_woolston,https://en.wikipedia.org/wiki/John_I._Thornycroft_%26_Company
+sy_todd_new_orleans,"Todd-Johnson Dry Docks, New Orleans",Commercial Shipyard,usa,sy_todd_johnson_new_orleans,https://en.wikipedia.org/wiki/Todd_Shipyards
 sy_todd_san_pedro,"Todd Pacific Shipyards, San Pedro",Commercial Shipyard,usa,sy_san_pedro,"https://en.wikipedia.org/wiki/Todd_Pacific_Shipyards,_Los_Angeles_Division"
 sy_todd_shipyards_hoboken,"Todd Shipyards, Hoboken",Commercial Shipyard,usa,sy_hoboken_shipyard,https://en.wikipedia.org/wiki/Todd_Shipyards#Hoboken
 sy_union_iron_works,Union Iron Works,Commercial Shipyard,usa,sy_union_iron_works,https://en.wikipedia.org/wiki/Union_Iron_Works

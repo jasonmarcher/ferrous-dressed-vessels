@@ -9,6 +9,7 @@ m_battleship_cove,,41.70514661,-71.16179322
 m_battleship_oregon_memorial_park,,45.516,-122.6726
 m_bespokoyny,,59.98357806,29.76161703
 m_blyskawica,,54.51975893,18.55031806
+m_brazilian_navy_cultural_center,,-22.90038402,-43.17492883
 m_buffalo_naval_park,,42.87756341,-78.8795524
 m_c_189,,59.93225287,30.27550324
 m_chatham_historic_dockyard,,51.39707102,0.5290220503
@@ -25,6 +26,7 @@ m_hms_belfast,,51.50663865,-0.08140574623
 m_hms_bronnington_salford,,53.46817046,-2.286046105
 m_hms_caroline,,54.61377558,-5.902626237
 m_hs_velos,,40.63182996,22.9344175
+m_jaime_duque_park,,4.946098015,-73.96059174
 m_jmsdf_kure_museum,,34.24225996,132.5552245
 m_k_g_sakharov_park,,53.55314912,49.25004557
 m_karlskrona_naval_museum,,56.16111401,15.59914211
@@ -58,6 +60,7 @@ m_submarine_heritage_centre,,54.10800768,-3.225225703
 m_sukellusvene,,60.14273015,24.98954674
 m_taizhou_naval_museum,,32.24348572,119.8961779
 m_uss_alabama,,30.68200635,-88.01478015
+m_uss_banning,,45.71329467,-121.501172
 m_uss_cassin_young,,42.3722833,-71.05444004
 m_uss_cod,,41.51016383,-81.69155062
 m_uss_hornet,,37.77285768,-122.3025199
@@ -86,9 +89,12 @@ m_yellow_river_military_park,,38.39850044,106.4899812
 m_yintan_maritime_park,,37.49497967,122.1395223
 nb_algiers_naval_station,,29.94933478,-90.0326453
 nb_haakonsvern,,60.33880245,5.226946017
+nb_san_diego,,32.6776389,-117.1222716
+nb_tompkinsville,,40.63378849,-74.07366539
 nsy_arsenal_de_cartagena,,37.59808441,-0.9920512607
 nsy_arsenal_de_ferrol,,43.4797,-8.2371
 nsy_arsenal_de_la_carraca,,36.49386543,-6.179771223
+nsy_asmar_talcahuano,,-36.69101536,-73.10392225
 nsy_boston_navy_yard,,42.376111,-71.0525
 nsy_brest_arsenal,,48.3867,-4.4967
 nsy_castellammare_di_stabia,,40.69206601,14.46745988
@@ -100,6 +106,8 @@ nsy_dalian,,38.940919,121.60861
 nsy_deptford,,51.486389,-0.0275
 nsy_devonport,,50.36874874,-4.182777924
 nsy_esteiro_royal_dockyards,,43.48052153,-8.229860972
+nsy_golcuk_shipyard,,40.7260745,29.81614514
+nsy_hunters_point,,37.725606,-122.368942
 nsy_jsc_admiralty_shipyards,,59.919167,30.2725
 nsy_kure_naval_arsenal,,34.232,132.554
 nsy_la_spezia_naval_base,,44.10059236,9.814997821
@@ -137,6 +145,8 @@ port_greenhithe_england_uk,,51.45447505,0.2817434646
 port_greenock_great_harbor,,55.94603667,-4.722097506
 port_new_orleans,,29.9540126,-90.06176875
 port_southampton,,50.89110552,-1.397113153
+sy_alameda,,37.79085,-122.29075
+sy_albina_portland,,45.5388,-122.6783
 sy_amur,,50.54770929,137.0459456
 sy_ancona,,43.62770076,13.50513327
 sy_associated_seattle,,47.57579522,-122.3567849
@@ -145,11 +155,13 @@ sy_avondale,,29.923889,-90.185
 sy_baltic_shipyard,,59.92346955,30.26073679
 sy_barrow_shipyard,,54.10556086,-3.236379677
 sy_bath_iron_works,,43.904494,-69.814746
+sy_bethlehem_hingham,,42.251492,-70.917653
 sy_bethlehem_staten_island,,40.639118,-74.162221
 sy_black_sea_shipyard,,46.9467,31.98
 sy_blackwall_yard,,51.50601395,-0.005347994755
 sy_blohm_voss,,53.53993841,9.95948121
 sy_blyth_shipbuilding,,55.1307302,-1.509292473
+sy_brown_shipbuilding,,29.753,-95.181
 sy_burntisland_shipyard,,56.0575037,-3.240118844
 sy_caan_le_havre,,49.48866371,0.09915005392
 sy_caen,,49.21318853,-0.3041534538
@@ -177,6 +189,8 @@ sy_de_schelde,,51.44556811,3.580224665
 sy_defoe_shipbuilding,,43.60761153,-83.88453267
 sy_delaware_river,,39.837964,-75.368153
 sy_dixon_middlesbrough,,54.58164344,-1.221556038
+sy_dravo_pittsburgh,,40.51,-80.117
+sy_dravo_wilmington,,39.73,-75.561
 sy_dunkerque,,51.04683157,2.376611995
 sy_dyle_bacalan_bordeaux,,44.87082555,-0.5454287376
 sy_earle_hull,,53.74380174,-0.3032569204
@@ -190,12 +204,14 @@ sy_fcm_la_seyne,,43.1024863,5.890019067
 sy_federal_kearny,,40.72379,-74.106168
 sy_ferrol,,43.47797715,-8.220265111
 sy_fiume_shipyard,,45.33669288,14.39344006
+sy_ford_dearborn,Dearborn Assembly Plant,42.30602927,-83.16229225
 sy_fore_river_shipyard,,42.238819,-70.972389
 sy_franco_russkiy,,59.92296265,30.27325313
 sy_fujinagata_taisho,,34.62408891,135.465935
 sy_galerny_island,,59.917289,30.27082042
 sy_gas_engine_power_morris_heights,,40.85470167,-73.9207267
 sy_genoa,,44.42217966,8.841130466
+sy_george_lawley_son,,42.293,-71.042
 sy_german_hamburg,,53.53823324,9.86525037
 sy_germania_kiel,,54.31404132,10.13762188
 sy_gulf_chickasaw,,30.767,-88.059
@@ -206,13 +222,16 @@ sy_harima_aioi,,34.78979004,134.4634561
 sy_harlan_hollingsworth,,39.73712392,-75.55714279
 sy_harland_and_wolff,,54.605,-5.905
 sy_hebburn_shipyard,,54.98248182,-1.525458014
+sy_herreshoff,,41.66368172,-71.27305627
 sy_high_walker_naval_yard,,54.96460509,-1.540039955
+sy_hillman_sons,,39.9684939,-75.1251983
 sy_hoboken_shipyard,,40.75477084,-74.02483394
 sy_hog_island,,39.86837772,-75.23404562
 sy_howaldtswerke_kiel,,54.33755582,10.1763536
 sy_ihi_yokohama,,35.39120542,139.6323298
 sy_ingalls_shipbuilding,,30.347371,-88.575017
 sy_inglis,,55.86597353,-4.305735973
+sy_iowa_iron_works,,42.50340654,-90.65976543
 sy_ishikawajima,,35.65522112,139.7929975
 sy_j_w_dudgeon,,51.49228,-0.00419
 sy_james_pollock_faversham,,51.42131081,0.7371494197
@@ -226,6 +245,7 @@ sy_le_trait,,49.48010486,0.8004186907
 sy_leith_docks,,55.98094719,-3.176749212
 sy_linthouse_shipyard,,55.86713021,-4.330025657
 sy_london_glasgow_govan,,55.86320457,-4.308066569
+sy_marine_basin_shipyard,,40.58905817,-73.99666277
 sy_maxson_fish_co,,41.34381041,-71.97478479
 sy_milford_haven,,51.71390325,-5.041920708
 sy_millwall_iron_works,,51.488692,-0.005664
@@ -234,6 +254,7 @@ sy_mitsubishi_nagasaki,,32.74204658,129.8579754
 sy_mitsui_tamano,,34.47709014,133.936527
 sy_monfalcone_shipyard,,45.79664171,13.54154946
 sy_moore_oakland,,37.796972,-122.290139
+sy_mountstuart_dry_docks,,51.46189051,-3.166867537
 sy_muggiano,,44.09081979,9.86996828
 sy_nantes_west,,47.20556474,-1.568897055
 sy_neafie_levy_philadelphia,,39.968514,-75.123922
@@ -251,6 +272,7 @@ sy_pallion,,54.91385444,-1.412993375
 sy_palmers_jarrow,,54.98530186,-1.491179244
 sy_pattison,,40.8351918,14.29745619
 sy_poplar,,51.49901661,-0.008096228048
+sy_pullman_chicago,,41.66198256,-87.58061763
 sy_putilov,,59.88036133,30.23021146
 sy_refshaleoen_island,,55.69163673,12.61050313
 sy_reiherstieg_hamburg,,53.53768915,9.980330212
@@ -273,9 +295,12 @@ sy_smiths_dock_north_shields,,55.00108555,-1.446999006
 sy_sparrows_point,,39.21836368,-76.49403022
 sy_stephenson_newcastle,,54.98443613,-1.515446099
 sy_sudomekh,,59.92971563,30.2794779
+sy_sullivan_drydock,,40.6635,-74
 sy_sun_shipbuilding,,39.84898,-75.351409
+sy_tampa_shipbuilding,,27.943955,-82.441188
 sy_thames_ironworks,,51.51004369,0.009367543924
 sy_thornycroft_woolston,,50.89512876,-1.382610967
+sy_todd_johnson_new_orleans,"Todd-Johnson Dry Docks, New Orleans",29.95455593,-90.04549944
 sy_trieste_shipyard,,45.63583792,13.77158945
 sy_union_iron_works,,37.760744,-122.384447
 sy_uraga_shipyard,,35.24651041,139.7163878
